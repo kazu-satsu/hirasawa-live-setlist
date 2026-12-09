@@ -86,7 +86,7 @@
   <div id="concerts"></div>
 </main>
 <script>
-fetch('data.json').then(r => r.json()).then(data => {
+fetch('data.json?v=20261209-2', { cache: 'no-store' }).then(r => r.json()).then(data => {
   document.getElementById('scope').textContent = '対象: ' + data.scope;
   const root = document.getElementById('concerts');
   for (const c of data.concerts) {
@@ -155,7 +155,7 @@ fetch('data.json').then(r => r.json()).then(data => {
       song.className = 'song';
       const title = document.createElement('span');
       title.className = 'title';
-      title.textContent = s.title;
+      title.textContent = s.title || s.version || s.song || '';
       const rel = document.createElement('span');
       rel.className = 'release';
       rel.textContent = s.release;
