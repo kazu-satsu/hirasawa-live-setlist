@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>平沢進ライブ・セトリ統計</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, sans-serif; margin: 0; padding: 16px; line-height: 1.6; }
+  main { max-width: 860px; margin: 0 auto; }
+  h1 { font-size: 1.4rem; }
+  h2 { font-size: 1.15rem; margin-top: 2em; border-bottom: 2px solid #888; padding-bottom: 4px; }
+  .meta { opacity: .75; font-size: .9rem; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+  th, td { border: 1px solid #9996; padding: 6px 8px; text-align: left; font-size: .95rem; }
+  th { background: #8882; }
+  .bar-row { display: flex; align-items: center; gap: 8px; margin: 4px 0; }
+  .bar-label { flex: 0 0 45%; font-size: .9rem; }
+  .bar-track { flex: 1; height: 14px; background: #8883; border-radius: 3px; overflow: hidden; }
+  .bar-fill { height: 100%; background: #4a7fb5; }
+  .bar-val { flex: 0 0 90px; font-size: .9rem; text-align: right; }
+  .encore { opacity: .7; font-size: .8rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>平沢進ライブ・セトリ統計</h1>
+  <p class="meta" id="scope"></p>
+  <div id="concerts"></div>
+</main>
+<script>
+fetch('data.json').then(r => r.json()).then(data => {
+  document.getElementById('scope').textContent = '対象: ' + data.scope;
+  const root = document.getElementById('concerts');
+  for (const c of data.concerts) {
+    const sec = document.createElement('section');
+    const h = document.createElement('h2');
+    h.textContent = c.title + ' — ' + c.date + ' ' + c.venue;
+    sec.appendChild(h);
+    if (c.note) {
+      const p = document.createElement('p');
+      p.className = 'meta';
+      p.textContent = c.note + ' / ' + c.artist + ' / 全' + c.setlist.length + '曲';
+      sec.appendChild(p);
+    }
+    // 参照盤別の割合
+    const counts = new Map();
+    for (const s of c.setlist) counts.set(s.release, (counts.get(s.release) || 0) + 1);
+    const sorted = [...counts.entries()].sort((a, b) => b[1] - a[1]);
+    const stats = document.createElement('div');
+    for (const [rel, n] of sorted) {
+      const pct = Math.round(n / c.setlist.length * 100);
+      const row = document.createElement('div');
+      row.className = 'bar-row';
+      row.innerHTML = '<span class="bar-label"></span><span class="bar-track"><span class="bar-fill" style="display:block;width:' + pct + '%"></span></span><span class="bar-val">' + n + '曲 ' + pct + '%</span>';
+      row.querySelector('.bar-label').textContent = rel;
+      stats.appendChild(row);
+    }
+    sec.appendChild(stats);
+    // セトリ表
+    const table = document.createElement('table');
+    table.innerHTML = '<tr><th>#</th><th>曲</th><th>演奏バージョン</th><th>参照盤</th></tr>';
+    for (const s of c.setlist) {
+      const tr = document.createElement('tr');
+      const cells = [String(s.no), s.song, s.version, s.release];
+      cells.forEach((v, i) => {
+        const td = document.createElement('td');
+        td.textContent = v;
+        if (i === 1 && s.encore) {
+          const sp = document.createElement('span');
+          sp.className = 'encore';
+          sp.textContent = ' (encore)';
+          td.appendChild(sp);
+        }
+        tr.appendChild(td);
+      });
+      table.appendChild(tr);
+    }
+    sec.appendChild(table);
+    root.appendChild(sec);
+  }
+});
+</script>
+</body>
+</html>
