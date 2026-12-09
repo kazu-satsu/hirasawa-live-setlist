@@ -5,27 +5,84 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>平沢進ライブ・セトリ統計</title>
 <style>
-  :root { color-scheme: light dark; }
-  body { font-family: system-ui, sans-serif; margin: 0; padding: 16px; line-height: 1.6; }
-  main { max-width: 860px; margin: 0 auto; }
-  h1 { font-size: 1.4rem; }
-  h2 { font-size: 1.15rem; margin-top: 2em; border-bottom: 2px solid #888; padding-bottom: 4px; }
-  .meta { opacity: .75; font-size: .9rem; }
-  table { border-collapse: collapse; width: 100%; margin: 12px 0; }
-  th, td { border: 1px solid #9996; padding: 6px 8px; text-align: left; font-size: .95rem; }
-  th { background: #8882; }
-  .bar-row { display: flex; align-items: center; gap: 8px; margin: 4px 0; }
-  .bar-label { flex: 0 0 45%; font-size: .9rem; }
-  .bar-track { flex: 1; height: 14px; background: #8883; border-radius: 3px; overflow: hidden; }
-  .bar-fill { height: 100%; background: #4a7fb5; }
-  .bar-val { flex: 0 0 90px; font-size: .9rem; text-align: right; }
-  .encore { opacity: .7; font-size: .8rem; }
+  :root {
+    color-scheme: light dark;
+    --bg: #f4f4f6;
+    --card: #ffffff;
+    --text: #1a1a1e;
+    --sub: #5c5c66;
+    --line: #d9d9e0;
+    --accent: #2f6fb2;
+    --track: #e4e4ea;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141417;
+      --card: #1e1e23;
+      --text: #f0f0f3;
+      --sub: #a5a5b0;
+      --line: #34343d;
+      --accent: #6ea8dd;
+      --track: #2c2c34;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: system-ui, -apple-system, "Hiragino Kaku Gothic ProN", sans-serif;
+    margin: 0; padding: 24px 16px 48px;
+    background: var(--bg); color: var(--text);
+    font-size: 17px; line-height: 1.75;
+  }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 1.5rem; line-height: 1.4; margin: 0 0 4px; }
+  .scope { color: var(--sub); font-size: .9rem; margin: 0 0 24px; }
+  section.card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 24px 22px;
+    margin-bottom: 28px;
+  }
+  .concert-title { font-size: 1.3rem; font-weight: 700; line-height: 1.45; margin: 0; }
+  .concert-meta { color: var(--sub); font-size: .92rem; margin: 6px 0 0; }
+  h3 {
+    font-size: 1rem; margin: 28px 0 12px;
+    padding-left: 10px; border-left: 4px solid var(--accent);
+    line-height: 1.4;
+  }
+  /* 割合バー */
+  .bar { margin: 0 0 14px; }
+  .bar-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .bar-name { font-size: .98rem; }
+  .bar-val { font-size: .92rem; color: var(--sub); white-space: nowrap; }
+  .bar-val b { color: var(--text); font-size: 1rem; }
+  .bar-track { height: 10px; background: var(--track); border-radius: 5px; overflow: hidden; margin-top: 4px; }
+  .bar-fill { display: block; height: 100%; background: var(--accent); border-radius: 5px; }
+  /* セトリ */
+  ol.setlist { list-style: none; margin: 0; padding: 0; }
+  ol.setlist li {
+    display: flex; gap: 14px; align-items: baseline;
+    padding: 11px 2px;
+    border-bottom: 1px solid var(--line);
+  }
+  ol.setlist li:last-child { border-bottom: none; }
+  .no {
+    flex: 0 0 2em; text-align: right;
+    color: var(--sub); font-size: .9rem; font-variant-numeric: tabular-nums;
+  }
+  .song { flex: 1; min-width: 0; }
+  .song .title { font-weight: 600; }
+  .song .release { display: block; color: var(--sub); font-size: .85rem; line-height: 1.5; }
+  .encore-sep {
+    text-align: center; color: var(--sub); font-size: .88rem;
+    letter-spacing: .2em; padding: 14px 0 2px;
+  }
 </style>
 </head>
 <body>
 <main>
   <h1>平沢進ライブ・セトリ統計</h1>
-  <p class="meta" id="scope"></p>
+  <p class="scope" id="scope"></p>
   <div id="concerts"></div>
 </main>
 <script>
@@ -34,49 +91,79 @@ fetch('data.json').then(r => r.json()).then(data => {
   const root = document.getElementById('concerts');
   for (const c of data.concerts) {
     const sec = document.createElement('section');
-    const h = document.createElement('h2');
-    h.textContent = c.title + ' — ' + c.date + ' ' + c.venue;
-    sec.appendChild(h);
-    if (c.note) {
-      const p = document.createElement('p');
-      p.className = 'meta';
-      p.textContent = c.note + ' / ' + c.artist + ' / 全' + c.setlist.length + '曲';
-      sec.appendChild(p);
-    }
+    sec.className = 'card';
+
+    const t = document.createElement('p');
+    t.className = 'concert-title';
+    t.textContent = c.title;
+    sec.appendChild(t);
+    const meta = document.createElement('p');
+    meta.className = 'concert-meta';
+    meta.textContent = c.date + '　' + c.venue + '　' + c.artist + '　全' + c.setlist.length + '曲' + (c.note ? '　' + c.note : '');
+    sec.appendChild(meta);
+
     // 参照盤別の割合
+    const h1 = document.createElement('h3');
+    h1.textContent = '参照盤の割合';
+    sec.appendChild(h1);
     const counts = new Map();
     for (const s of c.setlist) counts.set(s.release, (counts.get(s.release) || 0) + 1);
     const sorted = [...counts.entries()].sort((a, b) => b[1] - a[1]);
-    const stats = document.createElement('div');
     for (const [rel, n] of sorted) {
       const pct = Math.round(n / c.setlist.length * 100);
-      const row = document.createElement('div');
-      row.className = 'bar-row';
-      row.innerHTML = '<span class="bar-label"></span><span class="bar-track"><span class="bar-fill" style="display:block;width:' + pct + '%"></span></span><span class="bar-val">' + n + '曲 ' + pct + '%</span>';
-      row.querySelector('.bar-label').textContent = rel;
-      stats.appendChild(row);
+      const bar = document.createElement('div');
+      bar.className = 'bar';
+      const head = document.createElement('div');
+      head.className = 'bar-head';
+      const name = document.createElement('span');
+      name.className = 'bar-name';
+      name.textContent = rel;
+      const val = document.createElement('span');
+      val.className = 'bar-val';
+      val.innerHTML = '<b>' + n + '曲</b> ' + pct + '%';
+      head.appendChild(name); head.appendChild(val);
+      const track = document.createElement('div');
+      track.className = 'bar-track';
+      const fill = document.createElement('span');
+      fill.className = 'bar-fill';
+      fill.style.width = pct + '%';
+      track.appendChild(fill);
+      bar.appendChild(head); bar.appendChild(track);
+      sec.appendChild(bar);
     }
-    sec.appendChild(stats);
-    // セトリ表
-    const table = document.createElement('table');
-    table.innerHTML = '<tr><th>#</th><th>曲</th><th>演奏バージョン</th><th>参照盤</th></tr>';
+
+    // セトリ
+    const h2 = document.createElement('h3');
+    h2.textContent = 'セットリスト';
+    sec.appendChild(h2);
+    const ol = document.createElement('ol');
+    ol.className = 'setlist';
+    let encoreShown = false;
     for (const s of c.setlist) {
-      const tr = document.createElement('tr');
-      const cells = [String(s.no), s.song, s.version, s.release];
-      cells.forEach((v, i) => {
-        const td = document.createElement('td');
-        td.textContent = v;
-        if (i === 1 && s.encore) {
-          const sp = document.createElement('span');
-          sp.className = 'encore';
-          sp.textContent = ' (encore)';
-          td.appendChild(sp);
-        }
-        tr.appendChild(td);
-      });
-      table.appendChild(tr);
+      if (s.encore && !encoreShown) {
+        encoreShown = true;
+        const sep = document.createElement('div');
+        sep.className = 'encore-sep';
+        sep.textContent = '— アンコール —';
+        ol.appendChild(sep);
+      }
+      const li = document.createElement('li');
+      const no = document.createElement('span');
+      no.className = 'no';
+      no.textContent = s.no;
+      const song = document.createElement('span');
+      song.className = 'song';
+      const title = document.createElement('span');
+      title.className = 'title';
+      title.textContent = s.title;
+      const rel = document.createElement('span');
+      rel.className = 'release';
+      rel.textContent = s.release;
+      song.appendChild(title); song.appendChild(rel);
+      li.appendChild(no); li.appendChild(song);
+      ol.appendChild(li);
     }
-    sec.appendChild(table);
+    sec.appendChild(ol);
     root.appendChild(sec);
   }
 });
