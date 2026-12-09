@@ -7,76 +7,85 @@
 <style>
   :root {
     color-scheme: light dark;
-    --bg: #f4f4f6;
-    --card: #ffffff;
-    --text: #1a1a1e;
-    --sub: #5c5c66;
-    --line: #d9d9e0;
-    --accent: #2f6fb2;
-    --track: #e4e4ea;
+    --bg: #faf6ef;
+    --card: #fffdf9;
+    --text: #33302a;
+    --sub: #8a8378;
+    --line: #eee5d8;
+    --accent: #c2703d;
+    --accent-soft: #f3e3d3;
+    --track: #f0e8db;
+    --shadow: 0 2px 14px rgba(120, 90, 40, .08);
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #141417;
-      --card: #1e1e23;
-      --text: #f0f0f3;
-      --sub: #a5a5b0;
-      --line: #34343d;
-      --accent: #6ea8dd;
-      --track: #2c2c34;
+      --bg: #1c1a17;
+      --card: #262320;
+      --text: #ece7de;
+      --sub: #a39a8c;
+      --line: #3a362f;
+      --accent: #dd9260;
+      --accent-soft: #3d2f24;
+      --track: #35312b;
+      --shadow: 0 2px 14px rgba(0, 0, 0, .35);
     }
   }
   * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
   body {
-    font-family: system-ui, -apple-system, "Hiragino Kaku Gothic ProN", sans-serif;
-    margin: 0; padding: 24px 16px 48px;
+    font-family: system-ui, -apple-system, "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
     background: var(--bg); color: var(--text);
-    font-size: 17px; line-height: 1.75;
+    font-size: 17px; line-height: 1.8;
+    padding: 20px 10px 56px;
   }
-  main { max-width: 720px; margin: 0 auto; }
-  h1 { font-size: 1.5rem; line-height: 1.4; margin: 0 0 4px; }
-  .scope { color: var(--sub); font-size: .9rem; margin: 0 0 24px; }
+  main { width: 100%; max-width: 760px; margin: 0 auto; }
+  h1 { font-size: 1.45rem; line-height: 1.4; margin: 4px 6px 2px; font-weight: 700; }
+  .scope { color: var(--sub); font-size: .88rem; margin: 0 6px 20px; }
   section.card {
     background: var(--card);
-    border: 1px solid var(--line);
-    border-radius: 14px;
-    padding: 24px 22px;
-    margin-bottom: 28px;
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    padding: 22px 20px 14px;
+    margin-bottom: 26px;
   }
-  .concert-title { font-size: 1.3rem; font-weight: 700; line-height: 1.45; margin: 0; }
-  .concert-meta { color: var(--sub); font-size: .92rem; margin: 6px 0 0; }
+  .concert-title { font-size: 1.28rem; font-weight: 700; line-height: 1.45; margin: 0; }
+  .concert-meta { color: var(--sub); font-size: .9rem; margin: 4px 0 0; }
   h3 {
-    font-size: 1rem; margin: 28px 0 12px;
-    padding-left: 10px; border-left: 4px solid var(--accent);
-    line-height: 1.4;
+    font-size: 1.02rem; margin: 24px 0 10px; font-weight: 700;
+    display: flex; align-items: center; gap: 8px;
   }
-  /* 割合バー */
-  .bar { margin: 0 0 14px; }
-  .bar-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
-  .bar-name { font-size: .98rem; }
-  .bar-val { font-size: .92rem; color: var(--sub); white-space: nowrap; }
-  .bar-val b { color: var(--text); font-size: 1rem; }
-  .bar-track { height: 10px; background: var(--track); border-radius: 5px; overflow: hidden; margin-top: 4px; }
-  .bar-fill { display: block; height: 100%; background: var(--accent); border-radius: 5px; }
+  h3::before {
+    content: ""; width: 9px; height: 9px; border-radius: 50%;
+    background: var(--accent); flex: 0 0 auto;
+  }
   /* セトリ */
   ol.setlist { list-style: none; margin: 0; padding: 0; }
   ol.setlist li {
-    display: flex; gap: 14px; align-items: baseline;
-    padding: 11px 2px;
-    border-bottom: 1px solid var(--line);
+    display: flex; gap: 12px; align-items: baseline;
+    padding: 10px 2px;
+    border-bottom: 1px dashed var(--line);
   }
   ol.setlist li:last-child { border-bottom: none; }
   .no {
-    flex: 0 0 2em; text-align: right;
-    color: var(--sub); font-size: .9rem; font-variant-numeric: tabular-nums;
+    flex: 0 0 1.9em; text-align: right;
+    color: var(--sub); font-size: .88rem; font-variant-numeric: tabular-nums;
   }
-  .song { flex: 1; min-width: 0; }
+  .song { flex: 1; min-width: 0; overflow-wrap: anywhere; }
   .song .title { font-weight: 600; }
-  .song .release { display: block; color: var(--sub); font-size: .85rem; line-height: 1.5; }
+  .song .sub { display: block; color: var(--sub); font-size: .84rem; line-height: 1.55; }
   .encore-sep {
-    text-align: center; color: var(--sub); font-size: .88rem;
-    letter-spacing: .2em; padding: 14px 0 2px;
+    text-align: center; color: var(--sub); font-size: .86rem;
+    letter-spacing: .18em; padding: 12px 0 2px;
   }
+  /* 割合バー */
+  .bar { margin: 0 0 12px; }
+  .bar-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .bar-name { font-size: .95rem; }
+  .bar-val { font-size: .88rem; color: var(--sub); white-space: nowrap; }
+  .bar-val b { color: var(--text); }
+  .bar-track { height: 9px; background: var(--track); border-radius: 99px; overflow: hidden; margin-top: 3px; }
+  .bar-fill { display: block; height: 100%; background: var(--accent); border-radius: 99px; }
+  .note { color: var(--sub); font-size: .85rem; }
 </style>
 </head>
 <body>
@@ -86,10 +95,24 @@
   <div id="concerts"></div>
 </main>
 <script>
-fetch('data.json?v=20261209-2', { cache: 'no-store' }).then(r => r.json()).then(data => {
+fetch('data.json?v=20261209-3', { cache: 'no-store' }).then(r => r.json()).then(data => {
   document.getElementById('scope').textContent = '対象: ' + data.scope;
   const root = document.getElementById('concerts');
-  for (const c of data.concerts) {
+  const concerts = [...data.concerts].sort((a, b) => b.date.localeCompare(a.date));
+
+  // 曲ごとの前回披露を計算（登録済み公演の中から）
+  function prevPerformance(concert, songName) {
+    let best = null;
+    for (const c of concerts) {
+      if (c.date >= concert.date) continue;
+      if (c.setlist.some(s => s.song === songName)) {
+        if (!best || c.date > best.date) best = c;
+      }
+    }
+    return best;
+  }
+
+  for (const c of concerts) {
     const sec = document.createElement('section');
     sec.className = 'card';
 
@@ -102,10 +125,44 @@ fetch('data.json?v=20261209-2', { cache: 'no-store' }).then(r => r.json()).then(
     meta.textContent = c.date + '　' + c.venue + '　' + c.artist + '　全' + c.setlist.length + '曲' + (c.note ? '　' + c.note : '');
     sec.appendChild(meta);
 
-    // 参照盤別の割合
-    const h1 = document.createElement('h3');
-    h1.textContent = '参照盤の割合';
-    sec.appendChild(h1);
+    // セトリ（優先）
+    const hSet = document.createElement('h3');
+    hSet.textContent = 'セットリスト';
+    sec.appendChild(hSet);
+    const ol = document.createElement('ol');
+    ol.className = 'setlist';
+    let encoreShown = false;
+    for (const s of c.setlist) {
+      if (s.encore && !encoreShown) {
+        encoreShown = true;
+        const sep = document.createElement('div');
+        sep.className = 'encore-sep';
+        sep.textContent = '— アンコール —';
+        ol.appendChild(sep);
+      }
+      const li = document.createElement('li');
+      const no = document.createElement('span');
+      no.className = 'no';
+      no.textContent = s.no;
+      const song = document.createElement('span');
+      song.className = 'song';
+      const title = document.createElement('span');
+      title.className = 'title';
+      title.textContent = s.title || s.version || s.song || '';
+      const sub = document.createElement('span');
+      sub.className = 'sub';
+      const prev = prevPerformance(c, s.song);
+      sub.textContent = s.release + (prev ? '　／　前回：' + prev.title + '（' + prev.date + '）' : '');
+      song.appendChild(title); song.appendChild(sub);
+      li.appendChild(no); li.appendChild(song);
+      ol.appendChild(li);
+    }
+    sec.appendChild(ol);
+
+    // 参照盤の割合
+    const hBar = document.createElement('h3');
+    hBar.textContent = '参照盤の割合';
+    sec.appendChild(hBar);
     const counts = new Map();
     for (const s of c.setlist) counts.set(s.release, (counts.get(s.release) || 0) + 1);
     const sorted = [...counts.entries()].sort((a, b) => b[1] - a[1]);
@@ -132,38 +189,6 @@ fetch('data.json?v=20261209-2', { cache: 'no-store' }).then(r => r.json()).then(
       sec.appendChild(bar);
     }
 
-    // セトリ
-    const h2 = document.createElement('h3');
-    h2.textContent = 'セットリスト';
-    sec.appendChild(h2);
-    const ol = document.createElement('ol');
-    ol.className = 'setlist';
-    let encoreShown = false;
-    for (const s of c.setlist) {
-      if (s.encore && !encoreShown) {
-        encoreShown = true;
-        const sep = document.createElement('div');
-        sep.className = 'encore-sep';
-        sep.textContent = '— アンコール —';
-        ol.appendChild(sep);
-      }
-      const li = document.createElement('li');
-      const no = document.createElement('span');
-      no.className = 'no';
-      no.textContent = s.no;
-      const song = document.createElement('span');
-      song.className = 'song';
-      const title = document.createElement('span');
-      title.className = 'title';
-      title.textContent = s.title || s.version || s.song || '';
-      const rel = document.createElement('span');
-      rel.className = 'release';
-      rel.textContent = s.release;
-      song.appendChild(title); song.appendChild(rel);
-      li.appendChild(no); li.appendChild(song);
-      ol.appendChild(li);
-    }
-    sec.appendChild(ol);
     root.appendChild(sec);
   }
 });
