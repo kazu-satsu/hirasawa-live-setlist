@@ -3707,32 +3707,32 @@
      "date": "2018-11-16",
      "label": "11.16",
      "venue": "Zepp Tokyo",
-     "note": "東京公演1日目。13曲目以降はsetlist.fmの曲数（本編16＋アンコール2）・DVD特典曲・大阪公演の構成からの推定",
-     "source": "https://www.setlist.fm/setlist/susumu-hirasawa/2018/zepp-tokyo-tokyo-japan-b5581d6.html",
+     "note": "",
+     "source": "https://www.livefans.jp/events/953245",
      "setlist": [
       {
        "no": 1,
-       "title": "いまわし電話",
-       "song": "いまわし電話",
-       "release": "Potpourri"
+       "title": "HUMAN-LE",
+       "song": "HUMAN-LE",
+       "release": "回＝回"
       },
       {
        "no": 2,
-       "title": "гипноза",
-       "song": "гипноза",
+       "title": "109号区の氾濫",
+       "song": "109号区の氾濫",
        "release": "гипноза"
       },
       {
        "no": 3,
-       "title": "アンチビストロン",
-       "song": "アンチビストロン",
-       "release": "ビストロン"
-      },
-      {
-       "no": 4,
        "title": "TRAVELATOR",
        "song": "TRAVELATOR",
        "release": "回＝回"
+      },
+      {
+       "no": 4,
+       "title": "アンチ・ビストロン",
+       "song": "アンチビストロン",
+       "release": "ビストロン"
       },
       {
        "no": 5,
@@ -3742,9 +3742,9 @@
       },
       {
        "no": 6,
-       "title": "HUMAN-LE",
-       "song": "HUMAN-LE",
-       "release": "回＝回"
+       "title": "いまわし電話",
+       "song": "いまわし電話",
+       "release": "Potpourri"
       },
       {
        "no": 7,
@@ -3760,8 +3760,8 @@
       },
       {
        "no": 9,
-       "title": "109号区の氾濫",
-       "song": "109号区の氾濫",
+       "title": "гипноза",
+       "song": "гипноза",
        "release": "гипноза"
       },
       {
@@ -3808,16 +3808,16 @@
       },
       {
        "no": 17,
-       "title": "それ行け！Halycon",
-       "song": "それ行け！Halycon",
+       "title": "白く巨大で",
+       "song": "白く巨大で",
        "release": "гипноза",
        "encore": true
       },
       {
        "no": 18,
-       "title": "アンチモネシア",
-       "song": "アンチモネシア",
-       "release": "ビストロン",
+       "title": "それ行け!Halycon",
+       "song": "それ行け！Halycon",
+       "release": "гипноза",
        "encore": true
       }
      ]
@@ -3826,31 +3826,31 @@
      "date": "2018-11-17",
      "label": "11.17",
      "venue": "Zepp Tokyo",
-     "note": "東京公演2日目。13曲目以降はsetlist.fmの曲数（本編16＋アンコール2）・DVD特典曲・大阪2日目/豊洲の構成からの推定",
-     "source": "https://www.setlist.fm/setlist/susumu-hirasawa/2018/zepp-tokyo-tokyo-japan-35581cb.html",
+     "note": "",
+     "source": "https://www.livefans.jp/events/953246",
      "setlist": [
       {
        "no": 1,
-       "title": "2D or not 2D",
-       "song": "2D OR NOT 2D",
-       "release": "P-MODEL"
+       "title": "遮眼大師",
+       "song": "遮眼大師",
+       "release": "回＝回"
       },
       {
        "no": 2,
-       "title": "Big Brother",
-       "song": "Big Brother",
-       "release": "ビストロン"
+       "title": "OPUS",
+       "song": "OPUS",
+       "release": "回＝回"
       },
       {
        "no": 3,
-       "title": "幽霊飛行機",
-       "song": "幽霊飛行機",
+       "title": "TRAVELATOR",
+       "song": "TRAVELATOR",
        "release": "回＝回"
       },
       {
        "no": 4,
-       "title": "TRAVELATOR",
-       "song": "TRAVELATOR",
+       "title": "幽霊飛行機",
+       "song": "幽霊飛行機",
        "release": "回＝回"
       },
       {
@@ -3861,9 +3861,9 @@
       },
       {
        "no": 6,
-       "title": "遮眼大師",
-       "song": "遮眼大師",
-       "release": "回＝回"
+       "title": "2D OR NOT 2D",
+       "song": "2D OR NOT 2D",
+       "release": "P-MODEL"
       },
       {
        "no": 7,
@@ -3879,9 +3879,9 @@
       },
       {
        "no": 9,
-       "title": "OPUS",
-       "song": "OPUS",
-       "release": "回＝回"
+       "title": "Big Brother",
+       "song": "Big Brother",
+       "release": "ビストロン"
       },
       {
        "no": 10,
@@ -3903,9 +3903,9 @@
       },
       {
        "no": 13,
-       "title": "Timelineの東",
-       "song": "Timelineの東",
-       "release": "гипноза"
+       "title": "OH MAMA!",
+       "song": "OH MAMA!",
+       "release": "ONE PATTERN"
       },
       {
        "no": 14,
@@ -3915,7 +3915,7 @@
       },
       {
        "no": 15,
-       "title": "それ行け！Halycon",
+       "title": "それ行け!Halycon",
        "song": "それ行け！Halycon",
        "release": "гипноза"
       },
@@ -3945,20 +3945,20 @@
      "date": "2019-01-14",
      "label": "1.14",
      "venue": "豊洲PIT",
-     "note": "追加公演。DVD『LIVE回＝回』本編収録",
-     "source": "https://amass.jp/161332/",
+     "note": "追加公演",
+     "source": "https://www.livefans.jp/events/1046014",
      "setlist": [
       {
        "no": 1,
-       "title": "回収船",
-       "song": "回収船",
-       "release": "音楽産業廃棄物〜P-MODEL OR DIE"
+       "title": "亜呼吸ユリア",
+       "song": "亜呼吸ユリア",
+       "release": "回＝回"
       },
       {
        "no": 2,
-       "title": "Big Brother",
-       "song": "Big Brother",
-       "release": "ビストロン"
+       "title": "TRAVELATOR",
+       "song": "TRAVELATOR",
+       "release": "回＝回"
       },
       {
        "no": 3,
@@ -3968,9 +3968,9 @@
       },
       {
        "no": 4,
-       "title": "TRAVELATOR",
-       "song": "TRAVELATOR",
-       "release": "回＝回"
+       "title": "Big Brother",
+       "song": "Big Brother",
+       "release": "ビストロン"
       },
       {
        "no": 5,
@@ -3980,9 +3980,9 @@
       },
       {
        "no": 6,
-       "title": "遮眼大師",
-       "song": "遮眼大師",
-       "release": "回＝回"
+       "title": "排時光",
+       "song": "排時光",
+       "release": "гипноза"
       },
       {
        "no": 7,
@@ -3992,9 +3992,9 @@
       },
       {
        "no": 8,
-       "title": "排時光",
-       "song": "排時光",
-       "release": "гипноза"
+       "title": "遮眼大師",
+       "song": "遮眼大師",
+       "release": "回＝回"
       },
       {
        "no": 9,
@@ -4004,9 +4004,9 @@
       },
       {
        "no": 10,
-       "title": "亜呼吸ユリア",
-       "song": "亜呼吸ユリア",
-       "release": "回＝回"
+       "title": "回収船",
+       "song": "回収船",
+       "release": "音楽産業廃棄物〜P-MODEL OR DIE"
       },
       {
        "no": 11,
@@ -4034,7 +4034,7 @@
       },
       {
        "no": 15,
-       "title": "それ行け! Halycon",
+       "title": "それ行け!Halycon",
        "song": "それ行け！Halycon",
        "release": "гипноза"
       },
