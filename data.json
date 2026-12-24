@@ -10859,45 +10859,6 @@
    ]
   },
   {
-   "name": "'98夏「ベルセルク」エンジョイ&エキサイティングフェスティバル",
-   "artist": "平沢進",
-   "concerts": [
-    {
-     "date": "1998-08-28",
-     "label": "8.28",
-     "venue": "有楽町・よみうりホール",
-     "note": "アニメ「ベルセルク」イベントでのミニ・ライブ",
-     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
-     "setlist": [
-      {
-       "no": 1,
-       "title": "BERSERK―Forces―（New Ver）",
-       "song": "BERSERK -Forces-",
-       "release": "救済の技法"
-      },
-      {
-       "no": 2,
-       "title": "救済の技法",
-       "song": "救済の技法",
-       "release": "救済の技法"
-      },
-      {
-       "no": 3,
-       "title": "庭師KING",
-       "song": "庭師KING",
-       "release": "救済の技法"
-      },
-      {
-       "no": 4,
-       "title": "TOWN-0 PHASE-5",
-       "song": "TOWN-0 PHASE-5",
-       "release": "救済の技法"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "name": "INTERACTIVE LIVE SHOW Vol.5 SIREN",
    "artist": "平沢進",
    "concerts": [
@@ -11266,33 +11227,6 @@
        "song": "ハルディン・ホテル",
        "release": "時空の水",
        "encore": true
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "POSITION",
-   "artist": "平沢進",
-   "concerts": [
-    {
-     "date": "1995-04-09",
-     "label": "4.9",
-     "venue": "クラブ・チッタ川崎",
-     "note": "イベント出演（共演: THE MAD CAPSULE MARKET'S, THE YELLOW MONKEY, SOFT BALLETほか）。女装した福間創と共に「Recall～Archetype Engine」のみ演奏",
-     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
-     "setlist": [
-      {
-       "no": 1,
-       "title": "Recall",
-       "song": "Recall",
-       "release": "Sim City"
-      },
-      {
-       "no": 2,
-       "title": "Archetype Engine",
-       "song": "Archetype Engine",
-       "release": "Sim City"
       }
      ]
     }
@@ -12450,33 +12384,6 @@
    ]
   },
   {
-   "name": "ERROR OF INFORMATION 待機",
-   "artist": "平沢進",
-   "concerts": [
-    {
-     "date": "1993-10-11",
-     "label": "10.11",
-     "venue": "日比谷野外音楽堂",
-     "note": "共演:コP-MODEL,KATANA,4-D,P-MODEL,ザ・グルーヴァーズ,プノンペンモデル,ヒア・イズ・エデン。平沢ソロの演奏曲目",
-     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
-     "setlist": [
-      {
-       "no": 1,
-       "title": "Fire Drill（力の唄）",
-       "song": "力の唄",
-       "release": "AURORA"
-      },
-      {
-       "no": 2,
-       "title": "LOVE SONG",
-       "song": "LOVE SONG",
-       "release": "AURORA"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "name": "I3DAYS'92",
    "artist": "平沢進",
    "concerts": [
@@ -12884,33 +12791,6 @@
    ]
   },
   {
-   "name": "SOFT BALLET meets 平沢進",
-   "artist": "平沢進",
-   "concerts": [
-    {
-     "date": "1991-09-30",
-     "label": "9.30",
-     "venue": "新宿・日清パワーステーション",
-     "note": "ソフト・バレエのライヴにゲスト出演。お互いの曲を演奏、ソフト・バレエがアレンジ。TVK『ライブトマト』公録",
-     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
-     "setlist": [
-      {
-       "no": 1,
-       "title": "スケルトン・コースト公園",
-       "song": "スケルトン・コースト公園",
-       "release": "時空の水"
-      },
-      {
-       "no": 2,
-       "title": "嵐の海",
-       "song": "嵐の海",
-       "release": "ヴァーチュアル・ラビット"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "name": "ヴァーチュアル・ラビット・ツアー",
    "artist": "平沢進",
    "concerts": [
@@ -13213,117 +13093,6 @@
      "label": "12.11",
      "venue": "大阪・MIDシアター",
      "note": "セトリ記録なし（公演の存在のみ確認）",
-     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
-     "setlist": []
-    }
-   ]
-  },
-  {
-   "name": "中日本自動車短期大学学園祭",
-   "artist": "平沢進",
-   "concerts": [
-    {
-     "date": "1990-10-21",
-     "label": "10.21",
-     "venue": "中日本自動車短期大学",
-     "note": "学園祭出演。セトリ記録なし（公演の存在のみ確認）",
-     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
-     "setlist": []
-    }
-   ]
-  },
-  {
-   "name": "ERROR FORCE",
-   "artist": "平沢進",
-   "concerts": [
-    {
-     "date": "1990-09-23",
-     "label": "9.23",
-     "venue": "日比谷野外音楽堂",
-     "note": "平沢進プロデュースのイベント。共演:ヒカシュー,ヒア・イズ・エデン,P-MODEL,戸川純。平沢ソロの演奏曲目",
-     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
-     "setlist": [
-      {
-       "no": 1,
-       "title": "ハルディン・ホテル",
-       "song": "ハルディン・ホテル",
-       "release": "時空の水"
-      },
-      {
-       "no": 2,
-       "title": "コヨーテ",
-       "song": "コヨーテ",
-       "release": "時空の水"
-      },
-      {
-       "no": 3,
-       "title": "ソーラ・レイ",
-       "song": "ソーラ・レイ",
-       "release": "時空の水"
-      },
-      {
-       "no": 4,
-       "title": "夢みる機械",
-       "song": "夢みる機械",
-       "release": "サイエンスの幽霊"
-      },
-      {
-       "no": 5,
-       "title": "ロケット",
-       "song": "ロケット",
-       "release": "サイエンスの幽霊"
-      },
-      {
-       "no": 6,
-       "title": "世界タービン",
-       "song": "世界タービン",
-       "release": "サイエンスの幽霊"
-      },
-      {
-       "no": 7,
-       "title": "仕事場はタブー",
-       "song": "仕事場はタブー",
-       "release": "時空の水"
-      },
-      {
-       "no": 8,
-       "title": "カウボーイとインディアン",
-       "song": "カウボーイとインディアン",
-       "release": "サイエンスの幽霊"
-      },
-      {
-       "no": 9,
-       "title": "QUIT",
-       "song": "QUIT",
-       "release": "サイエンスの幽霊"
-      },
-      {
-       "no": 10,
-       "title": "OH MAMA!",
-       "song": "OH MAMA!",
-       "release": "ONE PATTERN",
-       "encore": true
-      },
-      {
-       "no": 11,
-       "title": "フィッシュ・ソング",
-       "song": "フィッシュ・ソング",
-       "release": "サイエンスの幽霊",
-       "encore": true
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "人間大地・めざめの里 Festival'90",
-   "artist": "平沢進",
-   "concerts": [
-    {
-     "date": "1990-07-29",
-     "label": "7.29",
-     "venue": "群馬県吾妻郡・めざめの里",
-     "note": "フェス出演。セトリ記録なし（公演の存在のみ確認）",
      "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
      "setlist": []
     }
@@ -13687,114 +13456,6 @@
    ]
   },
   {
-   "name": "across the forewaters",
-   "artist": "平沢進",
-   "concerts": [
-    {
-     "date": "1989-11-05",
-     "label": "11.5",
-     "venue": "江古田・日本大学芸術学部大講堂",
-     "note": "学園祭公演",
-     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
-     "setlist": [
-      {
-       "no": 1,
-       "title": "フィッシュ・ソング",
-       "song": "フィッシュ・ソング",
-       "release": "サイエンスの幽霊"
-      },
-      {
-       "no": 2,
-       "title": "ハルディン・ホテル",
-       "song": "ハルディン・ホテル",
-       "release": "時空の水"
-      },
-      {
-       "no": 3,
-       "title": "コヨーテ",
-       "song": "コヨーテ",
-       "release": "時空の水"
-      },
-      {
-       "no": 4,
-       "title": "デューン",
-       "song": "デューン",
-       "release": "時空の水"
-      },
-      {
-       "no": 5,
-       "title": "LEAK",
-       "song": "LEAK",
-       "release": "KARKADOR"
-      },
-      {
-       "no": 6,
-       "title": "仕事場はタブー",
-       "song": "仕事場はタブー",
-       "release": "時空の水"
-      },
-      {
-       "no": 7,
-       "title": "魂のふる里",
-       "song": "魂のふる里",
-       "release": "時空の水"
-      },
-      {
-       "no": 8,
-       "title": "金星",
-       "song": "金星",
-       "release": "時空の水"
-      },
-      {
-       "no": 9,
-       "title": "フローズン・ビーチ",
-       "song": "フローズン・ビーチ",
-       "release": "時空の水"
-      },
-      {
-       "no": 10,
-       "title": "ソーラ・レイ",
-       "song": "ソーラ・レイ",
-       "release": "時空の水"
-      },
-      {
-       "no": 11,
-       "title": "サイボーグ",
-       "song": "サイボーグ",
-       "release": "KARKADOR"
-      },
-      {
-       "no": 12,
-       "title": "スケルトン・コースト公園",
-       "song": "スケルトン・コースト公園",
-       "release": "時空の水"
-      },
-      {
-       "no": 13,
-       "title": "Perspective II",
-       "song": "PERSPECTIVE II",
-       "release": "Perspective",
-       "encore": true
-      },
-      {
-       "no": 14,
-       "title": "Zebra",
-       "song": "Zebra",
-       "release": "ONE PATTERN",
-       "encore": true
-      },
-      {
-       "no": 15,
-       "title": "時空の水",
-       "song": "時空の水",
-       "release": "時空の水",
-       "encore": true
-      }
-     ]
-    }
-   ]
-  },
-  {
    "name": "第2回“時空の水”ツアー",
    "artist": "平沢進",
    "concerts": [
@@ -14052,39 +13713,6 @@
       },
       {
        "no": 9,
-       "title": "金星",
-       "song": "金星",
-       "release": "時空の水"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "人間大地・めざめの里 Festival'89",
-   "artist": "平沢進",
-   "concerts": [
-    {
-     "date": "1989-07-30",
-     "label": "7.30",
-     "venue": "群馬県吾妻郡・めざめの里",
-     "note": "フェス出演。この日のみ平沢進＋秋元一秀（B）",
-     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
-     "setlist": [
-      {
-       "no": 1,
-       "title": "魂のふる里",
-       "song": "魂のふる里",
-       "release": "時空の水"
-      },
-      {
-       "no": 2,
-       "title": "フィッシュ・ソング",
-       "song": "フィッシュ・ソング",
-       "release": "サイエンスの幽霊"
-      },
-      {
-       "no": 3,
        "title": "金星",
        "song": "金星",
        "release": "時空の水"
