@@ -35,6 +35,3179 @@
  },
  "lives": [
   {
+   "name": "開錠系亞種音",
+   "artist": "平沢進＋会人",
+   "concerts": [
+    {
+     "date": "2026-07-26",
+     "label": "7.26",
+     "venue": "苗場スキー場 GREEN STAGE",
+     "note": "FUJI ROCK FESTIVAL '26。アンコールなし",
+     "source": "https://note.com/kasiko/n/n555a5b951e5c",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "DUSToidよ歩行は快適か？",
+       "song": "DUSToidよ歩行は快適か？",
+       "release": "音楽産業廃棄物〜P-MODEL OR DIE"
+      },
+      {
+       "no": 2,
+       "title": "達人の山",
+       "song": "達人の山",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 3,
+       "title": "OH MAMA!",
+       "song": "OH MAMA!",
+       "release": "ONE PATTERN"
+      },
+      {
+       "no": 4,
+       "title": "ルベド（赤化）",
+       "song": "ルベド（赤化）",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 5,
+       "title": "パルテノン",
+       "song": "パルテノン",
+       "release": "unZIP"
+      },
+      {
+       "no": 6,
+       "title": "夢みる機械",
+       "song": "夢みる機械",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 7,
+       "title": "Julia Bird",
+       "song": "Julia Bird",
+       "release": "舟"
+      },
+      {
+       "no": 8,
+       "title": "Nurse Cafe",
+       "song": "Nurse Cafe",
+       "release": "SIREN"
+      },
+      {
+       "no": 9,
+       "title": "Caravan",
+       "song": "Caravan",
+       "release": "Sim City"
+      },
+      {
+       "no": 10,
+       "title": "OPUS",
+       "song": "OPUS",
+       "release": "回＝回"
+      },
+      {
+       "no": 11,
+       "title": "遮眼大師",
+       "song": "遮眼大師",
+       "release": "回＝回"
+      },
+      {
+       "no": 12,
+       "title": "BERSERK―Forces―",
+       "song": "BERSERK -Forces-",
+       "release": "シングル『BERSERK -Forces-』"
+      },
+      {
+       "no": 13,
+       "title": "救済の技法",
+       "song": "救済の技法",
+       "release": "救済の技法"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "タオの3つのエコー 東京",
+   "artist": "平沢進＋会人",
+   "concerts": [
+    {
+     "date": "2026-04-01",
+     "label": "4.1",
+     "venue": "Spotify O-EAST",
+     "note": "",
+     "source": "https://note.com/piharose/n/nfc5647545f9a",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "ENOLA",
+       "song": "ENOLA",
+       "release": "電子悲劇/〜ENOLA"
+      },
+      {
+       "no": 2,
+       "title": "TOWN-0 PHASE-5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法"
+      },
+      {
+       "no": 3,
+       "title": "アディオス",
+       "song": "アディオス",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 4,
+       "title": "白虎野の娘",
+       "song": "白虎野の娘",
+       "release": "パプリカ オリジナルサウンドトラック"
+      },
+      {
+       "no": 5,
+       "title": "Kingdom",
+       "song": "Kingdom",
+       "release": "Sim City"
+      },
+      {
+       "no": 6,
+       "title": "死のない男",
+       "song": "死のない男",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 7,
+       "title": "夢みる機械",
+       "song": "夢みる機械",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 8,
+       "title": "現象の花の秘密-E",
+       "song": "現象の花の秘密-E",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 9,
+       "title": "論理空軍",
+       "song": "論理空軍",
+       "release": "音楽産業廃棄物～P-MODEL OR DIE"
+      },
+      {
+       "no": 10,
+       "title": "フ・ル・ヘッ・ヘッ・ヘッ",
+       "song": "フ・ル・ヘッ・ヘッ・ヘッ",
+       "release": "ANOTHER GAME"
+      },
+      {
+       "no": 11,
+       "title": "賢者のプロペラ-1",
+       "song": "賢者のプロペラ",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 12,
+       "title": "白く巨大で",
+       "song": "白く巨大で",
+       "release": "гипноза"
+      },
+      {
+       "no": 13,
+       "title": "庭師KING",
+       "song": "庭師KING",
+       "release": "救済の技法"
+      },
+      {
+       "no": 14,
+       "title": "ロタティオン",
+       "song": "ロタティオン",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 15,
+       "title": "アンチモネシア",
+       "song": "アンチモネシア",
+       "release": "ビストロン",
+       "encore": true
+      },
+      {
+       "no": 16,
+       "title": "TIMELINEの終わり",
+       "song": "TIMELINEの終わり",
+       "release": "BEACON",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2026-04-02",
+     "label": "4.2昼",
+     "venue": "Spotify O-EAST",
+     "note": "",
+     "source": "https://note.com/kyonphoto/n/n960fc2fb01cc",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "ENOLA",
+       "song": "ENOLA",
+       "release": "電子悲劇/〜ENOLA"
+      },
+      {
+       "no": 2,
+       "title": "TOWN-0 PHASE-5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法"
+      },
+      {
+       "no": 3,
+       "title": "アディオス",
+       "song": "アディオス",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 4,
+       "title": "白虎野の娘",
+       "song": "白虎野の娘",
+       "release": "パプリカ オリジナルサウンドトラック"
+      },
+      {
+       "no": 5,
+       "title": "Kingdom",
+       "song": "Kingdom",
+       "release": "Sim City"
+      },
+      {
+       "no": 6,
+       "title": "死のない男",
+       "song": "死のない男",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 7,
+       "title": "夢みる機械",
+       "song": "夢みる機械",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 8,
+       "title": "現象の花の秘密-E",
+       "song": "現象の花の秘密-E",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 9,
+       "title": "論理空軍",
+       "song": "論理空軍",
+       "release": "音楽産業廃棄物～P-MODEL OR DIE"
+      },
+      {
+       "no": 10,
+       "title": "フ・ル・ヘッ・ヘッ・ヘッ",
+       "song": "フ・ル・ヘッ・ヘッ・ヘッ",
+       "release": "ANOTHER GAME"
+      },
+      {
+       "no": 11,
+       "title": "賢者のプロペラ-1",
+       "song": "賢者のプロペラ",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 12,
+       "title": "白く巨大で",
+       "song": "白く巨大で",
+       "release": "гипноза"
+      },
+      {
+       "no": 13,
+       "title": "庭師KING",
+       "song": "庭師KING",
+       "release": "救済の技法"
+      },
+      {
+       "no": 14,
+       "title": "ロタティオン",
+       "song": "ロタティオン",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 15,
+       "title": "アンチモネシア",
+       "song": "アンチモネシア",
+       "release": "ビストロン",
+       "encore": true
+      },
+      {
+       "no": 16,
+       "title": "TIMELINEの終わり",
+       "song": "TIMELINEの終わり",
+       "release": "BEACON",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2026-04-02",
+     "label": "4.2夜",
+     "venue": "Spotify O-EAST",
+     "note": "",
+     "source": "https://note.com/gohan_001/n/n5b397c7562cf",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "ENOLA",
+       "song": "ENOLA",
+       "release": "電子悲劇/〜ENOLA"
+      },
+      {
+       "no": 2,
+       "title": "TOWN-0 PHASE-5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法"
+      },
+      {
+       "no": 3,
+       "title": "アディオス",
+       "song": "アディオス",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 4,
+       "title": "白虎野の娘",
+       "song": "白虎野の娘",
+       "release": "パプリカ オリジナルサウンドトラック"
+      },
+      {
+       "no": 5,
+       "title": "Kingdom",
+       "song": "Kingdom",
+       "release": "Sim City"
+      },
+      {
+       "no": 6,
+       "title": "死のない男",
+       "song": "死のない男",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 7,
+       "title": "夢みる機械",
+       "song": "夢みる機械",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 8,
+       "title": "現象の花の秘密-E",
+       "song": "現象の花の秘密-E",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 9,
+       "title": "論理空軍",
+       "song": "論理空軍",
+       "release": "音楽産業廃棄物～P-MODEL OR DIE"
+      },
+      {
+       "no": 10,
+       "title": "フ・ル・ヘッ・ヘッ・ヘッ",
+       "song": "フ・ル・ヘッ・ヘッ・ヘッ",
+       "release": "ANOTHER GAME"
+      },
+      {
+       "no": 11,
+       "title": "賢者のプロペラ-1",
+       "song": "賢者のプロペラ",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 12,
+       "title": "白く巨大で",
+       "song": "白く巨大で",
+       "release": "гипноза"
+      },
+      {
+       "no": 13,
+       "title": "庭師KING",
+       "song": "庭師KING",
+       "release": "救済の技法"
+      },
+      {
+       "no": 14,
+       "title": "ロタティオン",
+       "song": "ロタティオン",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 15,
+       "title": "アンチモネシア",
+       "song": "アンチモネシア",
+       "release": "ビストロン",
+       "encore": true
+      },
+      {
+       "no": 16,
+       "title": "TIMELINEの終わり",
+       "song": "TIMELINEの終わり",
+       "release": "BEACON",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "unZIP / 非コード人のアコード",
+   "artist": "核P-MODEL",
+   "concerts": [
+    {
+     "date": "2025-12-18",
+     "label": "12.18",
+     "venue": "Zepp Osaka Bayside",
+     "note": "",
+     "source": "https://note.com/gohan_001/n/n47ea3353fc79",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "サイボーグ",
+       "song": "サイボーグ",
+       "release": "KARKADOR"
+      },
+      {
+       "no": 2,
+       "title": "GRID",
+       "song": "GRID",
+       "release": "P-MODEL"
+      },
+      {
+       "no": 3,
+       "title": "Phase-0",
+       "song": "Phase-0",
+       "release": "unZIP"
+      },
+      {
+       "no": 4,
+       "title": "幻想鉄道",
+       "song": "幻想鉄道",
+       "release": "unZIP"
+      },
+      {
+       "no": 5,
+       "title": "ハルディンドーム",
+       "song": "ハルディンドーム",
+       "release": "unZIP"
+      },
+      {
+       "no": 6,
+       "title": "窓際の大惨事",
+       "song": "窓際の大惨事",
+       "release": "unZIP"
+      },
+      {
+       "no": 7,
+       "title": "パルテノン",
+       "song": "パルテノン",
+       "release": "unZIP"
+      },
+      {
+       "no": 8,
+       "title": "Julia Bird",
+       "song": "Julia Bird",
+       "release": "舟"
+      },
+      {
+       "no": 9,
+       "title": "ヴェロニカ",
+       "song": "ヴェロニカ",
+       "release": "unZIP"
+      },
+      {
+       "no": 10,
+       "title": "PHASE-6",
+       "song": "PHASE-6",
+       "release": "unZIP"
+      },
+      {
+       "no": 11,
+       "title": "Solid air",
+       "song": "Solid Air",
+       "release": "Perspective"
+      },
+      {
+       "no": 12,
+       "title": "バイバイHalycon",
+       "song": "バイバイHalycon",
+       "release": "unZIP"
+      },
+      {
+       "no": 13,
+       "title": "Zebra",
+       "song": "Zebra",
+       "release": "ONE PATTERN"
+      },
+      {
+       "no": 14,
+       "title": "Timelineの始まり",
+       "song": "Timelineの始まり",
+       "release": "unZIP"
+      },
+      {
+       "no": 15,
+       "title": "Parallel Kozak",
+       "song": "Parallel Kozak",
+       "release": "гипноза",
+       "encore": true
+      },
+      {
+       "no": 16,
+       "title": "Another Day（還弦ver）",
+       "song": "Another Day",
+       "release": "ONE PATTERN",
+       "encore": true
+      },
+      {
+       "no": 17,
+       "title": "モイポーリア",
+       "song": "モイポーリア",
+       "release": "unZIP",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2025-12-19",
+     "label": "12.19",
+     "venue": "Zepp Osaka Bayside",
+     "note": "",
+     "source": "https://note.com/gohan_001/n/n47ea3353fc79",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "サイボーグ",
+       "song": "サイボーグ",
+       "release": "KARKADOR"
+      },
+      {
+       "no": 2,
+       "title": "Zebra",
+       "song": "Zebra",
+       "release": "ONE PATTERN"
+      },
+      {
+       "no": 3,
+       "title": "幻想鉄道",
+       "song": "幻想鉄道",
+       "release": "unZIP"
+      },
+      {
+       "no": 4,
+       "title": "ハルディンドーム",
+       "song": "ハルディンドーム",
+       "release": "unZIP"
+      },
+      {
+       "no": 5,
+       "title": "Phase-0",
+       "song": "Phase-0",
+       "release": "unZIP"
+      },
+      {
+       "no": 6,
+       "title": "窓際の大惨事",
+       "song": "窓際の大惨事",
+       "release": "unZIP"
+      },
+      {
+       "no": 7,
+       "title": "パルテノン",
+       "song": "パルテノン",
+       "release": "unZIP"
+      },
+      {
+       "no": 8,
+       "title": "モイポーリア",
+       "song": "モイポーリア",
+       "release": "unZIP"
+      },
+      {
+       "no": 9,
+       "title": "ヴェロニカ",
+       "song": "ヴェロニカ",
+       "release": "unZIP"
+      },
+      {
+       "no": 10,
+       "title": "PHASE-6",
+       "song": "PHASE-6",
+       "release": "unZIP"
+      },
+      {
+       "no": 11,
+       "title": "Rocket Shoot Ⅱ",
+       "song": "Rocket Shoot II",
+       "release": "電子悲劇/〜ENOLA"
+      },
+      {
+       "no": 12,
+       "title": "Another Day（還弦ver）",
+       "song": "Another Day",
+       "release": "ONE PATTERN"
+      },
+      {
+       "no": 13,
+       "title": "バイバイHalycon",
+       "song": "バイバイHalycon",
+       "release": "unZIP"
+      },
+      {
+       "no": 14,
+       "title": "Timelineの始まり",
+       "song": "Timelineの始まり",
+       "release": "unZIP"
+      },
+      {
+       "no": 15,
+       "title": "Parallel Kozak",
+       "song": "Parallel Kozak",
+       "release": "гипноза",
+       "encore": true
+      },
+      {
+       "no": 16,
+       "title": "GRID",
+       "song": "GRID",
+       "release": "P-MODEL",
+       "encore": true
+      },
+      {
+       "no": 17,
+       "title": "Julia Bird",
+       "song": "Julia Bird",
+       "release": "舟",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2026-01-23",
+     "label": "1.23",
+     "venue": "豊洲PIT",
+     "note": "",
+     "source": "https://meronoannohito.hatenablog.com/entry/2026/02/06/153622",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "サイボーグ",
+       "song": "サイボーグ",
+       "release": "KARKADOR"
+      },
+      {
+       "no": 2,
+       "title": "Solid Air",
+       "song": "Solid Air",
+       "release": "Perspective"
+      },
+      {
+       "no": 3,
+       "title": "Phase-0",
+       "song": "Phase-0",
+       "release": "unZIP"
+      },
+      {
+       "no": 4,
+       "title": "ハルディンドーム",
+       "song": "ハルディンドーム",
+       "release": "unZIP"
+      },
+      {
+       "no": 5,
+       "title": "幻想鉄道",
+       "song": "幻想鉄道",
+       "release": "unZIP"
+      },
+      {
+       "no": 6,
+       "title": "窓際の大惨事",
+       "song": "窓際の大惨事",
+       "release": "unZIP"
+      },
+      {
+       "no": 7,
+       "title": "パルテノン",
+       "song": "パルテノン",
+       "release": "unZIP"
+      },
+      {
+       "no": 8,
+       "title": "Julia Bird",
+       "song": "Julia Bird",
+       "release": "舟"
+      },
+      {
+       "no": 9,
+       "title": "ヴェロニカ",
+       "song": "ヴェロニカ",
+       "release": "unZIP"
+      },
+      {
+       "no": 10,
+       "title": "PHASE-6",
+       "song": "PHASE-6",
+       "release": "unZIP"
+      },
+      {
+       "no": 11,
+       "title": "Rocket Shoot Ⅱ",
+       "song": "Rocket Shoot II",
+       "release": "電子悲劇/〜ENOLA"
+      },
+      {
+       "no": 12,
+       "title": "バイバイHalycon",
+       "song": "バイバイHalycon",
+       "release": "unZIP"
+      },
+      {
+       "no": 13,
+       "title": "Zebra",
+       "song": "Zebra",
+       "release": "ONE PATTERN"
+      },
+      {
+       "no": 14,
+       "title": "Timelineの始まり",
+       "song": "Timelineの始まり",
+       "release": "unZIP"
+      },
+      {
+       "no": 15,
+       "title": "Parallel Kozak",
+       "song": "Parallel Kozak",
+       "release": "гипноза",
+       "encore": true
+      },
+      {
+       "no": 16,
+       "title": "CLUSTER",
+       "song": "CLUSTER",
+       "release": "big body",
+       "encore": true
+      },
+      {
+       "no": 17,
+       "title": "モイポーリア",
+       "song": "モイポーリア",
+       "release": "unZIP",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2026-01-24",
+     "label": "1.24昼",
+     "venue": "豊洲PIT",
+     "note": "昼公演",
+     "source": "https://fujirockers.org/?p=25307",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "サイボーグ",
+       "song": "サイボーグ",
+       "release": "KARKADOR"
+      },
+      {
+       "no": 2,
+       "title": "ROCKET SHOOT Ⅱ",
+       "song": "Rocket Shoot II",
+       "release": "電子悲劇/〜ENOLA"
+      },
+      {
+       "no": 3,
+       "title": "幻想鉄道",
+       "song": "幻想鉄道",
+       "release": "unZIP"
+      },
+      {
+       "no": 4,
+       "title": "ハルディンドーム",
+       "song": "ハルディンドーム",
+       "release": "unZIP"
+      },
+      {
+       "no": 5,
+       "title": "Phase-0",
+       "song": "Phase-0",
+       "release": "unZIP"
+      },
+      {
+       "no": 6,
+       "title": "窓際の大惨事",
+       "song": "窓際の大惨事",
+       "release": "unZIP"
+      },
+      {
+       "no": 7,
+       "title": "パルテノン",
+       "song": "パルテノン",
+       "release": "unZIP"
+      },
+      {
+       "no": 8,
+       "title": "モイポーリア",
+       "song": "モイポーリア",
+       "release": "unZIP"
+      },
+      {
+       "no": 9,
+       "title": "ヴェロニカ",
+       "song": "ヴェロニカ",
+       "release": "unZIP"
+      },
+      {
+       "no": 10,
+       "title": "PHASE-6",
+       "song": "PHASE-6",
+       "release": "unZIP"
+      },
+      {
+       "no": 11,
+       "title": "CLUSTER",
+       "song": "CLUSTER",
+       "release": "big body"
+      },
+      {
+       "no": 12,
+       "title": "バイバイ Halycon",
+       "song": "バイバイHalycon",
+       "release": "unZIP"
+      },
+      {
+       "no": 13,
+       "title": "Another Day",
+       "song": "Another Day",
+       "release": "ONE PATTERN"
+      },
+      {
+       "no": 14,
+       "title": "Timelineの始まり",
+       "song": "Timelineの始まり",
+       "release": "unZIP"
+      },
+      {
+       "no": 15,
+       "title": "Parallel Kozak",
+       "song": "Parallel Kozak",
+       "release": "гипноза",
+       "encore": true
+      },
+      {
+       "no": 16,
+       "title": "GRID",
+       "song": "GRID",
+       "release": "P-MODEL",
+       "encore": true
+      },
+      {
+       "no": 17,
+       "title": "JuliaBird",
+       "song": "Julia Bird",
+       "release": "舟",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2026-01-24",
+     "label": "1.24夜",
+     "venue": "豊洲PIT",
+     "note": "夜公演（アンコール区切りは他公演のパターンから推定）",
+     "source": "https://note.com/fuca_selachii852/n/nd005b877597d",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "サイボーグ",
+       "song": "サイボーグ",
+       "release": "KARKADOR"
+      },
+      {
+       "no": 2,
+       "title": "SPEED TUBE",
+       "song": "SPEED TUBE",
+       "release": "P-MODEL"
+      },
+      {
+       "no": 3,
+       "title": "Phase-0",
+       "song": "Phase-0",
+       "release": "unZIP"
+      },
+      {
+       "no": 4,
+       "title": "幻想鉄道",
+       "song": "幻想鉄道",
+       "release": "unZIP"
+      },
+      {
+       "no": 5,
+       "title": "ハルディンドーム",
+       "song": "ハルディンドーム",
+       "release": "unZIP"
+      },
+      {
+       "no": 6,
+       "title": "窓際の大惨事",
+       "song": "窓際の大惨事",
+       "release": "unZIP"
+      },
+      {
+       "no": 7,
+       "title": "パルテノン",
+       "song": "パルテノン",
+       "release": "unZIP"
+      },
+      {
+       "no": 8,
+       "title": "Julia Bird",
+       "song": "Julia Bird",
+       "release": "舟"
+      },
+      {
+       "no": 9,
+       "title": "ヴェロニカ",
+       "song": "ヴェロニカ",
+       "release": "unZIP"
+      },
+      {
+       "no": 10,
+       "title": "PHASE-6",
+       "song": "PHASE-6",
+       "release": "unZIP"
+      },
+      {
+       "no": 11,
+       "title": "Solid air",
+       "song": "Solid Air",
+       "release": "Perspective"
+      },
+      {
+       "no": 12,
+       "title": "バイバイHalycon",
+       "song": "バイバイHalycon",
+       "release": "unZIP"
+      },
+      {
+       "no": 13,
+       "title": "CLUSTER",
+       "song": "CLUSTER",
+       "release": "big body"
+      },
+      {
+       "no": 14,
+       "title": "Timelineの始まり",
+       "song": "Timelineの始まり",
+       "release": "unZIP"
+      },
+      {
+       "no": 15,
+       "title": "Parallel Kozak",
+       "song": "Parallel Kozak",
+       "release": "гипноза",
+       "encore": true
+      },
+      {
+       "no": 16,
+       "title": "Rocket Shoot II",
+       "song": "Rocket Shoot II",
+       "release": "電子悲劇/〜ENOLA",
+       "encore": true
+      },
+      {
+       "no": 17,
+       "title": "モイポーリア",
+       "song": "モイポーリア",
+       "release": "unZIP",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "タオの3つのエコー",
+   "artist": "平沢進＋会人",
+   "concerts": [
+    {
+     "date": "2025-04-18",
+     "label": "4.18",
+     "venue": "バンダイナムコ上海ベース ドリームホール",
+     "note": "",
+     "source": "https://note.com/mizunasi00/n/n9db15a642738",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "ENOLA",
+       "song": "ENOLA",
+       "release": "電子悲劇/〜ENOLA"
+      },
+      {
+       "no": 2,
+       "title": "TOWN-0 PHASE-5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法"
+      },
+      {
+       "no": 3,
+       "title": "アディオス",
+       "song": "アディオス",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 4,
+       "title": "白虎野の娘",
+       "song": "白虎野の娘",
+       "release": "パプリカ オリジナルサウンドトラック"
+      },
+      {
+       "no": 5,
+       "title": "Kingdom",
+       "song": "Kingdom",
+       "release": "Sim City"
+      },
+      {
+       "no": 6,
+       "title": "死のない男",
+       "song": "死のない男",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 7,
+       "title": "夢みる機械",
+       "song": "夢みる機械",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 8,
+       "title": "現象の花の秘密",
+       "song": "現象の花の秘密",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 9,
+       "title": "論理空軍",
+       "song": "論理空軍",
+       "release": "音楽産業廃棄物～P-MODEL OR DIE"
+      },
+      {
+       "no": 10,
+       "title": "フ・ル・ヘッ・ヘッ・ヘッ",
+       "song": "フ・ル・ヘッ・ヘッ・ヘッ",
+       "release": "ANOTHER GAME"
+      },
+      {
+       "no": 11,
+       "title": "賢者のプロペラ",
+       "song": "賢者のプロペラ",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 12,
+       "title": "白く巨大で",
+       "song": "白く巨大で",
+       "release": "гипноза"
+      },
+      {
+       "no": 13,
+       "title": "庭師KING",
+       "song": "庭師KING",
+       "release": "救済の技法"
+      },
+      {
+       "no": 14,
+       "title": "ロタティオン",
+       "song": "ロタティオン",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 15,
+       "title": "アンチモネシア",
+       "song": "アンチモネシア",
+       "release": "ビストロン",
+       "encore": true
+      },
+      {
+       "no": 16,
+       "title": "タイムラインの終わり",
+       "song": "TIMELINEの終わり",
+       "release": "BEACON",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2025-04-20",
+     "label": "4.20",
+     "venue": "Bubbling & Boiling Music & Arts Festival（廈門）",
+     "note": "フェス出演、アンコールなし",
+     "source": "https://note.com/oshinolala/n/nf369459fb370",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "ENOLA",
+       "song": "ENOLA",
+       "release": "電子悲劇/〜ENOLA"
+      },
+      {
+       "no": 2,
+       "title": "TOWN-0 PHASE5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法"
+      },
+      {
+       "no": 3,
+       "title": "アディオス",
+       "song": "アディオス",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 4,
+       "title": "白虎野の娘",
+       "song": "白虎野の娘",
+       "release": "パプリカ オリジナルサウンドトラック"
+      },
+      {
+       "no": 5,
+       "title": "TIMELINEの終わり",
+       "song": "TIMELINEの終わり",
+       "release": "BEACON"
+      },
+      {
+       "no": 6,
+       "title": "論理空軍",
+       "song": "論理空軍",
+       "release": "音楽産業廃棄物～P-MODEL OR DIE"
+      },
+      {
+       "no": 7,
+       "title": "夢みる機械",
+       "song": "夢みる機械",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 8,
+       "title": "賢者のプロペラ1",
+       "song": "賢者のプロペラ",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 9,
+       "title": "現象の花の秘密-E",
+       "song": "現象の花の秘密",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 10,
+       "title": "庭師KING",
+       "song": "庭師KING",
+       "release": "救済の技法"
+      },
+      {
+       "no": 11,
+       "title": "ロタティオン（LOTUS-2)",
+       "song": "ロタティオン",
+       "release": "賢者のプロペラ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "HYBRID PHONON 2566+",
+   "artist": "平沢進＋会人",
+   "concerts": [
+    {
+     "date": "2024-04-30",
+     "label": "4.30",
+     "venue": "Zepp Haneda",
+     "note": "",
+     "source": "http://ja.wikipedia.org/wiki/HYBRID_PHONON_2566 / https://www.ikebe-gakki.com/blog/hybrid-phonon-2566plus-report/",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "BIIIG EYE",
+       "song": "BIIIG EYE",
+       "release": "big body"
+      },
+      {
+       "no": 2,
+       "title": "おやすみDOG",
+       "song": "おやすみDOG",
+       "release": "ONE PATTERN"
+      },
+      {
+       "no": 3,
+       "title": "時間等曲率漏斗館へようこそ",
+       "song": "時間等曲率漏斗館へようこそ",
+       "release": "big body"
+      },
+      {
+       "no": 4,
+       "title": "BEACON",
+       "song": "BEACON",
+       "release": "BEACON"
+      },
+      {
+       "no": 5,
+       "title": "ロケット",
+       "song": "ロケット",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 6,
+       "title": "CODE-COSTARICA",
+       "song": "CODE-COSTARICA",
+       "release": "白虎野"
+      },
+      {
+       "no": 7,
+       "title": "ビストロン",
+       "song": "ビストロン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 8,
+       "title": "崇めよ我はTVなり",
+       "song": "崇めよ我はTVなり",
+       "release": "ビストロン"
+      },
+      {
+       "no": 9,
+       "title": "1778-1985 HYBRID PHONON 2566 ver.",
+       "song": "1778-1985",
+       "release": "KARKADOR"
+      },
+      {
+       "no": 10,
+       "title": "LANDING",
+       "song": "LANDING",
+       "release": "BEACON"
+      },
+      {
+       "no": 11,
+       "title": "FGG",
+       "song": "FGG",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 12,
+       "title": "賢者のプロペラ-1",
+       "song": "賢者のプロペラ",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 13,
+       "title": "白く巨大で",
+       "song": "白く巨大で",
+       "release": "гипноза"
+      },
+      {
+       "no": 14,
+       "title": "гипноза",
+       "song": "гипноза",
+       "release": "гипноза"
+      },
+      {
+       "no": 15,
+       "title": "MONSTER A GO GO HYBRID PHONON 2566 ver.",
+       "song": "MONSTER A GO GO",
+       "release": "太陽系亞種音"
+      },
+      {
+       "no": 16,
+       "title": "消えるTOPIA",
+       "song": "消えるTOPIA",
+       "release": "BEACON"
+      },
+      {
+       "no": 17,
+       "title": "ANOTHER DAY",
+       "song": "Another Day",
+       "release": "ONE PATTERN"
+      },
+      {
+       "no": 18,
+       "title": "TIMELINEの終わり",
+       "song": "TIMELINEの終わり",
+       "release": "BEACON",
+       "encore": true
+      },
+      {
+       "no": 19,
+       "title": "QUIT",
+       "song": "QUIT",
+       "release": "サイエンスの幽霊",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2024-05-01",
+     "label": "5.1昼",
+     "venue": "Zepp Haneda",
+     "note": "昼公演",
+     "source": "http://ja.wikipedia.org/wiki/HYBRID_PHONON_2566 / https://www.ikebe-gakki.com/blog/hybrid-phonon-2566plus-report/",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "Alarm",
+       "song": "Alarm",
+       "release": "гипноза"
+      },
+      {
+       "no": 2,
+       "title": "パラ・ユニフス",
+       "song": "パラ・ユニフス",
+       "release": "ビストロン"
+      },
+      {
+       "no": 3,
+       "title": "гипноза",
+       "song": "гипноза",
+       "release": "гипноза"
+      },
+      {
+       "no": 4,
+       "title": "ロケット",
+       "song": "ロケット",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 5,
+       "title": "CODE-COSTARICA",
+       "song": "CODE-COSTARICA",
+       "release": "白虎野"
+      },
+      {
+       "no": 6,
+       "title": "TIMELINEの終わり",
+       "song": "TIMELINEの終わり",
+       "release": "BEACON"
+      },
+      {
+       "no": 7,
+       "title": "ビストロン",
+       "song": "ビストロン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 8,
+       "title": "崇めよ我はTVなり",
+       "song": "崇めよ我はTVなり",
+       "release": "ビストロン"
+      },
+      {
+       "no": 9,
+       "title": "Zombi",
+       "song": "Zombi",
+       "release": "Perspective"
+      },
+      {
+       "no": 10,
+       "title": "LANDING",
+       "song": "LANDING",
+       "release": "BEACON"
+      },
+      {
+       "no": 11,
+       "title": "Wi-SiWi",
+       "song": "Wi-SiWi",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 12,
+       "title": "Lotus",
+       "song": "Lotus",
+       "release": "Sim City"
+      },
+      {
+       "no": 13,
+       "title": "白く巨大で",
+       "song": "白く巨大で",
+       "release": "гипноза"
+      },
+      {
+       "no": 14,
+       "title": "時間等曲率漏斗館へようこそ",
+       "song": "時間等曲率漏斗館へようこそ",
+       "release": "big body"
+      },
+      {
+       "no": 15,
+       "title": "MONSTER A GO GO HYBRID PHONON 2566 ver.",
+       "song": "MONSTER A GO GO",
+       "release": "太陽系亞種音"
+      },
+      {
+       "no": 16,
+       "title": "BEACON",
+       "song": "BEACON",
+       "release": "BEACON"
+      },
+      {
+       "no": 17,
+       "title": "ANOTHER DAY",
+       "song": "Another Day",
+       "release": "ONE PATTERN"
+      },
+      {
+       "no": 18,
+       "title": "HUMAN-LE",
+       "song": "HUMAN-LE",
+       "release": "回＝回",
+       "encore": true
+      },
+      {
+       "no": 19,
+       "title": "QUIT",
+       "song": "QUIT",
+       "release": "サイエンスの幽霊",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2024-05-01",
+     "label": "5.1夜",
+     "venue": "Zepp Haneda",
+     "note": "夜公演",
+     "source": "http://ja.wikipedia.org/wiki/HYBRID_PHONON_2566 / https://www.ikebe-gakki.com/blog/hybrid-phonon-2566plus-report/",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "DUSToidよ歩行は快適か？",
+       "song": "DUSToidよ歩行は快適か？",
+       "release": "音楽産業廃棄物〜P-MODEL OR DIE"
+      },
+      {
+       "no": 2,
+       "title": "おやすみDOG",
+       "song": "おやすみDOG",
+       "release": "ONE PATTERN"
+      },
+      {
+       "no": 3,
+       "title": "偉大なる頭脳",
+       "song": "偉大なる頭脳",
+       "release": "IN A MODEL ROOM"
+      },
+      {
+       "no": 4,
+       "title": "BEACON",
+       "song": "BEACON",
+       "release": "BEACON"
+      },
+      {
+       "no": 5,
+       "title": "ロケット",
+       "song": "ロケット",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 6,
+       "title": "TIMELINEの終わり",
+       "song": "TIMELINEの終わり",
+       "release": "BEACON"
+      },
+      {
+       "no": 7,
+       "title": "時間等曲率漏斗館へようこそ",
+       "song": "時間等曲率漏斗館へようこそ",
+       "release": "big body"
+      },
+      {
+       "no": 8,
+       "title": "1778-1985 HYBRID PHONON 2566 ver.",
+       "song": "1778-1985",
+       "release": "KARKADOR"
+      },
+      {
+       "no": 9,
+       "title": "Zombi",
+       "song": "Zombi",
+       "release": "Perspective"
+      },
+      {
+       "no": 10,
+       "title": "LANDING",
+       "song": "LANDING",
+       "release": "BEACON"
+      },
+      {
+       "no": 11,
+       "title": "賢者のプロペラ-1",
+       "song": "賢者のプロペラ",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 12,
+       "title": "HUMAN-LE",
+       "song": "HUMAN-LE",
+       "release": "回＝回"
+      },
+      {
+       "no": 13,
+       "title": "暗黒πドゥアイ",
+       "song": "暗黒πドゥアイ",
+       "release": "ビストロン"
+      },
+      {
+       "no": 14,
+       "title": "白く巨大で",
+       "song": "白く巨大で",
+       "release": "гипноза"
+      },
+      {
+       "no": 15,
+       "title": "MONSTER A GO GO HYBRID PHONON 2566 ver.",
+       "song": "MONSTER A GO GO",
+       "release": "太陽系亞種音"
+      },
+      {
+       "no": 16,
+       "title": "Lotus",
+       "song": "Lotus",
+       "release": "Sim City"
+      },
+      {
+       "no": 17,
+       "title": "ANOTHER DAY",
+       "song": "Another Day",
+       "release": "ONE PATTERN"
+      },
+      {
+       "no": 18,
+       "title": "パレード",
+       "song": "パレード",
+       "release": "白虎野",
+       "encore": true
+      },
+      {
+       "no": 19,
+       "title": "QUIT",
+       "song": "QUIT",
+       "release": "サイエンスの幽霊",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "HYBRID PHONON 2566",
+   "artist": "平沢進＋会人",
+   "concerts": [
+    {
+     "date": "2023-09-08",
+     "label": "9.8",
+     "venue": "グランキューブ大阪",
+     "note": "",
+     "source": "http://ja.wikipedia.org/wiki/HYBRID_PHONON_2566 / https://www.ikebe-gakki.com/blog/hybrid-phonon-2566-report/",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "BIIIG EYE",
+       "song": "BIIIG EYE",
+       "release": "big body"
+      },
+      {
+       "no": 2,
+       "title": "おやすみDOG",
+       "song": "おやすみDOG",
+       "release": "ONE PATTERN"
+      },
+      {
+       "no": 3,
+       "title": "時間等曲率漏斗館へようこそ",
+       "song": "時間等曲率漏斗館へようこそ",
+       "release": "big body"
+      },
+      {
+       "no": 4,
+       "title": "BEACON",
+       "song": "BEACON",
+       "release": "BEACON"
+      },
+      {
+       "no": 5,
+       "title": "ロケット",
+       "song": "ロケット",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 6,
+       "title": "CODE-COSTARICA",
+       "song": "CODE-COSTARICA",
+       "release": "白虎野"
+      },
+      {
+       "no": 7,
+       "title": "ビストロン",
+       "song": "ビストロン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 8,
+       "title": "崇めよ我はTVなり",
+       "song": "崇めよ我はTVなり",
+       "release": "ビストロン"
+      },
+      {
+       "no": 9,
+       "title": "1778-1985 HYBRID PHONON 2566 ver.",
+       "song": "1778-1985",
+       "release": "KARKADOR"
+      },
+      {
+       "no": 10,
+       "title": "LANDING",
+       "song": "LANDING",
+       "release": "BEACON"
+      },
+      {
+       "no": 11,
+       "title": "FGG",
+       "song": "FGG",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 12,
+       "title": "賢者のプロペラ-1",
+       "song": "賢者のプロペラ",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 13,
+       "title": "白く巨大で",
+       "song": "白く巨大で",
+       "release": "гипноза"
+      },
+      {
+       "no": 14,
+       "title": "гипноза",
+       "song": "гипноза",
+       "release": "гипноза"
+      },
+      {
+       "no": 15,
+       "title": "MONSTER A GO GO HYBRID PHONON 2566 ver.",
+       "song": "MONSTER A GO GO",
+       "release": "太陽系亞種音"
+      },
+      {
+       "no": 16,
+       "title": "消えるTOPIA",
+       "song": "消えるTOPIA",
+       "release": "BEACON"
+      },
+      {
+       "no": 17,
+       "title": "ANOTHER DAY",
+       "song": "Another Day",
+       "release": "ONE PATTERN"
+      },
+      {
+       "no": 18,
+       "title": "TIMELINEの終わり",
+       "song": "TIMELINEの終わり",
+       "release": "BEACON",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2023-09-09",
+     "label": "9.9",
+     "venue": "グランキューブ大阪",
+     "note": "",
+     "source": "http://ja.wikipedia.org/wiki/HYBRID_PHONON_2566 / https://www.ikebe-gakki.com/blog/hybrid-phonon-2566-report/",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "Alarm",
+       "song": "Alarm",
+       "release": "гипноза"
+      },
+      {
+       "no": 2,
+       "title": "パラ・ユニフス",
+       "song": "パラ・ユニフス",
+       "release": "ビストロン"
+      },
+      {
+       "no": 3,
+       "title": "гипноза",
+       "song": "гипноза",
+       "release": "гипноза"
+      },
+      {
+       "no": 4,
+       "title": "ロケット",
+       "song": "ロケット",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 5,
+       "title": "CODE-COSTARICA",
+       "song": "CODE-COSTARICA",
+       "release": "白虎野"
+      },
+      {
+       "no": 6,
+       "title": "TIMELINEの終わり",
+       "song": "TIMELINEの終わり",
+       "release": "BEACON"
+      },
+      {
+       "no": 7,
+       "title": "ビストロン",
+       "song": "ビストロン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 8,
+       "title": "崇めよ我はTVなり",
+       "song": "崇めよ我はTVなり",
+       "release": "ビストロン"
+      },
+      {
+       "no": 9,
+       "title": "Zombi",
+       "song": "Zombi",
+       "release": "Perspective"
+      },
+      {
+       "no": 10,
+       "title": "LANDING",
+       "song": "LANDING",
+       "release": "BEACON"
+      },
+      {
+       "no": 11,
+       "title": "Wi-SiWi",
+       "song": "Wi-SiWi",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 12,
+       "title": "Lotus",
+       "song": "Lotus",
+       "release": "Sim City"
+      },
+      {
+       "no": 13,
+       "title": "白く巨大で",
+       "song": "白く巨大で",
+       "release": "гипноза"
+      },
+      {
+       "no": 14,
+       "title": "時間等曲率漏斗館へようこそ",
+       "song": "時間等曲率漏斗館へようこそ",
+       "release": "big body"
+      },
+      {
+       "no": 15,
+       "title": "MONSTER A GO GO HYBRID PHONON 2566 ver.",
+       "song": "MONSTER A GO GO",
+       "release": "太陽系亞種音"
+      },
+      {
+       "no": 16,
+       "title": "BEACON",
+       "song": "BEACON",
+       "release": "BEACON"
+      },
+      {
+       "no": 17,
+       "title": "ANOTHER DAY",
+       "song": "Another Day",
+       "release": "ONE PATTERN"
+      },
+      {
+       "no": 18,
+       "title": "HUMAN-LE",
+       "song": "HUMAN-LE",
+       "release": "回＝回",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2023-09-17",
+     "label": "9.17",
+     "venue": "東京国際フォーラム ホールA",
+     "note": "",
+     "source": "http://ja.wikipedia.org/wiki/HYBRID_PHONON_2566 / https://www.ikebe-gakki.com/blog/hybrid-phonon-2566-report/",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "DUSToidよ歩行は快適か？",
+       "song": "DUSToidよ歩行は快適か？",
+       "release": "音楽産業廃棄物〜P-MODEL OR DIE"
+      },
+      {
+       "no": 2,
+       "title": "おやすみDOG",
+       "song": "おやすみDOG",
+       "release": "ONE PATTERN"
+      },
+      {
+       "no": 3,
+       "title": "偉大なる頭脳",
+       "song": "偉大なる頭脳",
+       "release": "IN A MODEL ROOM"
+      },
+      {
+       "no": 4,
+       "title": "BEACON",
+       "song": "BEACON",
+       "release": "BEACON"
+      },
+      {
+       "no": 5,
+       "title": "ロケット",
+       "song": "ロケット",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 6,
+       "title": "TIMELINEの終わり",
+       "song": "TIMELINEの終わり",
+       "release": "BEACON"
+      },
+      {
+       "no": 7,
+       "title": "時間等曲率漏斗館へようこそ",
+       "song": "時間等曲率漏斗館へようこそ",
+       "release": "big body"
+      },
+      {
+       "no": 8,
+       "title": "1778-1985 HYBRID PHONON 2566 ver.",
+       "song": "1778-1985",
+       "release": "KARKADOR"
+      },
+      {
+       "no": 9,
+       "title": "Zombi",
+       "song": "Zombi",
+       "release": "Perspective"
+      },
+      {
+       "no": 10,
+       "title": "LANDING",
+       "song": "LANDING",
+       "release": "BEACON"
+      },
+      {
+       "no": 11,
+       "title": "賢者のプロペラ-1",
+       "song": "賢者のプロペラ",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 12,
+       "title": "HUMAN-LE",
+       "song": "HUMAN-LE",
+       "release": "回＝回"
+      },
+      {
+       "no": 13,
+       "title": "暗黒πドゥアイ",
+       "song": "暗黒πドゥアイ",
+       "release": "ビストロン"
+      },
+      {
+       "no": 14,
+       "title": "白く巨大で",
+       "song": "白く巨大で",
+       "release": "гипноза"
+      },
+      {
+       "no": 15,
+       "title": "MONSTER A GO GO HYBRID PHONON 2566 ver.",
+       "song": "MONSTER A GO GO",
+       "release": "太陽系亞種音"
+      },
+      {
+       "no": 16,
+       "title": "Lotus",
+       "song": "Lotus",
+       "release": "Sim City"
+      },
+      {
+       "no": 17,
+       "title": "ANOTHER DAY",
+       "song": "Another Day",
+       "release": "ONE PATTERN"
+      },
+      {
+       "no": 18,
+       "title": "パレード",
+       "song": "パレード",
+       "release": "白虎野",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ZCON",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "2022-03-25",
+     "label": "3.25",
+     "venue": "東京ガーデンシアター",
+     "note": "INTERACTIVE LIVE SHOW 2022「ZCON」1st Show",
+     "source": "https://www.ikebe-gakki.com/blog/?p=19178",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "COLD SONG",
+       "song": "COLD SONG",
+       "release": "BEACON"
+      },
+      {
+       "no": 2,
+       "title": "TRAVELATOR",
+       "song": "TRAVELATOR",
+       "release": "回＝回"
+      },
+      {
+       "no": 3,
+       "title": "LANDING",
+       "song": "LANDING",
+       "release": "BEACON"
+      },
+      {
+       "no": 4,
+       "title": "消えるTOPIA",
+       "song": "消えるTOPIA",
+       "release": "BEACON"
+      },
+      {
+       "no": 5,
+       "title": "クオリア塔（LG-G ver.）",
+       "song": "クオリア塔",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 6,
+       "title": "燃える花の隊列",
+       "song": "燃える花の隊列",
+       "release": "BEACON"
+      },
+      {
+       "no": 7,
+       "title": "転倒する男",
+       "song": "転倒する男",
+       "release": "BEACON"
+      },
+      {
+       "no": 8,
+       "title": "幽霊列車",
+       "song": "幽霊列車",
+       "release": "BEACON"
+      },
+      {
+       "no": 9,
+       "title": "論理的同人の認知的別世界",
+       "song": "論理的同人の認知的別世界",
+       "release": "BEACON"
+      },
+      {
+       "no": 10,
+       "title": "BEACON（中断）",
+       "song": "BEACON",
+       "release": "BEACON"
+      },
+      {
+       "no": 11,
+       "title": "TIMELINEの終わり",
+       "song": "TIMELINEの終わり",
+       "release": "BEACON"
+      },
+      {
+       "no": 12,
+       "title": "ASHURA CLOCK（還弦ver.）",
+       "song": "ASHURA CLOCK",
+       "release": "電子悲劇/〜ENOLA"
+      },
+      {
+       "no": 13,
+       "title": "BEACON",
+       "song": "BEACON",
+       "release": "BEACON"
+      },
+      {
+       "no": 14,
+       "title": "記憶のBEACON",
+       "song": "記憶のBEACON",
+       "release": "BEACON"
+      }
+     ]
+    },
+    {
+     "date": "2022-03-26",
+     "label": "3.26昼",
+     "venue": "東京ガーデンシアター",
+     "note": "INTERACTIVE LIVE SHOW 2022「ZCON」2nd Show",
+     "source": "https://www.ikebe-gakki.com/blog/?p=19178",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "COLD SONG",
+       "song": "COLD SONG",
+       "release": "BEACON"
+      },
+      {
+       "no": 2,
+       "title": "TRAVELATOR",
+       "song": "TRAVELATOR",
+       "release": "回＝回"
+      },
+      {
+       "no": 3,
+       "title": "LANDING",
+       "song": "LANDING",
+       "release": "BEACON"
+      },
+      {
+       "no": 4,
+       "title": "燃える花の隊列",
+       "song": "燃える花の隊列",
+       "release": "BEACON"
+      },
+      {
+       "no": 5,
+       "title": "転倒する男",
+       "song": "転倒する男",
+       "release": "BEACON"
+      },
+      {
+       "no": 6,
+       "title": "アート・ブラインド（還弦ver.）",
+       "song": "アート・ブラインド",
+       "release": "IN A MODEL ROOM"
+      },
+      {
+       "no": 7,
+       "title": "消えるTOPIA",
+       "song": "消えるTOPIA",
+       "release": "BEACON"
+      },
+      {
+       "no": 8,
+       "title": "幽霊列車",
+       "song": "幽霊列車",
+       "release": "BEACON"
+      },
+      {
+       "no": 9,
+       "title": "論理的同人の認知的別世界",
+       "song": "論理的同人の認知的別世界",
+       "release": "BEACON"
+      },
+      {
+       "no": 10,
+       "title": "BEACON（中断）",
+       "song": "BEACON",
+       "release": "BEACON"
+      },
+      {
+       "no": 11,
+       "title": "TIMELINEの終わり",
+       "song": "TIMELINEの終わり",
+       "release": "BEACON"
+      },
+      {
+       "no": 12,
+       "title": "ASHURA CLOCK（還弦ver.）",
+       "song": "ASHURA CLOCK",
+       "release": "電子悲劇/〜ENOLA"
+      },
+      {
+       "no": 13,
+       "title": "BEACON",
+       "song": "BEACON",
+       "release": "BEACON"
+      },
+      {
+       "no": 14,
+       "title": "記憶のBEACON",
+       "song": "記憶のBEACON",
+       "release": "BEACON"
+      }
+     ]
+    },
+    {
+     "date": "2022-03-26",
+     "label": "3.26夜",
+     "venue": "東京ガーデンシアター",
+     "note": "INTERACTIVE LIVE SHOW 2022「ZCON」3rd Show",
+     "source": "https://www.ikebe-gakki.com/blog/?p=19178",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "COLD SONG",
+       "song": "COLD SONG",
+       "release": "BEACON"
+      },
+      {
+       "no": 2,
+       "title": "TRAVELATOR",
+       "song": "TRAVELATOR",
+       "release": "回＝回"
+      },
+      {
+       "no": 3,
+       "title": "LANDING",
+       "song": "LANDING",
+       "release": "BEACON"
+      },
+      {
+       "no": 4,
+       "title": "燃える花の隊列",
+       "song": "燃える花の隊列",
+       "release": "BEACON"
+      },
+      {
+       "no": 5,
+       "title": "転倒する男",
+       "song": "転倒する男",
+       "release": "BEACON"
+      },
+      {
+       "no": 6,
+       "title": "消えるTOPIA",
+       "song": "消えるTOPIA",
+       "release": "BEACON"
+      },
+      {
+       "no": 7,
+       "title": "幽霊列車",
+       "song": "幽霊列車",
+       "release": "BEACON"
+      },
+      {
+       "no": 8,
+       "title": "LEAK（還弦ver.）",
+       "song": "LEAK",
+       "release": "KARKADOR"
+      },
+      {
+       "no": 9,
+       "title": "論理的同人の認知的別世界",
+       "song": "論理的同人の認知的別世界",
+       "release": "BEACON"
+      },
+      {
+       "no": 10,
+       "title": "BEACON（中断）",
+       "song": "BEACON",
+       "release": "BEACON"
+      },
+      {
+       "no": 11,
+       "title": "TIMELINEの終わり",
+       "song": "TIMELINEの終わり",
+       "release": "BEACON"
+      },
+      {
+       "no": 12,
+       "title": "ASHURA CLOCK（還弦ver.）",
+       "song": "ASHURA CLOCK",
+       "release": "電子悲劇/〜ENOLA"
+      },
+      {
+       "no": 13,
+       "title": "BEACON",
+       "song": "BEACON",
+       "release": "BEACON"
+      },
+      {
+       "no": 14,
+       "title": "記憶のBEACON",
+       "song": "記憶のBEACON",
+       "release": "BEACON"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "脱出系亞種音",
+   "artist": "平沢進＋会人",
+   "concerts": [
+    {
+     "date": "2021-08-22",
+     "label": "8.22",
+     "venue": "苗場スキー場特設会場 WHITE STAGE",
+     "note": "FUJI ROCK FESTIVAL ’21",
+     "source": "https://dayscanner.fascination.co.jp/?cat=8",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "ZCONITE",
+       "song": "ZCONITE",
+       "release": "BEACON"
+      },
+      {
+       "no": 2,
+       "title": "COLD SONG",
+       "song": "COLD SONG",
+       "release": "BEACON"
+      },
+      {
+       "no": 3,
+       "title": "ENOLA",
+       "song": "ENOLA",
+       "release": "電子悲劇/〜ENOLA"
+      },
+      {
+       "no": 4,
+       "title": "BEACON",
+       "song": "BEACON",
+       "release": "BEACON"
+      },
+      {
+       "no": 5,
+       "title": "Solid Air",
+       "song": "Solid Air",
+       "release": "Perspective"
+      },
+      {
+       "no": 6,
+       "title": "TRAVELATOR",
+       "song": "TRAVELATOR",
+       "release": "回＝回"
+      },
+      {
+       "no": 7,
+       "title": "幽霊列車",
+       "song": "幽霊列車",
+       "release": "BEACON"
+      },
+      {
+       "no": 8,
+       "title": "アヴァター・アローン",
+       "song": "アヴァター・アローン",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 9,
+       "title": "消えるTOPIA",
+       "song": "消えるTOPIA",
+       "release": "BEACON"
+      },
+      {
+       "no": 10,
+       "title": "アンチモネシア",
+       "song": "アンチモネシア",
+       "release": "ビストロン"
+      },
+      {
+       "no": 11,
+       "title": "HOLLAND ELEMENT",
+       "song": "HOLLAND ELEMENT",
+       "release": "ANOTHER GAME"
+      },
+      {
+       "no": 12,
+       "title": "パレード",
+       "song": "パレード",
+       "release": "白虎野"
+      },
+      {
+       "no": 13,
+       "title": "夢みる機械",
+       "song": "夢みる機械",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 14,
+       "title": "論理的同人の認知的別世界",
+       "song": "論理的同人の認知的別世界",
+       "release": "BEACON"
+      },
+      {
+       "no": 15,
+       "title": "Big Brother",
+       "song": "Big Brother",
+       "release": "ビストロン"
+      },
+      {
+       "no": 16,
+       "title": "救済の技法",
+       "song": "救済の技法",
+       "release": "救済の技法"
+      },
+      {
+       "no": 17,
+       "title": "TIMELINEの終わり",
+       "song": "TIMELINEの終わり",
+       "release": "BEACON"
+      },
+      {
+       "no": 18,
+       "title": "庭師KING",
+       "song": "庭師KING",
+       "release": "救済の技法",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "24曼荼羅（不死MANDALA）",
+   "artist": "平沢進＋会人",
+   "concerts": [
+    {
+     "date": "2021-04-28",
+     "label": "4.28",
+     "venue": "大阪フェスティバルホール",
+     "note": "",
+     "source": "https://ja.wikipedia.org/wiki/24%E6%9B%BC%E8%8D%BC%E7%BE%85",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "[e]dge#9~ロタティオン(Lotus-2)",
+       "song": "ロタティオン",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 2,
+       "title": "論理空軍",
+       "song": "論理空軍",
+       "release": "音楽産業廃棄物～P-MODEL OR DIE"
+      },
+      {
+       "no": 3,
+       "title": "高貴な城",
+       "song": "高貴な城",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 4,
+       "title": "回路OFF回路ON",
+       "song": "回路OFF回路ON",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 5,
+       "title": "脳動説",
+       "song": "脳動説",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 6,
+       "title": "Amputee ガーベラ",
+       "song": "Amputee ガーベラ",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 7,
+       "title": "スノーブラインド",
+       "song": "スノーブラインド",
+       "release": "AURORA"
+      },
+      {
+       "no": 8,
+       "title": "Gemini",
+       "song": "Gemini",
+       "release": "SIREN"
+      },
+      {
+       "no": 9,
+       "title": "MURAMASA",
+       "song": "MURAMASA",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 10,
+       "title": "アヴァター・アローン",
+       "song": "アヴァター・アローン",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 11,
+       "title": "TOWN-0 PHASE-5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法"
+      },
+      {
+       "no": 12,
+       "title": "排時光",
+       "song": "排時光",
+       "release": "гипноза"
+      },
+      {
+       "no": 13,
+       "title": "遮眼大師",
+       "song": "遮眼大師",
+       "release": "回＝回"
+      },
+      {
+       "no": 14,
+       "title": "AURORA 2021",
+       "song": "オーロラ",
+       "release": "AURORA"
+      },
+      {
+       "no": 15,
+       "title": "空転G",
+       "song": "空転G",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 16,
+       "title": "Kingdom (Switched-on Lotus)",
+       "song": "Kingdom",
+       "release": "Sim City",
+       "encore": true
+      },
+      {
+       "no": 17,
+       "title": "BEACON",
+       "song": "BEACON",
+       "release": "BEACON",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2021-04-29",
+     "label": "4.29",
+     "venue": "大阪フェスティバルホール",
+     "note": "",
+     "source": "https://ja.wikipedia.org/wiki/24%E6%9B%BC%E8%8D%BC%E7%BE%85",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "[e]dge#9~TOWN-0 PHASE-5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法"
+      },
+      {
+       "no": 2,
+       "title": "幽霊飛行機",
+       "song": "幽霊飛行機",
+       "release": "回＝回"
+      },
+      {
+       "no": 3,
+       "title": "高貴な城",
+       "song": "高貴な城",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 4,
+       "title": "空転G",
+       "song": "空転G",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 5,
+       "title": "脳動説",
+       "song": "脳動説",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 6,
+       "title": "回路OFF回路ON",
+       "song": "回路OFF回路ON",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 7,
+       "title": "Gemini",
+       "song": "Gemini",
+       "release": "SIREN"
+      },
+      {
+       "no": 8,
+       "title": "スノーブラインド",
+       "song": "スノーブラインド",
+       "release": "AURORA"
+      },
+      {
+       "no": 9,
+       "title": "MURAMASA",
+       "song": "MURAMASA",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 10,
+       "title": "アヴァター・アローン",
+       "song": "アヴァター・アローン",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 11,
+       "title": "ロタティオン(Lotus-2)",
+       "song": "ロタティオン",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 12,
+       "title": "遮眼大師",
+       "song": "遮眼大師",
+       "release": "回＝回"
+      },
+      {
+       "no": 13,
+       "title": "排時光",
+       "song": "排時光",
+       "release": "гипноза"
+      },
+      {
+       "no": 14,
+       "title": "AURORA 2021",
+       "song": "オーロラ",
+       "release": "AURORA"
+      },
+      {
+       "no": 15,
+       "title": "Amputee ガーベラ",
+       "song": "Amputee ガーベラ",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 16,
+       "title": "Kingdom (Switched-on Lotus)",
+       "song": "Kingdom",
+       "release": "Sim City",
+       "encore": true
+      },
+      {
+       "no": 17,
+       "title": "TIMELINEの終わり",
+       "song": "TIMELINEの終わり",
+       "release": "BEACON",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "会然TREK 2K20",
+   "artist": "平沢進＋会人",
+   "concerts": [
+    {
+     "date": "2020-02-22",
+     "label": "2.22",
+     "venue": "グランキューブ大阪",
+     "note": "▼02",
+     "source": "https://gamehandsouls.blog.jp/archives/21534555.html",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "電光浴",
+       "song": "電光浴",
+       "release": "SIREN"
+      },
+      {
+       "no": 2,
+       "title": "世界タービン",
+       "song": "世界タービン",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 3,
+       "title": "CARAVAN",
+       "song": "Caravan",
+       "release": "Sim City"
+      },
+      {
+       "no": 4,
+       "title": "RIDE THE BLUE LINBO",
+       "song": "RIDE THE BLUE LIMBO",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 5,
+       "title": "狙撃手",
+       "song": "狙撃手",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 6,
+       "title": "祖父なる風",
+       "song": "祖父なる風",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 7,
+       "title": "デューン",
+       "song": "デューン",
+       "release": "時空の水"
+      },
+      {
+       "no": 8,
+       "title": "異種を誇る「時」",
+       "song": "異種を誇る「時」",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 9,
+       "title": "生まれなかった都市",
+       "song": "生まれなかった都市",
+       "release": "白虎野"
+      },
+      {
+       "no": 10,
+       "title": "パレード",
+       "song": "パレード",
+       "release": "白虎野"
+      },
+      {
+       "no": 11,
+       "title": "庭師KING",
+       "song": "庭師KING",
+       "release": "救済の技法"
+      },
+      {
+       "no": 12,
+       "title": "現象の花の秘密",
+       "song": "現象の花の秘密",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 13,
+       "title": "Σ星のシダ",
+       "song": "Σ星のシダ",
+       "release": "白虎野"
+      },
+      {
+       "no": 14,
+       "title": "アディオス",
+       "song": "アディオス",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 15,
+       "title": "救済の技法",
+       "song": "救済の技法",
+       "release": "救済の技法"
+      },
+      {
+       "no": 16,
+       "title": "QUIT",
+       "song": "QUIT",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 17,
+       "title": "夢の島思念公園",
+       "song": "夢の島思念公園",
+       "release": "妄想代理人 オリジナルサウンドトラック",
+       "encore": true
+      },
+      {
+       "no": 18,
+       "title": "Wi-SiWi",
+       "song": "Wi-SiWi",
+       "release": "ホログラムを登る男",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2020-02-23",
+     "label": "2.23",
+     "venue": "グランキューブ大阪",
+     "note": "▼02",
+     "source": "https://note.com/nursecafe_7/n/n06396a5a39ec",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "電光浴ー再起動ー",
+       "song": "電光浴",
+       "release": "SIREN"
+      },
+      {
+       "no": 2,
+       "title": "世界タービン",
+       "song": "世界タービン",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 3,
+       "title": "狙撃手",
+       "song": "狙撃手",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 4,
+       "title": "アディオス",
+       "song": "アディオス",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 5,
+       "title": "現象の花の秘密",
+       "song": "現象の花の秘密",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 6,
+       "title": "祖父なる風",
+       "song": "祖父なる風",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 7,
+       "title": "デューン",
+       "song": "デューン",
+       "release": "時空の水"
+      },
+      {
+       "no": 8,
+       "title": "異種を誇る「時」",
+       "song": "異種を誇る「時」",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 9,
+       "title": "生まれなかった都市",
+       "song": "生まれなかった都市",
+       "release": "白虎野"
+      },
+      {
+       "no": 10,
+       "title": "パレード",
+       "song": "パレード",
+       "release": "白虎野"
+      },
+      {
+       "no": 11,
+       "title": "庭師KING",
+       "song": "庭師KING",
+       "release": "救済の技法"
+      },
+      {
+       "no": 12,
+       "title": "Caravan",
+       "song": "Caravan",
+       "release": "Sim City"
+      },
+      {
+       "no": 13,
+       "title": "Σ星のシダ",
+       "song": "Σ星のシダ",
+       "release": "白虎野"
+      },
+      {
+       "no": 14,
+       "title": "Ride the Blue Limbo",
+       "song": "RIDE THE BLUE LIMBO",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 15,
+       "title": "救済の技法",
+       "song": "救済の技法",
+       "release": "救済の技法"
+      },
+      {
+       "no": 16,
+       "title": "QUIT",
+       "song": "QUIT",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 17,
+       "title": "夢の島思念公園",
+       "song": "夢の島思念公園",
+       "release": "妄想代理人 オリジナルサウンドトラック",
+       "encore": true
+      },
+      {
+       "no": 18,
+       "title": "Wi-Siwi",
+       "song": "Wi-SiWi",
+       "release": "ホログラムを登る男",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2020-03-13",
+     "label": "3.13",
+     "venue": "Zepp Tokyo",
+     "note": "▲03",
+     "source": "https://note.com/saw_dc_ah/n/n0c956dafd7c9",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "SPEED TUBE",
+       "song": "SPEED TUBE",
+       "release": "P-MODEL"
+      },
+      {
+       "no": 2,
+       "title": "ルクトゥン OR DIE",
+       "song": "ルクトゥン OR DIE",
+       "release": "配信「Ruktun or Die」"
+      },
+      {
+       "no": 3,
+       "title": "巡航プシクラオン",
+       "song": "巡航プシクラオン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 4,
+       "title": "ヴァーチュアル・ラビット2",
+       "song": "ヴァーチュアル・ラビット",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 5,
+       "title": "MOTHER",
+       "song": "MOTHER",
+       "release": "救済の技法"
+      },
+      {
+       "no": 6,
+       "title": "Parallel Kozak",
+       "song": "Parallel Kozak",
+       "release": "гипноза"
+      },
+      {
+       "no": 7,
+       "title": "Switched on Lotus",
+       "song": "SWITCHED-ON LOTUS",
+       "release": "SWITCHED-ON LOTUS"
+      },
+      {
+       "no": 8,
+       "title": "LEAK",
+       "song": "LEAK",
+       "release": "KARKADOR"
+      },
+      {
+       "no": 9,
+       "title": "橋大工",
+       "song": "橋大工",
+       "release": "救済の技法"
+      },
+      {
+       "no": 10,
+       "title": "HUMAN-LE",
+       "song": "HUMAN-LE",
+       "release": "回＝回"
+      },
+      {
+       "no": 11,
+       "title": "帆船108",
+       "song": "帆船108",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 12,
+       "title": "上空初期値",
+       "song": "上空初期値",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 13,
+       "title": "白く巨大で",
+       "song": "白く巨大で",
+       "release": "гипноза"
+      },
+      {
+       "no": 14,
+       "title": "LOOPING OPPOSITION",
+       "song": "LOOPING OPPOSITION",
+       "release": "SCUBA"
+      },
+      {
+       "no": 15,
+       "title": "おやすみDOG",
+       "song": "おやすみDOG",
+       "release": "ONE PATTERN"
+      },
+      {
+       "no": 16,
+       "title": "Phonon Belt",
+       "song": "Phonon Belt",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 17,
+       "title": "遮眼大師",
+       "song": "遮眼大師",
+       "release": "回＝回",
+       "encore": true
+      },
+      {
+       "no": 18,
+       "title": "PLANET-HOME",
+       "song": "PLANET-HOME",
+       "release": "回＝回",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2020-03-14",
+     "label": "3.14",
+     "venue": "Zepp Tokyo",
+     "note": "▲03",
+     "source": "https://note.com/saw_dc_ah/n/n5365c83a1eca",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "おやすみDOG",
+       "song": "おやすみDOG",
+       "release": "ONE PATTERN"
+      },
+      {
+       "no": 2,
+       "title": "遮眼大師",
+       "song": "遮眼大師",
+       "release": "回＝回"
+      },
+      {
+       "no": 3,
+       "title": "上空初期値",
+       "song": "上空初期値",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 4,
+       "title": "巡航プシクラオン",
+       "song": "巡航プシクラオン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 5,
+       "title": "MOTHER",
+       "song": "MOTHER",
+       "release": "救済の技法"
+      },
+      {
+       "no": 6,
+       "title": "帆船108",
+       "song": "帆船108",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 7,
+       "title": "Parallel Kozak",
+       "song": "Parallel Kozak",
+       "release": "гипноза"
+      },
+      {
+       "no": 8,
+       "title": "Switch on Lotus",
+       "song": "SWITCHED-ON LOTUS",
+       "release": "SWITCHED-ON LOTUS"
+      },
+      {
+       "no": 9,
+       "title": "LEAK",
+       "song": "LEAK",
+       "release": "KARKADOR"
+      },
+      {
+       "no": 10,
+       "title": "橋大工",
+       "song": "橋大工",
+       "release": "救済の技法"
+      },
+      {
+       "no": 11,
+       "title": "HUMAN-LE",
+       "song": "HUMAN-LE",
+       "release": "回＝回"
+      },
+      {
+       "no": 12,
+       "title": "コヨーテ",
+       "song": "コヨーテ",
+       "release": "時空の水"
+      },
+      {
+       "no": 13,
+       "title": "白く巨大で",
+       "song": "白く巨大で",
+       "release": "гипноза"
+      },
+      {
+       "no": 14,
+       "title": "LOOPING OPPOSITION",
+       "song": "LOOPING OPPOSITION",
+       "release": "SCUBA"
+      },
+      {
+       "no": 15,
+       "title": "SPEED TUBE",
+       "song": "SPEED TUBE",
+       "release": "P-MODEL"
+      },
+      {
+       "no": 16,
+       "title": "Phonon Belt",
+       "song": "Phonon Belt",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 17,
+       "title": "幽霊飛行機",
+       "song": "幽霊飛行機",
+       "release": "回＝回",
+       "encore": true
+      },
+      {
+       "no": 18,
+       "title": "ルクトゥン OR DIE",
+       "song": "ルクトゥン OR DIE",
+       "release": "配信「Ruktun or Die」",
+       "encore": true
+      },
+      {
+       "no": 19,
+       "title": "PLANET-HOME",
+       "song": "PLANET-HOME",
+       "release": "回＝回",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2020-06-20",
+     "label": "6.20",
+     "venue": "NHKホール（無観客配信）",
+     "note": "▼04 GHOST VENUE",
+     "source": "https://news.livedoor.com/article/detail/18870082/",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "電光浴-再起動",
+       "song": "電光浴",
+       "release": "SIREN"
+      },
+      {
+       "no": 2,
+       "title": "世界タービン",
+       "song": "世界タービン",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 3,
+       "title": "祖父なる風",
+       "song": "祖父なる風",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 4,
+       "title": "RIDE THE BLUE LIMBO",
+       "song": "RIDE THE BLUE LIMBO",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 5,
+       "title": "狙撃手",
+       "song": "狙撃手",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 6,
+       "title": "Σ星のシダ",
+       "song": "Σ星のシダ",
+       "release": "白虎野"
+      },
+      {
+       "no": 7,
+       "title": "アディオス",
+       "song": "アディオス",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 8,
+       "title": "CARAVAN",
+       "song": "Caravan",
+       "release": "Sim City"
+      },
+      {
+       "no": 9,
+       "title": "デューン",
+       "song": "デューン",
+       "release": "時空の水"
+      },
+      {
+       "no": 10,
+       "title": "Switched-On Lotus",
+       "song": "SWITCHED-ON LOTUS",
+       "release": "SWITCHED-ON LOTUS"
+      },
+      {
+       "no": 11,
+       "title": "生まれなかった都市",
+       "song": "生まれなかった都市",
+       "release": "白虎野"
+      },
+      {
+       "no": 12,
+       "title": "パレード",
+       "song": "パレード",
+       "release": "白虎野"
+      },
+      {
+       "no": 13,
+       "title": "庭師KING",
+       "song": "庭師KING",
+       "release": "救済の技法"
+      },
+      {
+       "no": 14,
+       "title": "Wi-SiWi",
+       "song": "Wi-SiWi",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 15,
+       "title": "夢の島思念公園",
+       "song": "夢の島思念公園",
+       "release": "妄想代理人 オリジナルサウンドトラック"
+      },
+      {
+       "no": 16,
+       "title": "救済の技法",
+       "song": "救済の技法",
+       "release": "救済の技法"
+      },
+      {
+       "no": 17,
+       "title": "QUIT",
+       "song": "QUIT",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 18,
+       "title": "現象の花の秘密",
+       "song": "現象の花の秘密",
+       "release": "現象の花の秘密",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
    "name": "第9曼荼羅",
    "artist": "平沢進",
    "concerts": [
@@ -428,6 +3601,442 @@
   "鉄切り歌（鉄山を登る男）": {
    "album": "ホログラムを登る男",
    "year": 2015
+  },
+  "1778-1985": {
+   "album": "KARKADOR",
+   "year": 1985
+  },
+  "ASHURA CLOCK": {
+   "album": "電子悲劇/〜ENOLA",
+   "year": 1997
+  },
+  "Alarm": {
+   "album": "гипноза",
+   "year": 2013
+  },
+  "Amputee ガーベラ": {
+   "album": "現象の花の秘密",
+   "year": 2012
+  },
+  "Another Day": {
+   "album": "ONE PATTERN",
+   "year": 1986
+  },
+  "BEACON": {
+   "album": "BEACON",
+   "year": 2021
+  },
+  "BERSERK -Forces-": {
+   "album": "シングル『BERSERK -Forces-』",
+   "year": 1997
+  },
+  "BIIIG EYE": {
+   "album": "big body",
+   "year": 1993
+  },
+  "Big Brother": {
+   "album": "ビストロン",
+   "year": 2004
+  },
+  "CLUSTER": {
+   "album": "big body",
+   "year": 1993
+  },
+  "COLD SONG": {
+   "album": "BEACON",
+   "year": 2021
+  },
+  "Caravan": {
+   "album": "Sim City",
+   "year": 1995
+  },
+  "DUSToidよ歩行は快適か？": {
+   "album": "音楽産業廃棄物〜P-MODEL OR DIE",
+   "year": 1999
+  },
+  "ENOLA": {
+   "album": "電子悲劇/〜ENOLA",
+   "year": 1997
+  },
+  "FGG": {
+   "album": "サイエンスの幽霊",
+   "year": 1990
+  },
+  "GRID": {
+   "album": "P-MODEL",
+   "year": 1992
+  },
+  "Gemini": {
+   "album": "SIREN",
+   "year": 1996
+  },
+  "HOLLAND ELEMENT": {
+   "album": "ANOTHER GAME",
+   "year": 1984
+  },
+  "HUMAN-LE": {
+   "album": "回＝回",
+   "year": 2018
+  },
+  "Julia Bird": {
+   "album": "舟",
+   "year": 1995
+  },
+  "Kingdom": {
+   "album": "Sim City",
+   "year": 1995
+  },
+  "LANDING": {
+   "album": "BEACON",
+   "year": 2021
+  },
+  "LEAK": {
+   "album": "KARKADOR",
+   "year": 1985
+  },
+  "LOOPING OPPOSITION": {
+   "album": "SCUBA",
+   "year": 1984
+  },
+  "Lotus": {
+   "album": "Sim City",
+   "year": 1995
+  },
+  "MONSTER A GO GO": {
+   "album": "太陽系亞種音",
+   "year": 2002
+  },
+  "MOTHER": {
+   "album": "救済の技法",
+   "year": 1998
+  },
+  "MURAMASA": {
+   "album": "ホログラムを登る男",
+   "year": 2015
+  },
+  "Nurse Cafe": {
+   "album": "SIREN",
+   "year": 1996
+  },
+  "OH MAMA!": {
+   "album": "ONE PATTERN",
+   "year": 1986
+  },
+  "OPUS": {
+   "album": "回＝回",
+   "year": 2018
+  },
+  "PHASE-6": {
+   "album": "unZIP",
+   "year": 2025
+  },
+  "PLANET-HOME": {
+   "album": "回＝回",
+   "year": 2018
+  },
+  "Parallel Kozak": {
+   "album": "гипноза",
+   "year": 2013
+  },
+  "Phase-0": {
+   "album": "unZIP",
+   "year": 2025
+  },
+  "Phonon Belt": {
+   "album": "点呼する惑星",
+   "year": 2009
+  },
+  "QUIT": {
+   "album": "サイエンスの幽霊",
+   "year": 1990
+  },
+  "RIDE THE BLUE LIMBO": {
+   "album": "BLUE LIMBO",
+   "year": 2003
+  },
+  "Rocket Shoot II": {
+   "album": "電子悲劇/〜ENOLA",
+   "year": 1997
+  },
+  "SPEED TUBE": {
+   "album": "P-MODEL",
+   "year": 1992
+  },
+  "SWITCHED-ON LOTUS": {
+   "album": "SWITCHED-ON LOTUS",
+   "year": 2004
+  },
+  "Solid Air": {
+   "album": "Perspective",
+   "year": 1982
+  },
+  "TIMELINEの終わり": {
+   "album": "BEACON",
+   "year": 2021
+  },
+  "TOWN-0 PHASE-5": {
+   "album": "救済の技法",
+   "year": 1998
+  },
+  "TRAVELATOR": {
+   "album": "回＝回",
+   "year": 2018
+  },
+  "Timelineの始まり": {
+   "album": "unZIP",
+   "year": 2025
+  },
+  "ZCONITE": {
+   "album": "BEACON",
+   "year": 2021
+  },
+  "Zebra": {
+   "album": "ONE PATTERN",
+   "year": 1986
+  },
+  "Zombi": {
+   "album": "Perspective",
+   "year": 1982
+  },
+  "Σ星のシダ": {
+   "album": "白虎野",
+   "year": 2006
+  },
+  "гипноза": {
+   "album": "гипноза",
+   "year": 2013
+  },
+  "おやすみDOG": {
+   "album": "ONE PATTERN",
+   "year": 1986
+  },
+  "アンチモネシア": {
+   "album": "ビストロン",
+   "year": 2004
+  },
+  "アート・ブラインド": {
+   "album": "IN A MODEL ROOM",
+   "year": 1979
+  },
+  "クオリア塔": {
+   "album": "ホログラムを登る男",
+   "year": 2015
+  },
+  "コヨーテ": {
+   "album": "時空の水",
+   "year": 1989
+  },
+  "スノーブラインド": {
+   "album": "AURORA",
+   "year": 1994
+  },
+  "デューン": {
+   "album": "時空の水",
+   "year": 1989
+  },
+  "ハルディンドーム": {
+   "album": "unZIP",
+   "year": 2025
+  },
+  "バイバイHalycon": {
+   "album": "unZIP",
+   "year": 2025
+  },
+  "パラ・ユニフス": {
+   "album": "ビストロン",
+   "year": 2004
+  },
+  "パルテノン": {
+   "album": "unZIP",
+   "year": 2025
+  },
+  "ビストロン": {
+   "album": "ビストロン",
+   "year": 2004
+  },
+  "フ・ル・ヘッ・ヘッ・ヘッ": {
+   "album": "ANOTHER GAME",
+   "year": 1984
+  },
+  "モイポーリア": {
+   "album": "unZIP",
+   "year": 2025
+  },
+  "ルクトゥン OR DIE": {
+   "album": "配信「Ruktun or Die」",
+   "year": 2001
+  },
+  "ルベド（赤化）": {
+   "album": "賢者のプロペラ",
+   "year": 2000
+  },
+  "ロケット": {
+   "album": "サイエンスの幽霊",
+   "year": 1990
+  },
+  "ロタティオン": {
+   "album": "賢者のプロペラ",
+   "year": 2000
+  },
+  "ヴァーチュアル・ラビット": {
+   "album": "ヴァーチュアル・ラビット",
+   "year": 1991
+  },
+  "ヴェロニカ": {
+   "album": "unZIP",
+   "year": 2025
+  },
+  "上空初期値": {
+   "album": "点呼する惑星",
+   "year": 2009
+  },
+  "世界タービン": {
+   "album": "サイエンスの幽霊",
+   "year": 1990
+  },
+  "偉大なる頭脳": {
+   "album": "IN A MODEL ROOM",
+   "year": 1979
+  },
+  "夢の島思念公園": {
+   "album": "妄想代理人 オリジナルサウンドトラック",
+   "year": 2004
+  },
+  "夢みる機械": {
+   "album": "サイエンスの幽霊",
+   "year": 1990
+  },
+  "崇めよ我はTVなり": {
+   "album": "ビストロン",
+   "year": 2004
+  },
+  "巡航プシクラオン": {
+   "album": "ビストロン",
+   "year": 2004
+  },
+  "帆船108": {
+   "album": "BLUE LIMBO",
+   "year": 2003
+  },
+  "幻想鉄道": {
+   "album": "unZIP",
+   "year": 2025
+  },
+  "幽霊列車": {
+   "album": "BEACON",
+   "year": 2021
+  },
+  "幽霊飛行機": {
+   "album": "回＝回",
+   "year": 2018
+  },
+  "庭師KING": {
+   "album": "救済の技法",
+   "year": 1998
+  },
+  "排時光": {
+   "album": "гипноза",
+   "year": 2013
+  },
+  "救済の技法": {
+   "album": "救済の技法",
+   "year": 1998
+  },
+  "時間等曲率漏斗館へようこそ": {
+   "album": "big body",
+   "year": 1993
+  },
+  "暗黒πドゥアイ": {
+   "album": "ビストロン",
+   "year": 2004
+  },
+  "橋大工": {
+   "album": "救済の技法",
+   "year": 1998
+  },
+  "死のない男": {
+   "album": "ヴァーチュアル・ラビット",
+   "year": 1991
+  },
+  "消えるTOPIA": {
+   "album": "BEACON",
+   "year": 2021
+  },
+  "燃える花の隊列": {
+   "album": "BEACON",
+   "year": 2021
+  },
+  "狙撃手": {
+   "album": "BLUE LIMBO",
+   "year": 2003
+  },
+  "現象の花の秘密-E": {
+   "album": "現象の花の秘密",
+   "year": 2012
+  },
+  "異種を誇る「時」": {
+   "album": "ホログラムを登る男",
+   "year": 2015
+  },
+  "白く巨大で": {
+   "album": "гипноза",
+   "year": 2013
+  },
+  "白虎野の娘": {
+   "album": "パプリカ オリジナルサウンドトラック",
+   "year": 2006
+  },
+  "祖父なる風": {
+   "album": "BLUE LIMBO",
+   "year": 2003
+  },
+  "空転G": {
+   "album": "現象の花の秘密",
+   "year": 2012
+  },
+  "窓際の大惨事": {
+   "album": "unZIP",
+   "year": 2025
+  },
+  "脳動説": {
+   "album": "現象の花の秘密",
+   "year": 2012
+  },
+  "記憶のBEACON": {
+   "album": "BEACON",
+   "year": 2021
+  },
+  "論理的同人の認知的別世界": {
+   "album": "BEACON",
+   "year": 2021
+  },
+  "論理空軍": {
+   "album": "音楽産業廃棄物～P-MODEL OR DIE",
+   "year": 1999
+  },
+  "賢者のプロペラ": {
+   "album": "賢者のプロペラ",
+   "year": 2000
+  },
+  "転倒する男": {
+   "album": "BEACON",
+   "year": 2021
+  },
+  "達人の山": {
+   "album": "賢者のプロペラ",
+   "year": 2000
+  },
+  "遮眼大師": {
+   "album": "回＝回",
+   "year": 2018
+  },
+  "電光浴": {
+   "album": "SIREN",
+   "year": 1996
+  },
+  "高貴な城": {
+   "album": "BLUE LIMBO",
+   "year": 2003
   }
  }
 }
