@@ -561,7 +561,9 @@
        "title": "Another Day（還弦ver）",
        "song": "Another Day",
        "release": "ONE PATTERN",
-       "encore": true
+       "encore": true,
+       "album": "突弦変異",
+       "year": 2010
       },
       {
        "no": 17,
@@ -649,7 +651,9 @@
        "no": 12,
        "title": "Another Day（還弦ver）",
        "song": "Another Day",
-       "release": "ONE PATTERN"
+       "release": "ONE PATTERN",
+       "album": "突弦変異",
+       "year": 2010
       },
       {
        "no": 13,
@@ -2040,7 +2044,9 @@
        "no": 12,
        "title": "ASHURA CLOCK（還弦ver.）",
        "song": "ASHURA CLOCK",
-       "release": "電子悲劇/〜ENOLA"
+       "release": "電子悲劇/〜ENOLA",
+       "album": "突弦変異",
+       "year": 2010
       },
       {
        "no": 13,
@@ -2097,7 +2103,9 @@
        "no": 6,
        "title": "アート・ブラインド（還弦ver.）",
        "song": "アート・ブラインド",
-       "release": "IN A MODEL ROOM"
+       "release": "IN A MODEL ROOM",
+       "album": "突弦変異",
+       "year": 2010
       },
       {
        "no": 7,
@@ -2133,7 +2141,9 @@
        "no": 12,
        "title": "ASHURA CLOCK（還弦ver.）",
        "song": "ASHURA CLOCK",
-       "release": "電子悲劇/〜ENOLA"
+       "release": "電子悲劇/〜ENOLA",
+       "album": "突弦変異",
+       "year": 2010
       },
       {
        "no": 13,
@@ -2202,7 +2212,9 @@
        "no": 8,
        "title": "LEAK（還弦ver.）",
        "song": "LEAK",
-       "release": "KARKADOR"
+       "release": "KARKADOR",
+       "album": "突弦変異",
+       "year": 2010
       },
       {
        "no": 9,
@@ -2226,7 +2238,9 @@
        "no": 12,
        "title": "ASHURA CLOCK（還弦ver.）",
        "song": "ASHURA CLOCK",
-       "release": "電子悲劇/〜ENOLA"
+       "release": "電子悲劇/〜ENOLA",
+       "album": "突弦変異",
+       "year": 2010
       },
       {
        "no": 13,
@@ -3304,7 +3318,9 @@
        "no": 11,
        "release": "AURORA",
        "song": "トビラ島（パラネシアン・サークル）",
-       "title": "トビラ島（パラネシアン・サークル）"
+       "title": "トビラ島（パラネシアン・サークル）",
+       "album": "変弦自在",
+       "year": 2010
       },
       {
        "encore": false,
@@ -3455,7 +3471,9 @@
        "no": 11,
        "release": "AURORA",
        "song": "トビラ島（パラネシアン・サークル）",
-       "title": "トビラ島（パラネシアン・サークル）"
+       "title": "トビラ島（パラネシアン・サークル）",
+       "album": "変弦自在",
+       "year": 2010
       },
       {
        "encore": false,

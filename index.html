@@ -249,8 +249,8 @@ fetch('data.json?v=20261224-1', { cache: 'no-store' }).then(r => r.json()).then(
       }
       const tr = document.createElement('tr');
       const prev = prevPerformance(live, concert.date, s.song);
-      // アルバム名・何年前は原曲アルバム基準
-      const orig = (data.songs || {})[s.song];
+      // アルバム名・何年前は原曲アルバム基準（還弦ver.等は公演ごとの上書きを優先）
+      const orig = s.album ? { album: s.album, year: s.year } : (data.songs || {})[s.song];
       const cells = [
         ['no', s.no],
         ['song', s.title || s.song],
@@ -294,7 +294,7 @@ fetch('data.json?v=20261224-1', { cache: 'no-store' }).then(r => r.json()).then(
     shares.appendChild(h);
     const counts = new Map();
     for (const s of concert.setlist) {
-      const album = ((data.songs || {})[s.song] || {}).album || s.release;
+      const album = s.album || ((data.songs || {})[s.song] || {}).album || s.release;
       counts.set(album, (counts.get(album) || 0) + 1);
     }
     const sorted = [...counts.entries()].sort((a, b) => b[1] - a[1]);
