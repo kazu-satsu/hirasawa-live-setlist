@@ -7,27 +7,31 @@
 <style>
   :root {
     color-scheme: light dark;
-    --bg: #faf6ef;
-    --card: #fffdf9;
-    --text: #33302a;
-    --sub: #8a8378;
-    --line: #eee5d8;
-    --accent: #c2703d;
-    --accent-soft: #f3e3d3;
-    --track: #f0e8db;
-    --shadow: 0 2px 14px rgba(120, 90, 40, .08);
+    --bg: #fdfdfb;
+    --panel: #ffffff;
+    --ink: #1d3a5f;
+    --text: #22262b;
+    --sub: #7a828c;
+    --line: #e3e7ec;
+    --accent: #1d4e89;
+    --accent-soft: #e8eff7;
+    --pink: #d6336c;
+    --bar: #1d4e89;
+    --bar-track: #e8eff7;
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #1c1a17;
-      --card: #262320;
-      --text: #ece7de;
-      --sub: #a39a8c;
-      --line: #3a362f;
-      --accent: #dd9260;
-      --accent-soft: #3d2f24;
-      --track: #35312b;
-      --shadow: 0 2px 14px rgba(0, 0, 0, .35);
+      --bg: #14171b;
+      --panel: #1b1f25;
+      --ink: #c9dcf2;
+      --text: #e8ebef;
+      --sub: #98a2ad;
+      --line: #2c333c;
+      --accent: #7db3e8;
+      --accent-soft: #22344a;
+      --pink: #f2789f;
+      --bar: #7db3e8;
+      --bar-track: #22344a;
     }
   }
   * { box-sizing: border-box; }
@@ -35,162 +39,283 @@
   body {
     font-family: system-ui, -apple-system, "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
     background: var(--bg); color: var(--text);
-    font-size: 17px; line-height: 1.8;
-    padding: 20px 10px 56px;
+    font-size: 16px; line-height: 1.7;
+    padding: 18px 14px 56px;
   }
-  main { width: 100%; max-width: 760px; margin: 0 auto; }
-  h1 { font-size: 1.45rem; line-height: 1.4; margin: 4px 6px 2px; font-weight: 700; }
-  .scope { color: var(--sub); font-size: .88rem; margin: 0 6px 20px; }
-  section.card {
-    background: var(--card);
-    border-radius: 20px;
-    box-shadow: var(--shadow);
-    padding: 22px 20px 14px;
-    margin-bottom: 26px;
+  header.site { max-width: 1180px; margin: 0 auto 14px; }
+  header.site h1 { font-size: 1.25rem; margin: 0; color: var(--ink); }
+  header.site .scope { color: var(--sub); font-size: .85rem; margin: 2px 0 0; }
+
+  .layout {
+    max-width: 1180px; margin: 0 auto;
+    display: grid; grid-template-columns: 250px 1fr; gap: 0;
+    background: var(--panel);
+    border: 1px solid var(--line); border-radius: 14px;
+    overflow: hidden;
   }
-  .concert-title { font-size: 1.28rem; font-weight: 700; line-height: 1.45; margin: 0; }
-  .concert-meta { color: var(--sub); font-size: .9rem; margin: 4px 0 0; }
-  h3 {
-    font-size: 1.02rem; margin: 24px 0 10px; font-weight: 700;
-    display: flex; align-items: center; gap: 8px;
+  /* 左: ライブ一覧 */
+  nav.lives { border-right: 1px solid var(--line); padding: 16px 10px; }
+  nav.lives h2 {
+    font-size: .8rem; color: var(--pink); letter-spacing: .12em;
+    margin: 0 8px 10px; font-weight: 700;
   }
-  h3::before {
-    content: ""; width: 9px; height: 9px; border-radius: 50%;
-    background: var(--accent); flex: 0 0 auto;
+  nav.lives button {
+    display: block; width: 100%; text-align: left;
+    background: none; border: none; cursor: pointer;
+    font: inherit; color: var(--text);
+    padding: 9px 10px; border-radius: 9px; line-height: 1.45;
   }
-  /* セトリ */
-  ol.setlist { list-style: none; margin: 0; padding: 0; }
-  ol.setlist li {
-    display: flex; gap: 12px; align-items: baseline;
-    padding: 10px 2px;
-    border-bottom: 1px dashed var(--line);
+  nav.lives button:hover { background: var(--accent-soft); }
+  nav.lives button.selected { background: var(--accent-soft); color: var(--ink); font-weight: 700; }
+  nav.lives .live-year { display: block; font-size: .78rem; color: var(--sub); font-weight: 400; }
+
+  /* 右: 公演詳細 */
+  main.detail { padding: 18px 22px 22px; min-width: 0; }
+  .detail-head { display: flex; align-items: baseline; gap: 18px; flex-wrap: wrap; }
+  .detail-head .live-name { font-size: 1.6rem; font-weight: 800; color: var(--ink); margin: 0; line-height: 1.3; }
+  .detail-head .artist { font-size: 1.05rem; color: var(--text); }
+  .tabs { display: flex; gap: 6px; flex-wrap: wrap; margin: 14px 0 4px; }
+  .tabs button {
+    font: inherit; font-size: .98rem; cursor: pointer;
+    background: none; color: var(--text);
+    border: 1px solid transparent; border-radius: 8px;
+    padding: 3px 14px;
   }
-  ol.setlist li:last-child { border-bottom: none; }
-  .no {
-    flex: 0 0 1.9em; text-align: right;
-    color: var(--sub); font-size: .88rem; font-variant-numeric: tabular-nums;
+  .tabs button:hover { background: var(--accent-soft); }
+  .tabs button.selected { border-color: var(--ink); color: var(--ink); font-weight: 700; }
+  .concert-meta { color: var(--sub); font-size: .87rem; margin: 6px 0 12px; }
+
+  .table-wrap { overflow-x: auto; }
+  table.setlist { width: 100%; border-collapse: collapse; font-size: .96rem; }
+  table.setlist th {
+    text-align: left; font-size: .78rem; color: var(--pink); font-weight: 700;
+    letter-spacing: .04em; white-space: nowrap;
+    border-bottom: 2px solid var(--line); padding: 6px 10px 6px 2px;
   }
-  .song { flex: 1; min-width: 0; overflow-wrap: anywhere; }
-  .song .title { font-weight: 600; }
-  .song .sub { display: block; color: var(--sub); font-size: .84rem; line-height: 1.55; }
-  .encore-sep {
-    text-align: center; color: var(--sub); font-size: .86rem;
-    letter-spacing: .18em; padding: 12px 0 2px;
+  table.setlist td {
+    border-bottom: 1px solid var(--line);
+    padding: 8px 10px 8px 2px; vertical-align: baseline;
   }
-  /* 割合バー */
-  .bar { margin: 0 0 12px; }
-  .bar-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
-  .bar-name { font-size: .95rem; }
-  .bar-val { font-size: .88rem; color: var(--sub); white-space: nowrap; }
-  .bar-val b { color: var(--text); }
-  .bar-track { height: 9px; background: var(--track); border-radius: 99px; overflow: hidden; margin-top: 3px; }
-  .bar-fill { display: block; height: 100%; background: var(--accent); border-radius: 99px; }
-  .note { color: var(--sub); font-size: .85rem; }
+  table.setlist td.no { color: var(--sub); width: 2.2em; text-align: right; padding-right: 14px; font-variant-numeric: tabular-nums; }
+  table.setlist td.song { font-weight: 600; color: var(--ink); }
+  table.setlist td.rel { color: var(--text); }
+  table.setlist td.num { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  table.setlist td.prev { white-space: nowrap; }
+  table.setlist td.prev .prev-date { color: var(--sub); font-size: .82rem; }
+  table.setlist td.none { color: var(--sub); }
+  tr.encore-sep td {
+    text-align: center; color: var(--sub); font-size: .85rem;
+    letter-spacing: .2em; padding: 12px 0 4px; border-bottom: none;
+  }
+
+  /* 参照盤の割合 */
+  .shares { margin-top: 26px; }
+  .shares h3 { font-size: .85rem; color: var(--pink); letter-spacing: .1em; margin: 0 0 10px; }
+  .bar { display: grid; grid-template-columns: minmax(140px, 300px) 1fr auto; gap: 12px; align-items: center; margin-bottom: 7px; font-size: .9rem; }
+  .bar .bar-track { height: 8px; background: var(--bar-track); border-radius: 99px; overflow: hidden; }
+  .bar .bar-fill { display: block; height: 100%; background: var(--bar); border-radius: 99px; }
+  .bar .bar-val { color: var(--sub); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .bar .bar-val b { color: var(--text); }
+
+  @media (max-width: 760px) {
+    .layout { grid-template-columns: 1fr; }
+    nav.lives { border-right: none; border-bottom: 1px solid var(--line); padding: 12px 10px 8px; }
+    nav.lives .live-list { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; }
+    nav.lives button { width: auto; white-space: nowrap; border: 1px solid var(--line); }
+    nav.lives .live-year { display: inline; margin-left: 6px; }
+    main.detail { padding: 14px 14px 20px; }
+    .detail-head .live-name { font-size: 1.35rem; }
+  }
 </style>
 </head>
 <body>
-<main>
+<header class="site">
   <h1>平沢進ライブ・セトリ統計</h1>
   <p class="scope" id="scope"></p>
-  <div id="concerts"></div>
-</main>
+</header>
+<div class="layout">
+  <nav class="lives">
+    <h2>ライブ一覧</h2>
+    <div class="live-list" id="live-list"></div>
+  </nav>
+  <main class="detail" id="detail"></main>
+</div>
 <script>
-fetch('data.json?v=20261209-3', { cache: 'no-store' }).then(r => r.json()).then(data => {
+fetch('data.json?v=20261224-1', { cache: 'no-store' }).then(r => r.json()).then(data => {
   document.getElementById('scope').textContent = '対象: ' + data.scope;
-  const root = document.getElementById('concerts');
-  const concerts = [...data.concerts].sort((a, b) => b.date.localeCompare(a.date));
+  const lives = data.lives;
+  const releases = data.releases || {};
 
-  // 曲ごとの前回披露を計算（登録済み公演の中から）
-  function prevPerformance(concert, songName) {
+  // 全公演を日付順に（前回披露の計算用）
+  const allConcerts = [];
+  for (const live of lives)
+    for (const c of live.concerts)
+      allConcerts.push({ live, concert: c });
+  allConcerts.sort((a, b) => a.concert.date.localeCompare(b.concert.date));
+
+  function prevPerformance(date, songName) {
     let best = null;
-    for (const c of concerts) {
-      if (c.date >= concert.date) continue;
-      if (c.setlist.some(s => s.song === songName)) {
-        if (!best || c.date > best.date) best = c;
-      }
+    for (const { live, concert } of allConcerts) {
+      if (concert.date >= date) continue;
+      if (concert.setlist.some(s => s.song === songName)) best = { live, concert };
     }
     return best;
   }
 
-  for (const c of concerts) {
-    const sec = document.createElement('section');
-    sec.className = 'card';
+  function gapText(fromDate, toDate) {
+    const days = Math.round((new Date(toDate) - new Date(fromDate)) / 86400000);
+    if (days < 30) return days + '日ぶり';
+    if (days < 365) return '約' + Math.round(days / 30.44) + 'ヶ月ぶり';
+    const years = days / 365.25;
+    const rounded = Math.round(years);
+    if (Math.abs(years - rounded) < 0.15) return rounded + '年ぶり';
+    return '約' + years.toFixed(1) + '年ぶり';
+  }
 
-    const t = document.createElement('p');
-    t.className = 'concert-title';
-    t.textContent = c.title;
-    sec.appendChild(t);
+  let selectedLive = 0;
+  let selectedConcert = 0;
+
+  function renderList() {
+    const list = document.getElementById('live-list');
+    list.innerHTML = '';
+    lives.forEach((live, i) => {
+      const btn = document.createElement('button');
+      if (i === selectedLive) btn.className = 'selected';
+      const years = [...new Set(live.concerts.map(c => c.date.slice(0, 4)))].join('–');
+      btn.innerHTML = '';
+      btn.appendChild(document.createTextNode(live.name));
+      const y = document.createElement('span');
+      y.className = 'live-year';
+      y.textContent = years + '　' + live.artist;
+      btn.appendChild(y);
+      btn.onclick = () => { selectedLive = i; selectedConcert = live.concerts.length - 1; render(); };
+      list.appendChild(btn);
+    });
+  }
+
+  function renderDetail() {
+    const live = lives[selectedLive];
+    const concert = live.concerts[selectedConcert];
+    const root = document.getElementById('detail');
+    root.innerHTML = '';
+
+    const head = document.createElement('div');
+    head.className = 'detail-head';
+    const name = document.createElement('p');
+    name.className = 'live-name';
+    name.textContent = live.name;
+    const artist = document.createElement('span');
+    artist.className = 'artist';
+    artist.textContent = live.artist;
+    head.appendChild(name); head.appendChild(artist);
+    root.appendChild(head);
+
+    const tabs = document.createElement('div');
+    tabs.className = 'tabs';
+    live.concerts.forEach((c, i) => {
+      const btn = document.createElement('button');
+      btn.textContent = c.label || c.date;
+      if (i === selectedConcert) btn.className = 'selected';
+      btn.onclick = () => { selectedConcert = i; render(); };
+      tabs.appendChild(btn);
+    });
+    root.appendChild(tabs);
+
     const meta = document.createElement('p');
     meta.className = 'concert-meta';
-    meta.textContent = c.date + '　' + c.venue + '　' + c.artist + '　全' + c.setlist.length + '曲' + (c.note ? '　' + c.note : '');
-    sec.appendChild(meta);
+    meta.textContent = concert.date + '　' + concert.venue + '　全' + concert.setlist.length + '曲'
+      + (concert.note ? '　' + concert.note : '');
+    root.appendChild(meta);
 
-    // セトリ（優先）
-    const hSet = document.createElement('h3');
-    hSet.textContent = 'セットリスト';
-    sec.appendChild(hSet);
-    const ol = document.createElement('ol');
-    ol.className = 'setlist';
+    const wrap = document.createElement('div');
+    wrap.className = 'table-wrap';
+    const table = document.createElement('table');
+    table.className = 'setlist';
+    const thead = document.createElement('thead');
+    thead.innerHTML = '<tr><th></th><th>曲名</th><th>アルバム名</th><th>何年前のリリースか</th><th>最後に披露したライブ</th><th>披露がいつぶりか</th></tr>';
+    table.appendChild(thead);
+    const tbody = document.createElement('tbody');
+    const concertYear = Number(concert.date.slice(0, 4));
     let encoreShown = false;
-    for (const s of c.setlist) {
+    for (const s of concert.setlist) {
       if (s.encore && !encoreShown) {
         encoreShown = true;
-        const sep = document.createElement('div');
-        sep.className = 'encore-sep';
-        sep.textContent = '— アンコール —';
-        ol.appendChild(sep);
+        const tr = document.createElement('tr');
+        tr.className = 'encore-sep';
+        tr.innerHTML = '<td colspan="6">— アンコール —</td>';
+        tbody.appendChild(tr);
       }
-      const li = document.createElement('li');
-      const no = document.createElement('span');
-      no.className = 'no';
-      no.textContent = s.no;
-      const song = document.createElement('span');
-      song.className = 'song';
-      const title = document.createElement('span');
-      title.className = 'title';
-      title.textContent = s.title || s.version || s.song || '';
-      const sub = document.createElement('span');
-      sub.className = 'sub';
-      const prev = prevPerformance(c, s.song);
-      sub.textContent = s.release + (prev ? '　／　前回：' + prev.title + '（' + prev.date + '）' : '');
-      song.appendChild(title); song.appendChild(sub);
-      li.appendChild(no); li.appendChild(song);
-      ol.appendChild(li);
+      const tr = document.createElement('tr');
+      const prev = prevPerformance(concert.date, s.song);
+      const relYear = releases[s.release] && releases[s.release].year;
+      const cells = [
+        ['no', s.no],
+        ['song', s.title || s.song],
+        ['rel', s.release],
+        ['num', relYear ? (concertYear - relYear === 0 ? '同年' : (concertYear - relYear) + '年前') : '—'],
+      ];
+      for (const [cls, text] of cells) {
+        const td = document.createElement('td');
+        td.className = cls;
+        td.textContent = text;
+        tr.appendChild(td);
+      }
+      const tdPrev = document.createElement('td');
+      if (prev) {
+        tdPrev.className = 'prev';
+        tdPrev.appendChild(document.createTextNode(prev.live.name));
+        const d = document.createElement('span');
+        d.className = 'prev-date';
+        d.textContent = '（' + prev.concert.date + '）';
+        tdPrev.appendChild(d);
+      } else {
+        tdPrev.className = 'none';
+        tdPrev.textContent = '—';
+      }
+      tr.appendChild(tdPrev);
+      const tdGap = document.createElement('td');
+      tdGap.className = prev ? 'num' : 'none';
+      tdGap.textContent = prev ? gapText(prev.concert.date, concert.date) : '—';
+      tr.appendChild(tdGap);
+      tbody.appendChild(tr);
     }
-    sec.appendChild(ol);
+    table.appendChild(tbody);
+    wrap.appendChild(table);
+    root.appendChild(wrap);
 
     // 参照盤の割合
-    const hBar = document.createElement('h3');
-    hBar.textContent = '参照盤の割合';
-    sec.appendChild(hBar);
+    const shares = document.createElement('div');
+    shares.className = 'shares';
+    const h = document.createElement('h3');
+    h.textContent = '参照盤の割合';
+    shares.appendChild(h);
     const counts = new Map();
-    for (const s of c.setlist) counts.set(s.release, (counts.get(s.release) || 0) + 1);
+    for (const s of concert.setlist) counts.set(s.release, (counts.get(s.release) || 0) + 1);
     const sorted = [...counts.entries()].sort((a, b) => b[1] - a[1]);
     for (const [rel, n] of sorted) {
-      const pct = Math.round(n / c.setlist.length * 100);
+      const pct = Math.round(n / concert.setlist.length * 100);
       const bar = document.createElement('div');
       bar.className = 'bar';
-      const head = document.createElement('div');
-      head.className = 'bar-head';
-      const name = document.createElement('span');
-      name.className = 'bar-name';
-      name.textContent = rel;
-      const val = document.createElement('span');
-      val.className = 'bar-val';
-      val.innerHTML = '<b>' + n + '曲</b> ' + pct + '%';
-      head.appendChild(name); head.appendChild(val);
-      const track = document.createElement('div');
+      const nm = document.createElement('span');
+      nm.textContent = rel;
+      const track = document.createElement('span');
       track.className = 'bar-track';
       const fill = document.createElement('span');
       fill.className = 'bar-fill';
       fill.style.width = pct + '%';
       track.appendChild(fill);
-      bar.appendChild(head); bar.appendChild(track);
-      sec.appendChild(bar);
+      const val = document.createElement('span');
+      val.className = 'bar-val';
+      val.innerHTML = '<b>' + n + '曲</b> ' + pct + '%';
+      bar.appendChild(nm); bar.appendChild(track); bar.appendChild(val);
+      shares.appendChild(bar);
     }
-
-    root.appendChild(sec);
+    root.appendChild(shares);
   }
+
+  function render() { renderList(); renderDetail(); }
+  selectedConcert = lives[0].concerts.length - 1;
+  render();
 });
 </script>
 </body>
