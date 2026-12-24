@@ -3238,9 +3238,1233 @@
    ]
   },
   {
+   "name": "戦法STS",
+   "artist": "平沢進＋会人",
+   "concerts": [
+    {
+     "date": "2019-11-04",
+     "label": "11.4",
+     "venue": "恵比寿ザ・ガーデンホール",
+     "note": "BATTLES JAPAN TOUR 2019 オープニングアクト",
+     "source": "https://tomozou-69.hatenablog.com/entry/2019/11/04/%E6%88%A6%E6%B3%95STS%40%E6%81%B5%E6%AF%94%E5%AF%BF_%E3%82%B6%E3%83%BB%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3%E3%83%97%E3%83%AC%E3%82%A4%E3%82%B9",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "出囃子〜死のない男",
+       "song": "死のない男",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 2,
+       "title": "ジャングルベッド1.5",
+       "song": "ジャングルベッドI",
+       "release": "Potpourri"
+      },
+      {
+       "no": 3,
+       "title": "アディオス",
+       "song": "アディオス",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 4,
+       "title": "仕事場はタブー",
+       "song": "仕事場はタブー",
+       "release": "時空の水"
+      },
+      {
+       "no": 5,
+       "title": "フ・ル・ヘッ・ヘッ・ヘッ",
+       "song": "フ・ル・ヘッ・ヘッ・ヘッ",
+       "release": "ANOTHER GAME"
+      }
+     ]
+    },
+    {
+     "date": "2019-11-05",
+     "label": "11.5",
+     "venue": "梅田CLUB QUATTRO",
+     "note": "BATTLES JAPAN TOUR 2019 オープニングアクト",
+     "source": "https://tomozou-69.hatenablog.com/entry/2019/11/06/%E6%88%A6%E6%B3%95STS%40%E6%A2%85%E7%94%B0CLUB_QUATTRO",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "出囃子〜死のない男",
+       "song": "死のない男",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 2,
+       "title": "ジャングルベッド1.5",
+       "song": "ジャングルベッドI",
+       "release": "Potpourri"
+      },
+      {
+       "no": 3,
+       "title": "アディオス",
+       "song": "アディオス",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 4,
+       "title": "仕事場はタブー",
+       "song": "仕事場はタブー",
+       "release": "時空の水"
+      },
+      {
+       "no": 5,
+       "title": "フ・ル・ヘッ・ヘッ・ヘッ",
+       "song": "フ・ル・ヘッ・ヘッ・ヘッ",
+       "release": "ANOTHER GAME"
+      }
+     ]
+    },
+    {
+     "date": "2019-11-06",
+     "label": "11.6",
+     "venue": "名古屋CLUB QUATTRO",
+     "note": "BATTLES JAPAN TOUR 2019 オープニングアクト",
+     "source": "https://note.com/kasaonote/n/nc8cf87b8bc02",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "出囃子〜死のない男",
+       "song": "死のない男",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 2,
+       "title": "ジャングルベッド1.5",
+       "song": "ジャングルベッドI",
+       "release": "Potpourri"
+      },
+      {
+       "no": 3,
+       "title": "アディオス",
+       "song": "アディオス",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 4,
+       "title": "仕事場はタブー",
+       "song": "仕事場はタブー",
+       "release": "時空の水"
+      },
+      {
+       "no": 5,
+       "title": "フ・ル・ヘッ・ヘッ・ヘッ",
+       "song": "フ・ル・ヘッ・ヘッ・ヘッ",
+       "release": "ANOTHER GAME"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "会然TREK（夏）",
+   "artist": "平沢進＋会人",
+   "concerts": [
+    {
+     "date": "2019-07-28",
+     "label": "7.28",
+     "venue": "苗場スキー場 RED MARQUEE",
+     "note": "フジロックフェスティバル'19",
+     "source": "https://www.yawarakai.com/26191",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "TOWN-0 PHASE-5 2019",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法"
+      },
+      {
+       "no": 2,
+       "title": "Archetype Engine 2019",
+       "song": "Archetype Engine",
+       "release": "Sim City"
+      },
+      {
+       "no": 3,
+       "title": "フ・ル・ヘッ・ヘッ・ヘッ 2019",
+       "song": "フ・ル・ヘッ・ヘッ・ヘッ",
+       "release": "ANOTHER GAME"
+      },
+      {
+       "no": 4,
+       "title": "聖馬蹄形惑星の大詐欺師",
+       "song": "聖馬蹄形惑星の大詐欺師",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 5,
+       "title": "アディオス",
+       "song": "アディオス",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 6,
+       "title": "アヴァター・アローン",
+       "song": "アヴァター・アローン",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 7,
+       "title": "夢みる機械 2019",
+       "song": "夢みる機械",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 8,
+       "title": "ジャングルベッド1.5",
+       "song": "ジャングルベッドI",
+       "release": "Potpourri"
+      },
+      {
+       "no": 9,
+       "title": "牛人",
+       "song": "牛人",
+       "release": "RUBEDO/ALBEDO -Songs for FUJI ROCK FESTIVAL 2019, 2021-"
+      },
+      {
+       "no": 10,
+       "title": "Nurse Cafe 2019",
+       "song": "Nurse Cafe",
+       "release": "SIREN"
+      },
+      {
+       "no": 11,
+       "title": "AURORA 2019",
+       "song": "オーロラ",
+       "release": "AURORA"
+      },
+      {
+       "no": 12,
+       "title": "白虎野 2019",
+       "song": "白虎野",
+       "release": "白虎野"
+      },
+      {
+       "no": 13,
+       "title": "回路OFF回路ON",
+       "song": "回路OFF回路ON",
+       "release": "ホログラムを登る男",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "LIVE 回＝回",
+   "artist": "核P-MODEL",
+   "concerts": [
+    {
+     "date": "2018-09-14",
+     "label": "9.14",
+     "venue": "Zepp Namba（なんば大阪）",
+     "note": "大阪公演1日目",
+     "source": "https://www.camduki.com/entry/2018-09-15-094721",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "OH MAMA!",
+       "song": "OH MAMA!",
+       "release": "ONE PATTERN"
+      },
+      {
+       "no": 2,
+       "title": "гипноза",
+       "song": "гипноза",
+       "release": "гипноза"
+      },
+      {
+       "no": 3,
+       "title": "アンチビストロン",
+       "song": "アンチビストロン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 4,
+       "title": "TRAVELATOR",
+       "song": "TRAVELATOR",
+       "release": "回＝回"
+      },
+      {
+       "no": 5,
+       "title": "幽霊飛行機",
+       "song": "幽霊飛行機",
+       "release": "回＝回"
+      },
+      {
+       "no": 6,
+       "title": "HUMAN-LE",
+       "song": "HUMAN-LE",
+       "release": "回＝回"
+      },
+      {
+       "no": 7,
+       "title": "回=回",
+       "song": "回＝回",
+       "release": "回＝回"
+      },
+      {
+       "no": 8,
+       "title": "無頭騎士の伝言",
+       "song": "無頭騎士の伝言",
+       "release": "回＝回"
+      },
+      {
+       "no": 9,
+       "title": "109号区の氾濫",
+       "song": "109号区の氾濫",
+       "release": "гипноза"
+      },
+      {
+       "no": 10,
+       "title": "OPUS",
+       "song": "OPUS",
+       "release": "回＝回"
+      },
+      {
+       "no": 11,
+       "title": "亜呼吸ユリア",
+       "song": "亜呼吸ユリア",
+       "release": "回＝回"
+      },
+      {
+       "no": 12,
+       "title": "ECHO-233",
+       "song": "ECHO-233",
+       "release": "回＝回"
+      },
+      {
+       "no": 13,
+       "title": "巡航プシクラオン",
+       "song": "巡航プシクラオン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 14,
+       "title": "遮眼大師",
+       "song": "遮眼大師",
+       "release": "回＝回"
+      },
+      {
+       "no": 15,
+       "title": "Big Brother",
+       "song": "Big Brother",
+       "release": "ビストロン"
+      },
+      {
+       "no": 16,
+       "title": "PLANET-HOME",
+       "song": "PLANET-HOME",
+       "release": "回＝回"
+      },
+      {
+       "no": 17,
+       "title": "白く巨大で",
+       "song": "白く巨大で",
+       "release": "гипноза",
+       "encore": true
+      },
+      {
+       "no": 18,
+       "title": "それ行け! Halycon",
+       "song": "それ行け！Halycon",
+       "release": "гипноза",
+       "encore": true
+      },
+      {
+       "no": 19,
+       "title": "アンチモネシア",
+       "song": "アンチモネシア",
+       "release": "ビストロン",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2018-09-15",
+     "label": "9.15",
+     "venue": "Zepp Namba（なんば大阪）",
+     "note": "大阪公演2日目",
+     "source": "https://www.camduki.com/entry/2018-09-16-125819",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "ZEBRA",
+       "song": "Zebra",
+       "release": "ONE PATTERN"
+      },
+      {
+       "no": 2,
+       "title": "Big Brother",
+       "song": "Big Brother",
+       "release": "ビストロン"
+      },
+      {
+       "no": 3,
+       "title": "幽霊飛行機",
+       "song": "幽霊飛行機",
+       "release": "回＝回"
+      },
+      {
+       "no": 4,
+       "title": "TRAVELATOR",
+       "song": "TRAVELATOR",
+       "release": "回＝回"
+      },
+      {
+       "no": 5,
+       "title": "回＝回",
+       "song": "回＝回",
+       "release": "回＝回"
+      },
+      {
+       "no": 6,
+       "title": "遮眼大師",
+       "song": "遮眼大師",
+       "release": "回＝回"
+      },
+      {
+       "no": 7,
+       "title": "無頭騎士の伝言",
+       "song": "無頭騎士の伝言",
+       "release": "回＝回"
+      },
+      {
+       "no": 8,
+       "title": "排時光",
+       "song": "排時光",
+       "release": "гипноза"
+      },
+      {
+       "no": 9,
+       "title": "OPUS",
+       "song": "OPUS",
+       "release": "回＝回"
+      },
+      {
+       "no": 10,
+       "title": "亜呼吸ユリア",
+       "song": "亜呼吸ユリア",
+       "release": "回＝回"
+      },
+      {
+       "no": 11,
+       "title": "PLANET-HOME",
+       "song": "PLANET-HOME",
+       "release": "回＝回"
+      },
+      {
+       "no": 12,
+       "title": "ECHO-233",
+       "song": "ECHO-233",
+       "release": "回＝回"
+      },
+      {
+       "no": 13,
+       "title": "Timelineの東",
+       "song": "Timelineの東",
+       "release": "гипноза"
+      },
+      {
+       "no": 14,
+       "title": "гипноза",
+       "song": "гипноза",
+       "release": "гипноза"
+      },
+      {
+       "no": 15,
+       "title": "それ行け！Halycon",
+       "song": "それ行け！Halycon",
+       "release": "гипноза"
+      },
+      {
+       "no": 16,
+       "title": "HUMAN-LE",
+       "song": "HUMAN-LE",
+       "release": "回＝回"
+      },
+      {
+       "no": 17,
+       "title": "白く巨大で",
+       "song": "白く巨大で",
+       "release": "гипноза",
+       "encore": true
+      },
+      {
+       "no": 18,
+       "title": "109号区の氾濫",
+       "song": "109号区の氾濫",
+       "release": "гипноза",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2018-11-16",
+     "label": "11.16",
+     "venue": "Zepp Tokyo",
+     "note": "東京公演1日目。13曲目以降はsetlist.fmの曲数（本編16＋アンコール2）・DVD特典曲・大阪公演の構成からの推定",
+     "source": "https://www.setlist.fm/setlist/susumu-hirasawa/2018/zepp-tokyo-tokyo-japan-b5581d6.html",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "いまわし電話",
+       "song": "いまわし電話",
+       "release": "Potpourri"
+      },
+      {
+       "no": 2,
+       "title": "гипноза",
+       "song": "гипноза",
+       "release": "гипноза"
+      },
+      {
+       "no": 3,
+       "title": "アンチビストロン",
+       "song": "アンチビストロン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 4,
+       "title": "TRAVELATOR",
+       "song": "TRAVELATOR",
+       "release": "回＝回"
+      },
+      {
+       "no": 5,
+       "title": "幽霊飛行機",
+       "song": "幽霊飛行機",
+       "release": "回＝回"
+      },
+      {
+       "no": 6,
+       "title": "HUMAN-LE",
+       "song": "HUMAN-LE",
+       "release": "回＝回"
+      },
+      {
+       "no": 7,
+       "title": "回=回",
+       "song": "回＝回",
+       "release": "回＝回"
+      },
+      {
+       "no": 8,
+       "title": "無頭騎士の伝言",
+       "song": "無頭騎士の伝言",
+       "release": "回＝回"
+      },
+      {
+       "no": 9,
+       "title": "109号区の氾濫",
+       "song": "109号区の氾濫",
+       "release": "гипноза"
+      },
+      {
+       "no": 10,
+       "title": "OPUS",
+       "song": "OPUS",
+       "release": "回＝回"
+      },
+      {
+       "no": 11,
+       "title": "亜呼吸ユリア",
+       "song": "亜呼吸ユリア",
+       "release": "回＝回"
+      },
+      {
+       "no": 12,
+       "title": "ECHO-233",
+       "song": "ECHO-233",
+       "release": "回＝回"
+      },
+      {
+       "no": 13,
+       "title": "ZEBRA",
+       "song": "Zebra",
+       "release": "ONE PATTERN"
+      },
+      {
+       "no": 14,
+       "title": "遮眼大師",
+       "song": "遮眼大師",
+       "release": "回＝回"
+      },
+      {
+       "no": 15,
+       "title": "Big Brother",
+       "song": "Big Brother",
+       "release": "ビストロン"
+      },
+      {
+       "no": 16,
+       "title": "PLANET-HOME",
+       "song": "PLANET-HOME",
+       "release": "回＝回"
+      },
+      {
+       "no": 17,
+       "title": "それ行け！Halycon",
+       "song": "それ行け！Halycon",
+       "release": "гипноза",
+       "encore": true
+      },
+      {
+       "no": 18,
+       "title": "アンチモネシア",
+       "song": "アンチモネシア",
+       "release": "ビストロン",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2018-11-17",
+     "label": "11.17",
+     "venue": "Zepp Tokyo",
+     "note": "東京公演2日目。13曲目以降はsetlist.fmの曲数（本編16＋アンコール2）・DVD特典曲・大阪2日目/豊洲の構成からの推定",
+     "source": "https://www.setlist.fm/setlist/susumu-hirasawa/2018/zepp-tokyo-tokyo-japan-35581cb.html",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "2D or not 2D",
+       "song": "2D OR NOT 2D",
+       "release": "P-MODEL"
+      },
+      {
+       "no": 2,
+       "title": "Big Brother",
+       "song": "Big Brother",
+       "release": "ビストロン"
+      },
+      {
+       "no": 3,
+       "title": "幽霊飛行機",
+       "song": "幽霊飛行機",
+       "release": "回＝回"
+      },
+      {
+       "no": 4,
+       "title": "TRAVELATOR",
+       "song": "TRAVELATOR",
+       "release": "回＝回"
+      },
+      {
+       "no": 5,
+       "title": "回=回",
+       "song": "回＝回",
+       "release": "回＝回"
+      },
+      {
+       "no": 6,
+       "title": "遮眼大師",
+       "song": "遮眼大師",
+       "release": "回＝回"
+      },
+      {
+       "no": 7,
+       "title": "無頭騎士の伝言",
+       "song": "無頭騎士の伝言",
+       "release": "回＝回"
+      },
+      {
+       "no": 8,
+       "title": "排時光",
+       "song": "排時光",
+       "release": "гипноза"
+      },
+      {
+       "no": 9,
+       "title": "OPUS",
+       "song": "OPUS",
+       "release": "回＝回"
+      },
+      {
+       "no": 10,
+       "title": "亜呼吸ユリア",
+       "song": "亜呼吸ユリア",
+       "release": "回＝回"
+      },
+      {
+       "no": 11,
+       "title": "PLANET-HOME",
+       "song": "PLANET-HOME",
+       "release": "回＝回"
+      },
+      {
+       "no": 12,
+       "title": "ECHO-233",
+       "song": "ECHO-233",
+       "release": "回＝回"
+      },
+      {
+       "no": 13,
+       "title": "Timelineの東",
+       "song": "Timelineの東",
+       "release": "гипноза"
+      },
+      {
+       "no": 14,
+       "title": "гипноза",
+       "song": "гипноза",
+       "release": "гипноза"
+      },
+      {
+       "no": 15,
+       "title": "それ行け！Halycon",
+       "song": "それ行け！Halycon",
+       "release": "гипноза"
+      },
+      {
+       "no": 16,
+       "title": "HUMAN-LE",
+       "song": "HUMAN-LE",
+       "release": "回＝回"
+      },
+      {
+       "no": 17,
+       "title": "白く巨大で",
+       "song": "白く巨大で",
+       "release": "гипноза",
+       "encore": true
+      },
+      {
+       "no": 18,
+       "title": "109号区の氾濫",
+       "song": "109号区の氾濫",
+       "release": "гипноза",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2019-01-14",
+     "label": "1.14",
+     "venue": "豊洲PIT",
+     "note": "追加公演。DVD『LIVE回＝回』本編収録",
+     "source": "https://amass.jp/161332/",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "回収船",
+       "song": "回収船",
+       "release": "音楽産業廃棄物〜P-MODEL OR DIE"
+      },
+      {
+       "no": 2,
+       "title": "Big Brother",
+       "song": "Big Brother",
+       "release": "ビストロン"
+      },
+      {
+       "no": 3,
+       "title": "幽霊飛行機",
+       "song": "幽霊飛行機",
+       "release": "回＝回"
+      },
+      {
+       "no": 4,
+       "title": "TRAVELATOR",
+       "song": "TRAVELATOR",
+       "release": "回＝回"
+      },
+      {
+       "no": 5,
+       "title": "回=回",
+       "song": "回＝回",
+       "release": "回＝回"
+      },
+      {
+       "no": 6,
+       "title": "遮眼大師",
+       "song": "遮眼大師",
+       "release": "回＝回"
+      },
+      {
+       "no": 7,
+       "title": "無頭騎士の伝言",
+       "song": "無頭騎士の伝言",
+       "release": "回＝回"
+      },
+      {
+       "no": 8,
+       "title": "排時光",
+       "song": "排時光",
+       "release": "гипноза"
+      },
+      {
+       "no": 9,
+       "title": "OPUS",
+       "song": "OPUS",
+       "release": "回＝回"
+      },
+      {
+       "no": 10,
+       "title": "亜呼吸ユリア",
+       "song": "亜呼吸ユリア",
+       "release": "回＝回"
+      },
+      {
+       "no": 11,
+       "title": "PLANET-HOME",
+       "song": "PLANET-HOME",
+       "release": "回＝回"
+      },
+      {
+       "no": 12,
+       "title": "ECHO-233",
+       "song": "ECHO-233",
+       "release": "回＝回"
+      },
+      {
+       "no": 13,
+       "title": "Timelineの東",
+       "song": "Timelineの東",
+       "release": "гипноза"
+      },
+      {
+       "no": 14,
+       "title": "гипноза",
+       "song": "гипноза",
+       "release": "гипноза"
+      },
+      {
+       "no": 15,
+       "title": "それ行け! Halycon",
+       "song": "それ行け！Halycon",
+       "release": "гипноза"
+      },
+      {
+       "no": 16,
+       "title": "HUMAN-LE",
+       "song": "HUMAN-LE",
+       "release": "回＝回"
+      },
+      {
+       "no": 17,
+       "title": "OH MAMA!",
+       "song": "OH MAMA!",
+       "release": "ONE PATTERN",
+       "encore": true
+      },
+      {
+       "no": 18,
+       "title": "いまわし電話",
+       "song": "いまわし電話",
+       "release": "Potpourri",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
    "name": "第9曼荼羅",
    "artist": "平沢進",
    "concerts": [
+    {
+     "date": "2017-07-08",
+     "label": "7.8",
+     "venue": "Zeppなんば大阪",
+     "note": "大阪1日目",
+     "source": "https://note.com/kermit_nawoko/n/nbda3c077a86f",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "サイボーグ",
+       "song": "サイボーグ",
+       "release": "KARKADOR"
+      },
+      {
+       "no": 2,
+       "title": "アヴァター・アローン",
+       "song": "アヴァター・アローン",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 3,
+       "title": "白虎野",
+       "song": "白虎野",
+       "release": "白虎野"
+      },
+      {
+       "no": 4,
+       "title": "灰よ",
+       "song": "灰よ",
+       "release": "Ash Crow"
+      },
+      {
+       "no": 5,
+       "title": "回路OFF回路ON",
+       "song": "回路OFF回路ON",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 6,
+       "title": "人体夜行",
+       "song": "人体夜行",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 7,
+       "title": "生まれなかった都市",
+       "song": "生まれなかった都市",
+       "release": "白虎野"
+      },
+      {
+       "no": 8,
+       "title": "ホログラムを登る男",
+       "song": "ホログラムを登る男",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 9,
+       "title": "パレード",
+       "song": "パレード",
+       "release": "白虎野"
+      },
+      {
+       "no": 10,
+       "title": "Siam Lights",
+       "song": "SIAM LIGHTS",
+       "release": "SIREN"
+      },
+      {
+       "no": 11,
+       "title": "現象の花の秘密",
+       "song": "現象の花の秘密",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 12,
+       "title": "Wi-SiWi",
+       "song": "Wi-SiWi",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 13,
+       "title": "アディオス",
+       "song": "アディオス",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 14,
+       "title": "Archetype Engine",
+       "song": "Archetype Engine",
+       "release": "Sim City"
+      },
+      {
+       "no": 15,
+       "title": "聖馬蹄形惑星の大詐欺師",
+       "song": "聖馬蹄形惑星の大詐欺師",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 16,
+       "title": "確率の丘",
+       "song": "確率の丘",
+       "release": "白虎野"
+      },
+      {
+       "no": 17,
+       "title": "トビラ島（パラネシアン・サークル）",
+       "song": "トビラ島（パラネシアン・サークル）",
+       "release": "AURORA"
+      },
+      {
+       "no": 18,
+       "title": "CODE-COSTARICA",
+       "song": "CODE-COSTARICA",
+       "release": "白虎野"
+      },
+      {
+       "no": 19,
+       "title": "オーロラ3",
+       "song": "オーロラ",
+       "release": "AURORA",
+       "encore": true
+      },
+      {
+       "no": 20,
+       "title": "鉄切り歌",
+       "song": "鉄切り歌（鉄山を登る男）",
+       "release": "ホログラムを登る男",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2017-07-09",
+     "label": "7.9",
+     "venue": "Zeppなんば大阪",
+     "note": "大阪2日目。東京2日目（10.6）と同セトリとされる",
+     "source": "https://loveyoubraggart.hatenablog.com/entry/2017/11/10/053755",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "AURORA3",
+       "song": "オーロラ",
+       "release": "AURORA"
+      },
+      {
+       "no": 2,
+       "title": "確率の丘",
+       "song": "確率の丘",
+       "release": "白虎野"
+      },
+      {
+       "no": 3,
+       "title": "CODE-COSTARICA",
+       "song": "CODE-COSTARICA",
+       "release": "白虎野"
+      },
+      {
+       "no": 4,
+       "title": "アディオス",
+       "song": "アディオス",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 5,
+       "title": "灰よ",
+       "song": "灰よ",
+       "release": "Ash Crow"
+      },
+      {
+       "no": 6,
+       "title": "聖馬蹄形惑星の大詐欺師",
+       "song": "聖馬蹄形惑星の大詐欺師",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 7,
+       "title": "生まれなかった都市",
+       "song": "生まれなかった都市",
+       "release": "白虎野"
+      },
+      {
+       "no": 8,
+       "title": "パレード",
+       "song": "パレード",
+       "release": "白虎野"
+      },
+      {
+       "no": 9,
+       "title": "人体夜行 2017",
+       "song": "人体夜行",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 10,
+       "title": "Siam Lights 2017",
+       "song": "SIAM LIGHTS",
+       "release": "SIREN"
+      },
+      {
+       "no": 11,
+       "title": "トビラ島（パラネシアン・サークル）",
+       "song": "トビラ島（パラネシアン・サークル）",
+       "release": "AURORA"
+      },
+      {
+       "no": 12,
+       "title": "現象の花の秘密",
+       "song": "現象の花の秘密",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 13,
+       "title": "アヴァター・アローン",
+       "song": "アヴァター・アローン",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 14,
+       "title": "[e]dge#9",
+       "song": "[e]dge#9",
+       "release": "第9曼荼羅東京公演メモリアル・パッケージカード"
+      },
+      {
+       "no": 15,
+       "title": "Archetype Engine 2017 大阪 ver.",
+       "song": "Archetype Engine",
+       "release": "Sim City"
+      },
+      {
+       "no": 16,
+       "title": "回路OFF回路ON",
+       "song": "回路OFF回路ON",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 17,
+       "title": "サイボーグ",
+       "song": "サイボーグ",
+       "release": "KARKADOR"
+      },
+      {
+       "no": 18,
+       "title": "ホログラムを登る男",
+       "song": "ホログラムを登る男",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 19,
+       "title": "白虎野 2017",
+       "song": "白虎野",
+       "release": "白虎野"
+      },
+      {
+       "no": 20,
+       "title": "Wi-SiWi",
+       "song": "Wi-SiWi",
+       "release": "ホログラムを登る男",
+       "encore": true
+      },
+      {
+       "no": 21,
+       "title": "鉄切り歌（鉄山を登る男）",
+       "song": "鉄切り歌（鉄山を登る男）",
+       "release": "ホログラムを登る男",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2017-10-05",
+     "label": "10.5",
+     "venue": "新木場STUDIO COAST",
+     "note": "東京1日目。大阪1日目（7.8）と同曲順",
+     "source": "https://www.setlist.fm/setlist/susumu-hirasawa/2017/studio-coast-tokyo-japan-35581ef.html",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "サイボーグ",
+       "song": "サイボーグ",
+       "release": "KARKADOR"
+      },
+      {
+       "no": 2,
+       "title": "アヴァター・アローン",
+       "song": "アヴァター・アローン",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 3,
+       "title": "白虎野",
+       "song": "白虎野",
+       "release": "白虎野"
+      },
+      {
+       "no": 4,
+       "title": "灰よ",
+       "song": "灰よ",
+       "release": "Ash Crow"
+      },
+      {
+       "no": 5,
+       "title": "回路OFF回路ON",
+       "song": "回路OFF回路ON",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 6,
+       "title": "人体夜行",
+       "song": "人体夜行",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 7,
+       "title": "生まれなかった都市",
+       "song": "生まれなかった都市",
+       "release": "白虎野"
+      },
+      {
+       "no": 8,
+       "title": "ホログラムを登る男",
+       "song": "ホログラムを登る男",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 9,
+       "title": "パレード",
+       "song": "パレード",
+       "release": "白虎野"
+      },
+      {
+       "no": 10,
+       "title": "Siam Lights",
+       "song": "SIAM LIGHTS",
+       "release": "SIREN"
+      },
+      {
+       "no": 11,
+       "title": "現象の花の秘密",
+       "song": "現象の花の秘密",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 12,
+       "title": "Wi-SiWi",
+       "song": "Wi-SiWi",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 13,
+       "title": "アディオス",
+       "song": "アディオス",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 14,
+       "title": "Archetype Engine",
+       "song": "Archetype Engine",
+       "release": "Sim City"
+      },
+      {
+       "no": 15,
+       "title": "聖馬蹄形惑星の大詐欺師",
+       "song": "聖馬蹄形惑星の大詐欺師",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 16,
+       "title": "確率の丘",
+       "song": "確率の丘",
+       "release": "白虎野"
+      },
+      {
+       "no": 17,
+       "title": "トビラ島（パラネシアン・サークル）",
+       "song": "トビラ島（パラネシアン・サークル）",
+       "release": "AURORA"
+      },
+      {
+       "no": 18,
+       "title": "CODE-COSTARICA",
+       "song": "CODE-COSTARICA",
+       "release": "白虎野"
+      },
+      {
+       "no": 19,
+       "title": "オーロラ3",
+       "song": "オーロラ",
+       "release": "AURORA",
+       "encore": true
+      },
+      {
+       "no": 20,
+       "title": "鉄切り歌",
+       "song": "鉄切り歌（鉄山を登る男）",
+       "release": "ホログラムを登る男",
+       "encore": true
+      }
+     ]
+    },
     {
      "date": "2017-10-06",
      "label": "10.6",
@@ -3555,6 +4779,1508 @@
        "release": "ホログラムを登る男",
        "song": "鉄切り歌（鉄山を登る男）",
        "title": "鉄切り歌（鉄山を登る男）"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "WORLD CELL 2015",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "2015-11-27",
+     "label": "11.27",
+     "venue": "東京ドームシティホール",
+     "note": "INTERACTIVE LIVE SHOW 2015",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt （イケベ楽器レポート https://www.ikebe-gakki.com/web-ikebe/HIRASAWA-SUSUMU_INTERACTIVE-LIVE-SHOW/index.html と一致）",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "舵をとれ 2015",
+       "song": "舵をとれ",
+       "release": "AURORA"
+      },
+      {
+       "no": 2,
+       "title": "アヴァター・アローン",
+       "song": "アヴァター・アローン",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 3,
+       "title": "アディオス",
+       "song": "アディオス",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 4,
+       "title": "異種を誇る「時」",
+       "song": "異種を誇る「時」",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 5,
+       "title": "回路OFF回路ON",
+       "song": "回路OFF回路ON",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 6,
+       "title": "MURAMASA",
+       "song": "MURAMASA",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 7,
+       "title": "Wi-SiWi",
+       "song": "Wi-SiWi",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 8,
+       "title": "幽霊船 2015",
+       "song": "幽霊船",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 9,
+       "title": "火事場のサリー",
+       "song": "火事場のサリー",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 10,
+       "title": "クオリア塔（LG-G version）",
+       "song": "クオリア塔",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 11,
+       "title": "ホログラムを登る男",
+       "song": "ホログラムを登る男",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 12,
+       "title": "WORLD CELL 2015",
+       "song": "WORLD CELL",
+       "release": "救済の技法"
+      },
+      {
+       "no": 13,
+       "title": "鉄切り歌（鉄山を登る男）",
+       "song": "鉄切り歌（鉄山を登る男）",
+       "release": "ホログラムを登る男"
+      }
+     ]
+    },
+    {
+     "date": "2015-11-28",
+     "label": "11.28",
+     "venue": "東京ドームシティホール",
+     "note": "INTERACTIVE LIVE SHOW 2015",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt （イケベ楽器レポート https://www.ikebe-gakki.com/web-ikebe/HIRASAWA-SUSUMU_INTERACTIVE-LIVE-SHOW/index.html と一致）",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "舵をとれ 2015",
+       "song": "舵をとれ",
+       "release": "AURORA"
+      },
+      {
+       "no": 2,
+       "title": "アヴァター・アローン",
+       "song": "アヴァター・アローン",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 3,
+       "title": "アディオス",
+       "song": "アディオス",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 4,
+       "title": "回路OFF回路ON",
+       "song": "回路OFF回路ON",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 5,
+       "title": "MURAMASA",
+       "song": "MURAMASA",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 6,
+       "title": "異種を誇る「時」",
+       "song": "異種を誇る「時」",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 7,
+       "title": "Wi-SiWi",
+       "song": "Wi-SiWi",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 8,
+       "title": "AURORA 3",
+       "song": "オーロラ",
+       "release": "AURORA"
+      },
+      {
+       "no": 9,
+       "title": "火事場のサリー",
+       "song": "火事場のサリー",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 10,
+       "title": "橋大工",
+       "song": "橋大工",
+       "release": "救済の技法"
+      },
+      {
+       "no": 11,
+       "title": "クオリア塔（hybrid version）",
+       "song": "クオリア塔",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 12,
+       "title": "ホログラムを登る男",
+       "song": "ホログラムを登る男",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 13,
+       "title": "鉄切り歌（鉄山を登る男）",
+       "song": "鉄切り歌（鉄山を登る男）",
+       "release": "ホログラムを登る男"
+      }
+     ]
+    },
+    {
+     "date": "2015-11-29",
+     "label": "11.29",
+     "venue": "東京ドームシティホール",
+     "note": "INTERACTIVE LIVE SHOW 2015",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt （イケベ楽器レポート https://www.ikebe-gakki.com/web-ikebe/HIRASAWA-SUSUMU_INTERACTIVE-LIVE-SHOW/index.html と一致）",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "舵をとれ 2015",
+       "song": "舵をとれ",
+       "release": "AURORA"
+      },
+      {
+       "no": 2,
+       "title": "アヴァター・アローン",
+       "song": "アヴァター・アローン",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 3,
+       "title": "アディオス",
+       "song": "アディオス",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 4,
+       "title": "回路OFF回路ON",
+       "song": "回路OFF回路ON",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 5,
+       "title": "MURAMASA",
+       "song": "MURAMASA",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 6,
+       "title": "異種を誇る「時」",
+       "song": "異種を誇る「時」",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 7,
+       "title": "Wi-SiWi",
+       "song": "Wi-SiWi",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 8,
+       "title": "AURORA 3",
+       "song": "オーロラ",
+       "release": "AURORA"
+      },
+      {
+       "no": 9,
+       "title": "火事場のサリー",
+       "song": "火事場のサリー",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 10,
+       "title": "クオリア塔（hybrid version）",
+       "song": "クオリア塔",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 11,
+       "title": "ホログラムを登る男",
+       "song": "ホログラムを登る男",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 12,
+       "title": "鉄切り歌（鉄山を登る男）",
+       "song": "鉄切り歌（鉄山を登る男）",
+       "release": "ホログラムを登る男"
+      },
+      {
+       "no": 13,
+       "title": "WORLD CELL 2015",
+       "song": "WORLD CELL",
+       "release": "救済の技法",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "HYBRID PHONON",
+   "artist": "平沢進×核P-MODEL",
+   "concerts": [
+    {
+     "date": "2014-10-11",
+     "label": "10.11",
+     "venue": "エプソン品川アクアスタジアム ステラボール",
+     "note": "",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt （DVD『HYBRID PHONON』収録曲・setlist.fmとも整合）",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "アンチ・ビストロン",
+       "song": "アンチビストロン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 2,
+       "title": "Rocket Shoot II",
+       "song": "Rocket Shoot II",
+       "release": "電子悲劇/〜ENOLA"
+      },
+      {
+       "no": 3,
+       "title": "гипноза （Gipnoza）",
+       "song": "гипноза",
+       "release": "гипноза"
+      },
+      {
+       "no": 4,
+       "title": "暗黒πドゥアイ",
+       "song": "暗黒πドゥアイ",
+       "release": "ビストロン"
+      },
+      {
+       "no": 5,
+       "title": "それ行け! Halycon",
+       "song": "それ行け！Halycon",
+       "release": "гипноза"
+      },
+      {
+       "no": 6,
+       "title": "NURSE CAFE",
+       "song": "Nurse Cafe",
+       "release": "SIREN"
+      },
+      {
+       "no": 7,
+       "title": "ナーシサス次元から来た人",
+       "song": "ナーシサス次元から来た人",
+       "release": "救済の技法"
+      },
+      {
+       "no": 8,
+       "title": "王道楽土",
+       "song": "王道楽土",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 9,
+       "title": "アンチモネシア",
+       "song": "アンチモネシア",
+       "release": "ビストロン"
+      },
+      {
+       "no": 10,
+       "title": "庭師KING",
+       "song": "庭師KING",
+       "release": "救済の技法"
+      },
+      {
+       "no": 11,
+       "title": "現象の花の秘密",
+       "song": "現象の花の秘密",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 12,
+       "title": "聖馬蹄形惑星の大詐欺師",
+       "song": "聖馬蹄形惑星の大詐欺師",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 13,
+       "title": "Big Brother",
+       "song": "Big Brother",
+       "release": "ビストロン"
+      },
+      {
+       "no": 14,
+       "title": "Parallel Kozak",
+       "song": "Parallel Kozak",
+       "release": "гипноза"
+      },
+      {
+       "no": 15,
+       "title": "フ・ル・ヘッ・ヘッ・ヘッ",
+       "song": "フ・ル・ヘッ・ヘッ・ヘッ",
+       "release": "ANOTHER GAME"
+      },
+      {
+       "no": 16,
+       "title": "Black in White",
+       "song": "Black in White",
+       "release": "電子悲劇/〜ENOLA"
+      },
+      {
+       "no": 17,
+       "title": "パレード",
+       "song": "パレード",
+       "release": "白虎野"
+      },
+      {
+       "no": 18,
+       "title": "KINGDOM （SWITCHED-ON LOTUSヴァージョン）",
+       "song": "Kingdom",
+       "release": "Sim City"
+      },
+      {
+       "no": 19,
+       "title": "救済の技法",
+       "song": "救済の技法",
+       "release": "救済の技法"
+      },
+      {
+       "no": 20,
+       "title": "白虎野",
+       "song": "白虎野",
+       "release": "白虎野",
+       "encore": true
+      },
+      {
+       "no": 21,
+       "title": "Timelineの東",
+       "song": "Timelineの東",
+       "release": "гипноза",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2014-10-12",
+     "label": "10.12",
+     "venue": "エプソン品川アクアスタジアム ステラボール",
+     "note": "",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt （DVD『HYBRID PHONON』収録曲・setlist.fmとも整合）",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "アンチ・ビストロン",
+       "song": "アンチビストロン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 2,
+       "title": "論理空軍",
+       "song": "論理空軍",
+       "release": "音楽産業廃棄物～P-MODEL OR DIE"
+      },
+      {
+       "no": 3,
+       "title": "гипноза （Gipnoza）",
+       "song": "гипноза",
+       "release": "гипноза"
+      },
+      {
+       "no": 4,
+       "title": "パラ・ユニフス",
+       "song": "パラ・ユニフス",
+       "release": "ビストロン"
+      },
+      {
+       "no": 5,
+       "title": "それ行け! Halycon",
+       "song": "それ行け！Halycon",
+       "release": "гипноза"
+      },
+      {
+       "no": 6,
+       "title": "NURSE CAFE",
+       "song": "Nurse Cafe",
+       "release": "SIREN"
+      },
+      {
+       "no": 7,
+       "title": "帆船108",
+       "song": "帆船108",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 8,
+       "title": "スノーブラインド",
+       "song": "スノーブラインド",
+       "release": "AURORA"
+      },
+      {
+       "no": 9,
+       "title": "アンチモネシア",
+       "song": "アンチモネシア",
+       "release": "ビストロン"
+      },
+      {
+       "no": 10,
+       "title": "庭師KING",
+       "song": "庭師KING",
+       "release": "救済の技法"
+      },
+      {
+       "no": 11,
+       "title": "脳動説",
+       "song": "脳動説",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 12,
+       "title": "聖馬蹄形惑星の大詐欺師",
+       "song": "聖馬蹄形惑星の大詐欺師",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 13,
+       "title": "Big Brother",
+       "song": "Big Brother",
+       "release": "ビストロン"
+      },
+      {
+       "no": 14,
+       "title": "Parallel Kozak",
+       "song": "Parallel Kozak",
+       "release": "гипноза"
+      },
+      {
+       "no": 15,
+       "title": "フ・ル・ヘッ・ヘッ・ヘッ",
+       "song": "フ・ル・ヘッ・ヘッ・ヘッ",
+       "release": "ANOTHER GAME"
+      },
+      {
+       "no": 16,
+       "title": "Black in White",
+       "song": "Black in White",
+       "release": "電子悲劇/〜ENOLA"
+      },
+      {
+       "no": 17,
+       "title": "パレード",
+       "song": "パレード",
+       "release": "白虎野"
+      },
+      {
+       "no": 18,
+       "title": "KINGDOM （SWITCHED-ON LOTUSヴァージョン）",
+       "song": "Kingdom",
+       "release": "Sim City"
+      },
+      {
+       "no": 19,
+       "title": "TOWN-0 PHASE-5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法"
+      },
+      {
+       "no": 20,
+       "title": "救済の技法",
+       "song": "救済の技法",
+       "release": "救済の技法",
+       "encore": true
+      },
+      {
+       "no": 21,
+       "title": "白虎野",
+       "song": "白虎野",
+       "release": "白虎野",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2014-10-13",
+     "label": "10.13",
+     "venue": "エプソン品川アクアスタジアム ステラボール",
+     "note": "",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt （DVD『HYBRID PHONON』収録曲・setlist.fmとも整合）",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "アンチ・ビストロン",
+       "song": "アンチビストロン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 2,
+       "title": "SPEED TUBE",
+       "song": "SPEED TUBE",
+       "release": "P-MODEL"
+      },
+      {
+       "no": 3,
+       "title": "гипноза （Gipnoza）",
+       "song": "гипноза",
+       "release": "гипноза"
+      },
+      {
+       "no": 4,
+       "title": "排時光",
+       "song": "排時光",
+       "release": "гипноза"
+      },
+      {
+       "no": 5,
+       "title": "それ行け! Halycon",
+       "song": "それ行け！Halycon",
+       "release": "гипноза"
+      },
+      {
+       "no": 6,
+       "title": "NURSE CAFE",
+       "song": "Nurse Cafe",
+       "release": "SIREN"
+      },
+      {
+       "no": 7,
+       "title": "脳動説",
+       "song": "脳動説",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 8,
+       "title": "王道楽土",
+       "song": "王道楽土",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 9,
+       "title": "アンチモネシア",
+       "song": "アンチモネシア",
+       "release": "ビストロン"
+      },
+      {
+       "no": 10,
+       "title": "庭師KING",
+       "song": "庭師KING",
+       "release": "救済の技法"
+      },
+      {
+       "no": 11,
+       "title": "帆船108",
+       "song": "帆船108",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 12,
+       "title": "Astro-Ho! Phase-7",
+       "song": "Astro-Ho! Phase-7",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 13,
+       "title": "Big Brother",
+       "song": "Big Brother",
+       "release": "ビストロン"
+      },
+      {
+       "no": 14,
+       "title": "Parallel Kozak",
+       "song": "Parallel Kozak",
+       "release": "гипноза"
+      },
+      {
+       "no": 15,
+       "title": "フ・ル・ヘッ・ヘッ・ヘッ",
+       "song": "フ・ル・ヘッ・ヘッ・ヘッ",
+       "release": "ANOTHER GAME"
+      },
+      {
+       "no": 16,
+       "title": "Black in White",
+       "song": "Black in White",
+       "release": "電子悲劇/〜ENOLA"
+      },
+      {
+       "no": 17,
+       "title": "パレード",
+       "song": "パレード",
+       "release": "白虎野"
+      },
+      {
+       "no": 18,
+       "title": "KINGDOM （SWITCHED-ON LOTUSヴァージョン）",
+       "song": "Kingdom",
+       "release": "Sim City"
+      },
+      {
+       "no": 19,
+       "title": "救済の技法",
+       "song": "救済の技法",
+       "release": "救済の技法"
+      },
+      {
+       "no": 20,
+       "title": "TOWN-0 PHASE-5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法",
+       "encore": true
+      },
+      {
+       "no": 21,
+       "title": "Timelineの東",
+       "song": "Timelineの東",
+       "release": "гипноза",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "パラレル・コザック",
+   "artist": "核P-MODEL",
+   "concerts": [
+    {
+     "date": "2014-01-11",
+     "label": "1.11",
+     "venue": "赤坂BLITZ",
+     "note": "",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "崇めよ我はTVなり",
+       "song": "崇めよ我はTVなり",
+       "release": "ビストロン"
+      },
+      {
+       "no": 2,
+       "title": "Big Brother",
+       "song": "Big Brother",
+       "release": "ビストロン"
+      },
+      {
+       "no": 3,
+       "title": "アンチ・ビストロン",
+       "song": "アンチビストロン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 4,
+       "title": "гипноза （Gipnoza）",
+       "song": "гипноза",
+       "release": "гипноза"
+      },
+      {
+       "no": 5,
+       "title": "109号区の氾濫",
+       "song": "109号区の氾濫",
+       "release": "гипноза"
+      },
+      {
+       "no": 6,
+       "title": "Parallel Kozak",
+       "song": "Parallel Kozak",
+       "release": "гипноза"
+      },
+      {
+       "no": 7,
+       "title": "ビストロン",
+       "song": "ビストロン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 8,
+       "title": "Dμ34＝不死",
+       "song": "Dμ34＝不死",
+       "release": "гипноза"
+      },
+      {
+       "no": 9,
+       "title": "Dr.древние （Dr.Drevniye）",
+       "song": "Dr.древние",
+       "release": "гипноза"
+      },
+      {
+       "no": 10,
+       "title": "巡航プシクラオン",
+       "song": "巡航プシクラオン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 11,
+       "title": "白く巨大で",
+       "song": "白く巨大で",
+       "release": "гипноза"
+      },
+      {
+       "no": 12,
+       "title": "それ行け! Halycon",
+       "song": "それ行け！Halycon",
+       "release": "гипноза"
+      },
+      {
+       "no": 13,
+       "title": "排時光",
+       "song": "排時光",
+       "release": "гипноза"
+      },
+      {
+       "no": 14,
+       "title": "Alarm",
+       "song": "Alarm",
+       "release": "гипноза"
+      },
+      {
+       "no": 15,
+       "title": "ENOLA",
+       "song": "ENOLA",
+       "release": "電子悲劇/〜ENOLA"
+      },
+      {
+       "no": 16,
+       "title": "Timelineの東",
+       "song": "Timelineの東",
+       "release": "гипноза"
+      },
+      {
+       "no": 17,
+       "title": "パラ・ユニフス",
+       "song": "パラ・ユニフス",
+       "release": "ビストロン",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2014-01-12",
+     "label": "1.12",
+     "venue": "赤坂BLITZ",
+     "note": "",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "崇めよ我はTVなり",
+       "song": "崇めよ我はTVなり",
+       "release": "ビストロン"
+      },
+      {
+       "no": 2,
+       "title": "Big Brother",
+       "song": "Big Brother",
+       "release": "ビストロン"
+      },
+      {
+       "no": 3,
+       "title": "パラ・ユニフス",
+       "song": "パラ・ユニフス",
+       "release": "ビストロン"
+      },
+      {
+       "no": 4,
+       "title": "アンチ・ビストロン",
+       "song": "アンチビストロン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 5,
+       "title": "гипноза （Gipnoza）",
+       "song": "гипноза",
+       "release": "гипноза"
+      },
+      {
+       "no": 6,
+       "title": "109号区の氾濫",
+       "song": "109号区の氾濫",
+       "release": "гипноза"
+      },
+      {
+       "no": 7,
+       "title": "Dr.древние （Dr.Drevniye）",
+       "song": "Dr.древние",
+       "release": "гипноза"
+      },
+      {
+       "no": 8,
+       "title": "Dμ34＝不死",
+       "song": "Dμ34＝不死",
+       "release": "гипноза"
+      },
+      {
+       "no": 9,
+       "title": "ビストロン",
+       "song": "ビストロン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 10,
+       "title": "Parallel Kozak",
+       "song": "Parallel Kozak",
+       "release": "гипноза"
+      },
+      {
+       "no": 11,
+       "title": "白く巨大で",
+       "song": "白く巨大で",
+       "release": "гипноза"
+      },
+      {
+       "no": 12,
+       "title": "それ行け! Halycon",
+       "song": "それ行け！Halycon",
+       "release": "гипноза"
+      },
+      {
+       "no": 13,
+       "title": "排時光",
+       "song": "排時光",
+       "release": "гипноза"
+      },
+      {
+       "no": 14,
+       "title": "ENOLA",
+       "song": "ENOLA",
+       "release": "電子悲劇/〜ENOLA"
+      },
+      {
+       "no": 15,
+       "title": "Alarm",
+       "song": "Alarm",
+       "release": "гипноза"
+      },
+      {
+       "no": 16,
+       "title": "Timelineの東",
+       "song": "Timelineの東",
+       "release": "гипноза"
+      },
+      {
+       "no": 17,
+       "title": "巡航プシクラオン",
+       "song": "巡航プシクラオン",
+       "release": "ビストロン",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2014-01-13",
+     "label": "1.13",
+     "venue": "赤坂BLITZ",
+     "note": "",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "崇めよ我はTVなり",
+       "song": "崇めよ我はTVなり",
+       "release": "ビストロン"
+      },
+      {
+       "no": 2,
+       "title": "ENOLA",
+       "song": "ENOLA",
+       "release": "電子悲劇/〜ENOLA"
+      },
+      {
+       "no": 3,
+       "title": "アンチ・ビストロン",
+       "song": "アンチビストロン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 4,
+       "title": "排時光",
+       "song": "排時光",
+       "release": "гипноза"
+      },
+      {
+       "no": 5,
+       "title": "巡航プシクラオン",
+       "song": "巡航プシクラオン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 6,
+       "title": "Dr.древние （Dr.Drevniye）",
+       "song": "Dr.древние",
+       "release": "гипноза"
+      },
+      {
+       "no": 7,
+       "title": "Dμ34＝不死",
+       "song": "Dμ34＝不死",
+       "release": "гипноза"
+      },
+      {
+       "no": 8,
+       "title": "ビストロン",
+       "song": "ビストロン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 9,
+       "title": "Parallel Kozak",
+       "song": "Parallel Kozak",
+       "release": "гипноза"
+      },
+      {
+       "no": 10,
+       "title": "白く巨大で",
+       "song": "白く巨大で",
+       "release": "гипноза"
+      },
+      {
+       "no": 11,
+       "title": "それ行け! Halycon",
+       "song": "それ行け！Halycon",
+       "release": "гипноза"
+      },
+      {
+       "no": 12,
+       "title": "109号区の氾濫",
+       "song": "109号区の氾濫",
+       "release": "гипноза"
+      },
+      {
+       "no": 13,
+       "title": "гипноза （Gipnoza）",
+       "song": "гипноза",
+       "release": "гипноза"
+      },
+      {
+       "no": 14,
+       "title": "Alarm",
+       "song": "Alarm",
+       "release": "гипноза"
+      },
+      {
+       "no": 15,
+       "title": "Big Brother",
+       "song": "Big Brother",
+       "release": "ビストロン"
+      },
+      {
+       "no": 16,
+       "title": "Timelineの東",
+       "song": "Timelineの東",
+       "release": "гипноза"
+      },
+      {
+       "no": 17,
+       "title": "パラ・ユニフス",
+       "song": "パラ・ユニフス",
+       "release": "ビストロン",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2014-01-14",
+     "label": "1.14",
+     "venue": "赤坂BLITZ",
+     "note": "DVD本編収録公演",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "崇めよ我はTVなり",
+       "song": "崇めよ我はTVなり",
+       "release": "ビストロン"
+      },
+      {
+       "no": 2,
+       "title": "アンチ・ビストロン",
+       "song": "アンチビストロン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 3,
+       "title": "Big Brother",
+       "song": "Big Brother",
+       "release": "ビストロン"
+      },
+      {
+       "no": 4,
+       "title": "それ行け! Halycon",
+       "song": "それ行け！Halycon",
+       "release": "гипноза"
+      },
+      {
+       "no": 5,
+       "title": "109号区の氾濫",
+       "song": "109号区の氾濫",
+       "release": "гипноза"
+      },
+      {
+       "no": 6,
+       "title": "白く巨大で",
+       "song": "白く巨大で",
+       "release": "гипноза"
+      },
+      {
+       "no": 7,
+       "title": "ビストロン",
+       "song": "ビストロン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 8,
+       "title": "Dr.древние （Dr.Drevniye）",
+       "song": "Dr.древние",
+       "release": "гипноза"
+      },
+      {
+       "no": 9,
+       "title": "Dμ34＝不死",
+       "song": "Dμ34＝不死",
+       "release": "гипноза"
+      },
+      {
+       "no": 10,
+       "title": "ENOLA",
+       "song": "ENOLA",
+       "release": "電子悲劇/〜ENOLA"
+      },
+      {
+       "no": 11,
+       "title": "Parallel Kozak",
+       "song": "Parallel Kozak",
+       "release": "гипноза"
+      },
+      {
+       "no": 12,
+       "title": "排時光",
+       "song": "排時光",
+       "release": "гипноза"
+      },
+      {
+       "no": 13,
+       "title": "гипноза （Gipnoza）",
+       "song": "гипноза",
+       "release": "гипноза"
+      },
+      {
+       "no": 14,
+       "title": "パラ・ユニフス",
+       "song": "パラ・ユニフス",
+       "release": "ビストロン"
+      },
+      {
+       "no": 15,
+       "title": "Alarm",
+       "song": "Alarm",
+       "release": "гипноза"
+      },
+      {
+       "no": 16,
+       "title": "Timelineの東",
+       "song": "Timelineの東",
+       "release": "гипноза"
+      },
+      {
+       "no": 17,
+       "title": "巡航プシクラオン",
+       "song": "巡航プシクラオン",
+       "release": "ビストロン",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ノモノスとイミューム",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "2013-01-24",
+     "label": "1.24",
+     "venue": "渋谷公会堂",
+     "note": "",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "Sim City",
+       "song": "Sim City",
+       "release": "Sim City"
+      },
+      {
+       "no": 2,
+       "title": "現象の花の秘密",
+       "song": "現象の花の秘密",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 3,
+       "title": "RIDE THE BLUE LIMBO",
+       "song": "RIDE THE BLUE LIMBO",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 4,
+       "title": "Caravan",
+       "song": "Caravan",
+       "release": "Sim City"
+      },
+      {
+       "no": 5,
+       "title": "華の影",
+       "song": "華の影",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 6,
+       "title": "空転G",
+       "song": "空転G",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 7,
+       "title": "Astro-Ho! Phase-7",
+       "song": "Astro-Ho! Phase-7",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 8,
+       "title": "脳動説",
+       "song": "脳動説",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 9,
+       "title": "DUSToidよ歩行は快適か？",
+       "song": "DUSToidよ歩行は快適か？",
+       "release": "音楽産業廃棄物〜P-MODEL OR DIE"
+      },
+      {
+       "no": 10,
+       "title": "盗人ザリネロ",
+       "song": "盗人ザリネロ",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 11,
+       "title": "WORLD CELL",
+       "song": "WORLD CELL",
+       "release": "救済の技法"
+      },
+      {
+       "no": 12,
+       "title": "冠毛種子の大群",
+       "song": "冠毛種子の大群",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 13,
+       "title": "Amputeeガーベラ",
+       "song": "Amputee ガーベラ",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 14,
+       "title": "侵入者",
+       "song": "侵入者",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 15,
+       "title": "幽霊船",
+       "song": "幽霊船",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 16,
+       "title": "現象の花の秘密-E",
+       "song": "現象の花の秘密",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 17,
+       "title": "ガーベラ",
+       "song": "ガーベラ",
+       "release": "Cold Sleep",
+       "encore": true
+      },
+      {
+       "no": 18,
+       "title": "Aria",
+       "song": "Aria",
+       "release": "シングル『Aria』",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2013-01-25",
+     "label": "1.25",
+     "venue": "渋谷公会堂",
+     "note": "DVD本編収録公演",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "Sim City",
+       "song": "Sim City",
+       "release": "Sim City"
+      },
+      {
+       "no": 2,
+       "title": "現象の花の秘密",
+       "song": "現象の花の秘密",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 3,
+       "title": "RIDE THE BLUE LIMBO",
+       "song": "RIDE THE BLUE LIMBO",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 4,
+       "title": "達人の山",
+       "song": "達人の山",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 5,
+       "title": "Astro-Ho! Phase-7",
+       "song": "Astro-Ho! Phase-7",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 6,
+       "title": "華の影",
+       "song": "華の影",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 7,
+       "title": "空転G",
+       "song": "空転G",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 8,
+       "title": "脳動説",
+       "song": "脳動説",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 9,
+       "title": "DUSToidよ歩行は快適か？",
+       "song": "DUSToidよ歩行は快適か？",
+       "release": "音楽産業廃棄物〜P-MODEL OR DIE"
+      },
+      {
+       "no": 10,
+       "title": "盗人ザリネロ",
+       "song": "盗人ザリネロ",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 11,
+       "title": "WORLD CELL",
+       "song": "WORLD CELL",
+       "release": "救済の技法"
+      },
+      {
+       "no": 12,
+       "title": "冠毛種子の大群",
+       "song": "冠毛種子の大群",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 13,
+       "title": "Amputeeガーベラ",
+       "song": "Amputee ガーベラ",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 14,
+       "title": "侵入者",
+       "song": "侵入者",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 15,
+       "title": "幽霊船",
+       "song": "幽霊船",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 16,
+       "title": "現象の花の秘密-E",
+       "song": "現象の花の秘密",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 17,
+       "title": "ガーベラ",
+       "song": "ガーベラ",
+       "release": "Cold Sleep",
+       "encore": true
+      },
+      {
+       "no": 18,
+       "title": "Aria",
+       "song": "Aria",
+       "release": "シングル『Aria』",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2013-01-26",
+     "label": "1.26",
+     "venue": "渋谷公会堂",
+     "note": "",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "Sim City",
+       "song": "Sim City",
+       "release": "Sim City"
+      },
+      {
+       "no": 2,
+       "title": "現象の花の秘密",
+       "song": "現象の花の秘密",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 3,
+       "title": "RIDE THE BLUE LIMBO",
+       "song": "RIDE THE BLUE LIMBO",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 4,
+       "title": "達人の山",
+       "song": "達人の山",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 5,
+       "title": "Astro-Ho! Phase-7",
+       "song": "Astro-Ho! Phase-7",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 6,
+       "title": "華の影",
+       "song": "華の影",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 7,
+       "title": "空転G",
+       "song": "空転G",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 8,
+       "title": "脳動説",
+       "song": "脳動説",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 9,
+       "title": "課題が見出される庭園",
+       "song": "課題が見出される庭園",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 10,
+       "title": "盗人ザリネロ",
+       "song": "盗人ザリネロ",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 11,
+       "title": "DUSToidよ歩行は快適か？",
+       "song": "DUSToidよ歩行は快適か？",
+       "release": "音楽産業廃棄物〜P-MODEL OR DIE"
+      },
+      {
+       "no": 12,
+       "title": "Amputeeガーベラ",
+       "song": "Amputee ガーベラ",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 13,
+       "title": "侵入者",
+       "song": "侵入者",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 14,
+       "title": "幽霊船",
+       "song": "幽霊船",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 15,
+       "title": "冠毛種子の大群",
+       "song": "冠毛種子の大群",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 16,
+       "title": "現象の花の秘密-E",
+       "song": "現象の花の秘密",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 17,
+       "title": "ガーベラ",
+       "song": "ガーベラ",
+       "release": "Cold Sleep",
+       "encore": true
+      },
+      {
+       "no": 18,
+       "title": "Aria",
+       "song": "Aria",
+       "release": "シングル『Aria』",
+       "encore": true
       }
      ]
     }
@@ -4081,6 +6807,134 @@
   "Archetype Engine": {
    "album": "Sim City",
    "year": 1995
+  },
+  "109号区の氾濫": {
+   "album": "гипноза",
+   "year": 2013
+  },
+  "2D OR NOT 2D": {
+   "album": "P-MODEL",
+   "year": 1992
+  },
+  "Aria": {
+   "album": "シングル『Aria』",
+   "year": 2012
+  },
+  "Astro-Ho! Phase-7": {
+   "album": "現象の花の秘密",
+   "year": 2012
+  },
+  "Black in White": {
+   "album": "電子悲劇/〜ENOLA",
+   "year": 1997
+  },
+  "Dr.древние": {
+   "album": "гипноза",
+   "year": 2013
+  },
+  "Dμ34＝不死": {
+   "album": "гипноза",
+   "year": 2013
+  },
+  "ECHO-233": {
+   "album": "回＝回",
+   "year": 2018
+  },
+  "Sim City": {
+   "album": "Sim City",
+   "year": 1995
+  },
+  "Timelineの東": {
+   "album": "гипноза",
+   "year": 2013
+  },
+  "WORLD CELL": {
+   "album": "救済の技法",
+   "year": 1998
+  },
+  "いまわし電話": {
+   "album": "Potpourri",
+   "year": 1981
+  },
+  "それ行け！Halycon": {
+   "album": "гипноза",
+   "year": 2013
+  },
+  "アンチビストロン": {
+   "album": "ビストロン",
+   "year": 2004
+  },
+  "ガーベラ": {
+   "album": "Cold Sleep",
+   "year": 2002
+  },
+  "ジャングルベッドI": {
+   "album": "Potpourri",
+   "year": 1981
+  },
+  "ナーシサス次元から来た人": {
+   "album": "救済の技法",
+   "year": 1998
+  },
+  "亜呼吸ユリア": {
+   "album": "回＝回",
+   "year": 2018
+  },
+  "仕事場はタブー": {
+   "album": "時空の水",
+   "year": 1989
+  },
+  "侵入者": {
+   "album": "現象の花の秘密",
+   "year": 2012
+  },
+  "冠毛種子の大群": {
+   "album": "現象の花の秘密",
+   "year": 2012
+  },
+  "回収船": {
+   "album": "音楽産業廃棄物〜P-MODEL OR DIE",
+   "year": 1999
+  },
+  "回＝回": {
+   "album": "回＝回",
+   "year": 2018
+  },
+  "幽霊船": {
+   "album": "現象の花の秘密",
+   "year": 2012
+  },
+  "火事場のサリー": {
+   "album": "ホログラムを登る男",
+   "year": 2015
+  },
+  "無頭騎士の伝言": {
+   "album": "回＝回",
+   "year": 2018
+  },
+  "牛人": {
+   "album": "RUBEDO/ALBEDO -Songs for FUJI ROCK FESTIVAL 2019, 2021-",
+   "year": 2023
+  },
+  "王道楽土": {
+   "album": "点呼する惑星",
+   "year": 2009
+  },
+  "盗人ザリネロ": {
+   "album": "現象の花の秘密",
+   "year": 2012
+  },
+  "舵をとれ": {
+   "album": "AURORA",
+   "year": 1994
+  },
+  "華の影": {
+   "album": "現象の花の秘密",
+   "year": 2012
+  },
+  "課題が見出される庭園": {
+   "album": "賢者のプロペラ",
+   "year": 2000
   }
  }
 }
