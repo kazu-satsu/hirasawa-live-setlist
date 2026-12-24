@@ -286,14 +286,17 @@ fetch('data.json?v=20261224-1', { cache: 'no-store' }).then(r => r.json()).then(
     wrap.appendChild(table);
     root.appendChild(wrap);
 
-    // 参照盤の割合
+    // アルバムの割合（原曲アルバム基準）
     const shares = document.createElement('div');
     shares.className = 'shares';
     const h = document.createElement('h3');
-    h.textContent = '参照盤の割合';
+    h.textContent = 'アルバムの割合';
     shares.appendChild(h);
     const counts = new Map();
-    for (const s of concert.setlist) counts.set(s.release, (counts.get(s.release) || 0) + 1);
+    for (const s of concert.setlist) {
+      const album = ((data.songs || {})[s.song] || {}).album || s.release;
+      counts.set(album, (counts.get(album) || 0) + 1);
+    }
     const sorted = [...counts.entries()].sort((a, b) => b[1] - a[1]);
     for (const [rel, n] of sorted) {
       const pct = Math.round(n / concert.setlist.length * 100);
