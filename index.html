@@ -153,9 +153,11 @@ fetch('data.json?v=20261224-1', { cache: 'no-store' }).then(r => r.json()).then(
       allConcerts.push({ live, concert: c });
   allConcerts.sort((a, b) => a.concert.date.localeCompare(b.concert.date));
 
-  function prevPerformance(date, songName) {
+  // 同タイトルの公演は除く（同じライブ内での披露は自明なため）
+  function prevPerformance(currentLive, date, songName) {
     let best = null;
     for (const { live, concert } of allConcerts) {
+      if (live === currentLive) continue;
       if (concert.date >= date) continue;
       if (concert.setlist.some(s => s.song === songName)) best = { live, concert };
     }
@@ -246,7 +248,7 @@ fetch('data.json?v=20261224-1', { cache: 'no-store' }).then(r => r.json()).then(
         tbody.appendChild(tr);
       }
       const tr = document.createElement('tr');
-      const prev = prevPerformance(concert.date, s.song);
+      const prev = prevPerformance(live, concert.date, s.song);
       const relYear = releases[s.release] && releases[s.release].year;
       const cells = [
         ['no', s.no],
