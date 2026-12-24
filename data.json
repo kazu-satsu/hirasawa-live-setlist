@@ -7010,6 +7010,432 @@
    ]
   },
   {
+   "name": "PHONON2553",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "2010-02-26",
+     "label": "2.26",
+     "venue": "恵比寿LIQUIDROOM",
+     "note": "凝集する過去 還弦主義8760時間の一環。還弦主義ver.は突弦変異収録曲の先行披露（Solid Air/Another Day/GOES ON GHOST/LEAK）。",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "Solid air（還弦主義ver.）",
+       "song": "Solid Air",
+       "release": "Perspective",
+       "album": "突弦変異",
+       "year": 2010
+      },
+      {
+       "no": 2,
+       "title": "聖馬蹄形惑星の大詐欺師",
+       "song": "聖馬蹄形惑星の大詐欺師",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 3,
+       "title": "CODE-COSTARICA",
+       "song": "CODE-COSTARICA",
+       "release": "白虎野"
+      },
+      {
+       "no": 4,
+       "title": "山頂晴れて",
+       "song": "山頂晴れて",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 5,
+       "title": "BERSERK - Forces 1.5（還弦主義ver.）",
+       "song": "BERSERK -Forces-",
+       "release": "救済の技法",
+       "album": "SOLAR RAY",
+       "year": 2001
+      },
+      {
+       "no": 6,
+       "title": "人体夜行",
+       "song": "人体夜行",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 7,
+       "title": "RIDE THE BLUE LIMBO",
+       "song": "RIDE THE BLUE LIMBO",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 8,
+       "title": "MOON TIME",
+       "song": "MOON TIME",
+       "release": "救済の技法"
+      },
+      {
+       "no": 9,
+       "title": "星を知る者",
+       "song": "星を知る者",
+       "release": "配信「Hirasawa Energy Works」"
+      },
+      {
+       "no": 10,
+       "title": "点呼する惑星",
+       "song": "点呼する惑星",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 11,
+       "title": "可視海",
+       "song": "可視海",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 12,
+       "title": "力の唄",
+       "song": "力の唄",
+       "release": "AURORA"
+      },
+      {
+       "no": 13,
+       "title": "Phonon Belt",
+       "song": "Phonon Belt",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 14,
+       "title": "王道楽土",
+       "song": "王道楽土",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 15,
+       "title": "ルクトゥン OR DIE",
+       "song": "ルクトゥン OR DIE",
+       "release": "配信「Ruktun or Die」"
+      },
+      {
+       "no": 16,
+       "title": "Another Day（還弦主義ver.）",
+       "song": "Another Day",
+       "release": "ONE PATTERN",
+       "album": "突弦変異",
+       "year": 2010
+      },
+      {
+       "no": 17,
+       "title": "Mirror Gate",
+       "song": "Mirror Gate",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 18,
+       "title": "賢者のプロペラ 3",
+       "song": "賢者のプロペラ",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 19,
+       "title": "Astro-Ho!帰還",
+       "song": "Astro-Ho!帰還",
+       "release": "点呼する惑星",
+       "encore": true
+      },
+      {
+       "no": 20,
+       "title": "上空初期値",
+       "song": "上空初期値",
+       "release": "点呼する惑星",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2010-02-27",
+     "label": "2.27",
+     "venue": "恵比寿LIQUIDROOM",
+     "note": "ブログのセトリ記録（luminess.hatenadiary.jp/entry/20100301/p2）と一致。",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "Solid air（還弦主義ver.）",
+       "song": "Solid Air",
+       "release": "Perspective",
+       "album": "突弦変異",
+       "year": 2010
+      },
+      {
+       "no": 2,
+       "title": "Town-0 Phase-5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法"
+      },
+      {
+       "no": 3,
+       "title": "CODE-COSTARICA",
+       "song": "CODE-COSTARICA",
+       "release": "白虎野"
+      },
+      {
+       "no": 4,
+       "title": "ロタティオン（LOTUS-2）",
+       "song": "ロタティオン",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 5,
+       "title": "聖馬蹄形惑星の大詐欺師",
+       "song": "聖馬蹄形惑星の大詐欺師",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 6,
+       "title": "人体夜行",
+       "song": "人体夜行",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 7,
+       "title": "RIDE THE BLUE LIMBO",
+       "song": "RIDE THE BLUE LIMBO",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 8,
+       "title": "MOON TIME",
+       "song": "MOON TIME",
+       "release": "救済の技法"
+      },
+      {
+       "no": 9,
+       "title": "星を知る者",
+       "song": "星を知る者",
+       "release": "配信「Hirasawa Energy Works」"
+      },
+      {
+       "no": 10,
+       "title": "Astro-Ho!帰還",
+       "song": "Astro-Ho!帰還",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 11,
+       "title": "GOES ON GHOST（還弦主義ver.）",
+       "song": "GOES ON GHOST",
+       "release": "ANOTHER GAME",
+       "album": "突弦変異",
+       "year": 2010
+      },
+      {
+       "no": 12,
+       "title": "力の唄",
+       "song": "力の唄",
+       "release": "AURORA"
+      },
+      {
+       "no": 13,
+       "title": "上空初期値",
+       "song": "上空初期値",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 14,
+       "title": "王道楽土",
+       "song": "王道楽土",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 15,
+       "title": "BERSERK - Forces 1.5（還弦主義ver.）",
+       "song": "BERSERK -Forces-",
+       "release": "救済の技法",
+       "album": "SOLAR RAY",
+       "year": 2001
+      },
+      {
+       "no": 16,
+       "title": "山頂晴れて",
+       "song": "山頂晴れて",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 17,
+       "title": "Mirror Gate",
+       "song": "Mirror Gate",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 18,
+       "title": "ルクトゥン OR DIE",
+       "song": "ルクトゥン OR DIE",
+       "release": "配信「Ruktun or Die」"
+      },
+      {
+       "no": 19,
+       "title": "点呼する惑星",
+       "song": "点呼する惑星",
+       "release": "点呼する惑星",
+       "encore": true
+      },
+      {
+       "no": 20,
+       "title": "Phonon Belt",
+       "song": "Phonon Belt",
+       "release": "点呼する惑星",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2010-02-28",
+     "label": "2.28",
+     "venue": "恵比寿LIQUIDROOM",
+     "note": "DVD『PHONON2553 VISION』本編収録日で曲目・順序とも一致。アンコール2回（19-20、21）。",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "Solid air（還弦主義ver.）",
+       "song": "Solid Air",
+       "release": "Perspective",
+       "album": "突弦変異",
+       "year": 2010
+      },
+      {
+       "no": 2,
+       "title": "賢者のプロペラ 3",
+       "song": "賢者のプロペラ",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 3,
+       "title": "CODE-COSTARICA",
+       "song": "CODE-COSTARICA",
+       "release": "白虎野"
+      },
+      {
+       "no": 4,
+       "title": "BERSERK - Forces 1.5（還弦主義ver.）",
+       "song": "BERSERK -Forces-",
+       "release": "救済の技法",
+       "album": "SOLAR RAY",
+       "year": 2001
+      },
+      {
+       "no": 5,
+       "title": "Town-0 Phase-5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法"
+      },
+      {
+       "no": 6,
+       "title": "人体夜行",
+       "song": "人体夜行",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 7,
+       "title": "RIDE THE BLUE LIMBO",
+       "song": "RIDE THE BLUE LIMBO",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 8,
+       "title": "MOON TIME",
+       "song": "MOON TIME",
+       "release": "救済の技法"
+      },
+      {
+       "no": 9,
+       "title": "星を知る者",
+       "song": "星を知る者",
+       "release": "配信「Hirasawa Energy Works」"
+      },
+      {
+       "no": 10,
+       "title": "点呼する惑星",
+       "song": "点呼する惑星",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 11,
+       "title": "可視海",
+       "song": "可視海",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 12,
+       "title": "力の唄",
+       "song": "力の唄",
+       "release": "AURORA"
+      },
+      {
+       "no": 13,
+       "title": "Mirror Gate",
+       "song": "Mirror Gate",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 14,
+       "title": "王道楽土",
+       "song": "王道楽土",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 15,
+       "title": "ルクトゥン OR DIE",
+       "song": "ルクトゥン OR DIE",
+       "release": "配信「Ruktun or Die」"
+      },
+      {
+       "no": 16,
+       "title": "LEAK（還弦主義ver.）",
+       "song": "LEAK",
+       "release": "KARKADOR",
+       "album": "突弦変異",
+       "year": 2010
+      },
+      {
+       "no": 17,
+       "title": "聖馬蹄形惑星の大詐欺師",
+       "song": "聖馬蹄形惑星の大詐欺師",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 18,
+       "title": "山頂晴れて",
+       "song": "山頂晴れて",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 19,
+       "title": "Astro-Ho!帰還",
+       "song": "Astro-Ho!帰還",
+       "release": "点呼する惑星",
+       "encore": true
+      },
+      {
+       "no": 20,
+       "title": "上空初期値",
+       "song": "上空初期値",
+       "release": "点呼する惑星",
+       "encore": true
+      },
+      {
+       "no": 21,
+       "title": "Another Day（還弦主義ver.）",
+       "song": "Another Day",
+       "release": "ONE PATTERN",
+       "encore": true,
+       "album": "突弦変異",
+       "year": 2010
+      }
+     ]
+    }
+   ]
+  },
+  {
    "name": "点呼する惑星",
    "artist": "平沢進",
    "concerts": [
@@ -8762,6 +9188,5037 @@
      ]
     }
    ]
+  },
+  {
+   "name": "Interactive Live Show 2003 LIMBO-54",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "2003-04-28",
+     "label": "4.28",
+     "venue": "大阪なんばHatch",
+     "note": "",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "狙撃手",
+       "song": "狙撃手",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 2,
+       "title": "祖父なる風",
+       "song": "祖父なる風",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 3,
+       "title": "CAMBODIAN LIMBO",
+       "song": "CAMBODIAN LIMBO",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 4,
+       "title": "賢者のプロペラ 3",
+       "song": "賢者のプロペラ",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 5,
+       "title": "Luuktung or Daai",
+       "song": "ルクトゥン OR DIE",
+       "release": "配信「Ruktun or Die」"
+      },
+      {
+       "no": 6,
+       "title": "庭師KING 2",
+       "song": "庭師KING",
+       "release": "救済の技法"
+      },
+      {
+       "no": 7,
+       "title": "ツオルコフスキー・クレーターの無口な門",
+       "song": "ツオルコフスキー・クレーターの無口な門",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 8,
+       "title": "ルベド（赤化）",
+       "song": "ルベド（赤化）",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 9,
+       "title": "TOWN-0 PHASE-5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法"
+      },
+      {
+       "no": 10,
+       "title": "Planet Eagle 2003",
+       "song": "我が心の鷲よ［プラネット・イーグル］",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 11,
+       "title": "LOVE SONG 2003 Type-A2 （Live ver.）",
+       "song": "LOVE SONG",
+       "release": "AURORA"
+      },
+      {
+       "no": 12,
+       "title": "帆船108",
+       "song": "帆船108",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 13,
+       "title": "RIDE THE BLUE LIMBO",
+       "song": "RIDE THE BLUE LIMBO",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 14,
+       "title": "HALO",
+       "song": "HALO",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 15,
+       "title": "LIMBO-54",
+       "song": "LIMBO-54",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 16,
+       "title": "高貴な城",
+       "song": "高貴な城",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 17,
+       "title": "サトワン暦8869",
+       "song": "サトワン暦 8869年",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 18,
+       "title": "Siren*セイレーン*",
+       "song": "SIREN*セイレーン*",
+       "release": "SIREN",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2003-04-29",
+     "label": "4.29",
+     "venue": "大阪なんばHatch",
+     "note": "",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "狙撃手",
+       "song": "狙撃手",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 2,
+       "title": "祖父なる風",
+       "song": "祖父なる風",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 3,
+       "title": "CAMBODIAN LIMBO",
+       "song": "CAMBODIAN LIMBO",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 4,
+       "title": "賢者のプロペラ 3",
+       "song": "賢者のプロペラ",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 5,
+       "title": "Luuktung or Daai",
+       "song": "ルクトゥン OR DIE",
+       "release": "配信「Ruktun or Die」"
+      },
+      {
+       "no": 6,
+       "title": "庭師KING 2",
+       "song": "庭師KING",
+       "release": "救済の技法"
+      },
+      {
+       "no": 7,
+       "title": "橋大工",
+       "song": "橋大工",
+       "release": "救済の技法"
+      },
+      {
+       "no": 8,
+       "title": "ツオルコフスキー・クレーターの無口な門",
+       "song": "ツオルコフスキー・クレーターの無口な門",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 9,
+       "title": "ロタティオン（LOTUS-2）",
+       "song": "ロタティオン",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 10,
+       "title": "Planet Eagle 2003",
+       "song": "我が心の鷲よ［プラネット・イーグル］",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 11,
+       "title": "LOVE SONG 2003 Type-A2 （Live ver.）",
+       "song": "LOVE SONG",
+       "release": "AURORA"
+      },
+      {
+       "no": 12,
+       "title": "帆船108",
+       "song": "帆船108",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 13,
+       "title": "HALO",
+       "song": "HALO",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 14,
+       "title": "RIDE THE BLUE LIMBO",
+       "song": "RIDE THE BLUE LIMBO",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 15,
+       "title": "LIMBO-54",
+       "song": "LIMBO-54",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 16,
+       "title": "高貴な城",
+       "song": "高貴な城",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 17,
+       "title": "サトワン暦8869",
+       "song": "サトワン暦 8869年",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 18,
+       "title": "ルベド（赤化）",
+       "song": "ルベド（赤化）",
+       "release": "賢者のプロペラ",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2003-05-04",
+     "label": "5.4",
+     "venue": "東京メルパルクホール",
+     "note": "",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "狙撃手",
+       "song": "狙撃手",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 2,
+       "title": "祖父なる風",
+       "song": "祖父なる風",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 3,
+       "title": "CAMBODIAN LIMBO",
+       "song": "CAMBODIAN LIMBO",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 4,
+       "title": "Siren*セイレーン*",
+       "song": "SIREN*セイレーン*",
+       "release": "SIREN"
+      },
+      {
+       "no": 5,
+       "title": "INDRA",
+       "song": "INDRA",
+       "release": "ベルセルク 千年帝国の鷹篇 喪失花の章 ORIGINAL GAME SOUNDTRACK"
+      },
+      {
+       "no": 6,
+       "title": "庭師KING",
+       "song": "庭師KING",
+       "release": "救済の技法"
+      },
+      {
+       "no": 7,
+       "title": "橋大工",
+       "song": "橋大工",
+       "release": "救済の技法"
+      },
+      {
+       "no": 8,
+       "title": "ツオルコフスキー・クレーターの無口な門",
+       "song": "ツオルコフスキー・クレーターの無口な門",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 9,
+       "title": "TOWN-0 PHASE-5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法"
+      },
+      {
+       "no": 10,
+       "title": "Planet Eagle 2003",
+       "song": "我が心の鷲よ［プラネット・イーグル］",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 11,
+       "title": "LOVE SONG 2003 Type-A2 （Live ver.）",
+       "song": "LOVE SONG",
+       "release": "AURORA"
+      },
+      {
+       "no": 12,
+       "title": "帆船108",
+       "song": "帆船108",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 13,
+       "title": "RIDE THE BLUE LIMBO",
+       "song": "RIDE THE BLUE LIMBO",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 14,
+       "title": "HALO",
+       "song": "HALO",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 15,
+       "title": "LIMBO-54",
+       "song": "LIMBO-54",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 16,
+       "title": "高貴な城",
+       "song": "高貴な城",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 17,
+       "title": "サトワン暦8869",
+       "song": "サトワン暦 8869年",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 18,
+       "title": "ルベド（赤化）",
+       "song": "ルベド（赤化）",
+       "release": "賢者のプロペラ",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2003-05-05",
+     "label": "5.5",
+     "venue": "東京メルパルクホール",
+     "note": "DVD収録日。EN2ロタティオンはsetlist.fm/LiveFansのみ記載（MODEROOMはEN Luuktung or Daaiまで）",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "狙撃手",
+       "song": "狙撃手",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 2,
+       "title": "祖父なる風",
+       "song": "祖父なる風",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 3,
+       "title": "CAMBODIAN LIMBO",
+       "song": "CAMBODIAN LIMBO",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 4,
+       "title": "Siren*セイレーン*",
+       "song": "SIREN*セイレーン*",
+       "release": "SIREN"
+      },
+      {
+       "no": 5,
+       "title": "INDRA",
+       "song": "INDRA",
+       "release": "ベルセルク 千年帝国の鷹篇 喪失花の章 ORIGINAL GAME SOUNDTRACK"
+      },
+      {
+       "no": 6,
+       "title": "庭師KING",
+       "song": "庭師KING",
+       "release": "救済の技法"
+      },
+      {
+       "no": 7,
+       "title": "橋大工",
+       "song": "橋大工",
+       "release": "救済の技法"
+      },
+      {
+       "no": 8,
+       "title": "ツオルコフスキー・クレーターの無口な門",
+       "song": "ツオルコフスキー・クレーターの無口な門",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 9,
+       "title": "TOWN-0 PHASE-5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法"
+      },
+      {
+       "no": 10,
+       "title": "Planet Eagle 2003",
+       "song": "我が心の鷲よ［プラネット・イーグル］",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 11,
+       "title": "LOVE SONG 2003 Type-A2 （Live ver.）",
+       "song": "LOVE SONG",
+       "release": "AURORA"
+      },
+      {
+       "no": 12,
+       "title": "帆船108",
+       "song": "帆船108",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 13,
+       "title": "RIDE THE BLUE LIMBO",
+       "song": "RIDE THE BLUE LIMBO",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 14,
+       "title": "HALO",
+       "song": "HALO",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 15,
+       "title": "LIMBO-54",
+       "song": "LIMBO-54",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 16,
+       "title": "高貴な城",
+       "song": "高貴な城",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 17,
+       "title": "サトワン暦8869",
+       "song": "サトワン暦 8869年",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 18,
+       "title": "サトワン暦8888",
+       "song": "サトワン暦8888",
+       "release": "ナノ重複記念曲集"
+      },
+      {
+       "no": 19,
+       "title": "Luuktung or Daai",
+       "song": "ルクトゥン OR DIE",
+       "release": "配信「Ruktun or Die」",
+       "encore": true
+      },
+      {
+       "no": 20,
+       "title": "ロタティオン（LOTUS-2）",
+       "song": "ロタティオン",
+       "release": "賢者のプロペラ",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "LIVE SOLAR RAY",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "2001-11-10",
+     "label": "11.10",
+     "venue": "つくば市・科学万博記念公園モニュメント広場",
+     "note": "DVD収録日",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "ソーラ・レイ 2",
+       "song": "ソーラ・レイ",
+       "release": "時空の水",
+       "album": "SOLAR RAY",
+       "year": 2001
+      },
+      {
+       "no": 2,
+       "title": "賢者のプロペラ 3",
+       "song": "賢者のプロペラ",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 3,
+       "title": "Caravan",
+       "song": "Caravan",
+       "release": "Sim City"
+      },
+      {
+       "no": 4,
+       "title": "Sim City 2",
+       "song": "Sim City",
+       "release": "Sim City"
+      },
+      {
+       "no": 5,
+       "title": "課題が見出される庭園",
+       "song": "課題が見出される庭園",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 6,
+       "title": "ニグレド（黒化）",
+       "song": "ニグレド（黒化）",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 7,
+       "title": "電光浴",
+       "song": "電光浴",
+       "release": "SIREN"
+      },
+      {
+       "no": 8,
+       "title": "Gemini 2",
+       "song": "Gemini",
+       "release": "SIREN",
+       "album": "SOLAR RAY",
+       "year": 2001
+      },
+      {
+       "no": 9,
+       "title": "庭師KING 2",
+       "song": "庭師KING",
+       "release": "救済の技法"
+      },
+      {
+       "no": 10,
+       "title": "世界タービン 2",
+       "song": "世界タービン",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 11,
+       "title": "ヴァーチュアル・ラビット 2",
+       "song": "ヴァーチュアル・ラビット",
+       "release": "ヴァーチュアル・ラビット",
+       "album": "SOLAR RAY",
+       "year": 2001
+      },
+      {
+       "no": 12,
+       "title": "BERSERK - Forces 1.5",
+       "song": "BERSERK -Forces-",
+       "release": "救済の技法",
+       "album": "SOLAR RAY",
+       "year": 2001
+      },
+      {
+       "no": 13,
+       "title": "オーロラ 2",
+       "song": "オーロラ",
+       "release": "AURORA"
+      },
+      {
+       "no": 14,
+       "title": "Echoes",
+       "song": "Echoes",
+       "release": "Sim City"
+      },
+      {
+       "no": 15,
+       "title": "庭師KING",
+       "song": "庭師KING",
+       "release": "救済の技法",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2001-11-11",
+     "label": "11.11",
+     "venue": "つくば市・科学万博記念公園モニュメント広場",
+     "note": "",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "オーロラ 2",
+       "song": "オーロラ",
+       "release": "AURORA"
+      },
+      {
+       "no": 2,
+       "title": "Nurse Cafe",
+       "song": "Nurse Cafe",
+       "release": "SIREN"
+      },
+      {
+       "no": 3,
+       "title": "ヴァーチュアル・ラビット 2",
+       "song": "ヴァーチュアル・ラビット",
+       "release": "ヴァーチュアル・ラビット",
+       "album": "SOLAR RAY",
+       "year": 2001
+      },
+      {
+       "no": 4,
+       "title": "ソーラ・レイ 2",
+       "song": "ソーラ・レイ",
+       "release": "時空の水",
+       "album": "SOLAR RAY",
+       "year": 2001
+      },
+      {
+       "no": 5,
+       "title": "ルベド（赤化）",
+       "song": "ルベド（赤化）",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 6,
+       "title": "橋大工",
+       "song": "橋大工",
+       "release": "救済の技法"
+      },
+      {
+       "no": 7,
+       "title": "FGG",
+       "song": "FGG",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 8,
+       "title": "Gemini 2",
+       "song": "Gemini",
+       "release": "SIREN",
+       "album": "SOLAR RAY",
+       "year": 2001
+      },
+      {
+       "no": 9,
+       "title": "庭師KING 2",
+       "song": "庭師KING",
+       "release": "救済の技法"
+      },
+      {
+       "no": 10,
+       "title": "賢者のプロペラ 3",
+       "song": "賢者のプロペラ",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 11,
+       "title": "Sim City 2",
+       "song": "Sim City",
+       "release": "Sim City"
+      },
+      {
+       "no": 12,
+       "title": "BERSERK - Forces 1.5",
+       "song": "BERSERK -Forces-",
+       "release": "救済の技法",
+       "album": "SOLAR RAY",
+       "year": 2001
+      },
+      {
+       "no": 13,
+       "title": "世界タービン 2",
+       "song": "世界タービン",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 14,
+       "title": "救済の技法",
+       "song": "救済の技法",
+       "release": "救済の技法"
+      },
+      {
+       "no": 15,
+       "title": "賢者のプロペラ-1",
+       "song": "賢者のプロペラ",
+       "release": "賢者のプロペラ",
+       "encore": true
+      },
+      {
+       "no": 16,
+       "title": "広場で 2",
+       "song": "広場で",
+       "release": "AURORA",
+       "encore": true,
+       "album": "SOLAR RAY",
+       "year": 2001
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "INTERACTIVE LIVE SHOW 2000 賢者のプロペラ",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "2000-11-11",
+     "label": "11.11",
+     "venue": "大阪BIG CAT",
+     "note": "ゲストMIRAI",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "庭師KING",
+       "song": "庭師KING",
+       "release": "救済の技法"
+      },
+      {
+       "no": 2,
+       "title": "達人の山",
+       "song": "達人の山",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 3,
+       "title": "アルベド（白化）",
+       "song": "アルベド（白化）",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 4,
+       "title": "作業（愚者の薔薇園）（MP3 ver）",
+       "song": "OPUS",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 5,
+       "title": "円積法",
+       "song": "円積法",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 6,
+       "title": "INTERSTELLA（kuro） featuring MIRAI",
+       "song": "INTERSTELLA",
+       "release": "—（未音源化）"
+      },
+      {
+       "no": 7,
+       "title": "Moon Plant-I",
+       "song": "Moon Plant-I",
+       "release": "音楽産業廃棄物〜P-MODEL OR DIE"
+      },
+      {
+       "no": 8,
+       "title": "課題が見出される庭園",
+       "song": "課題が見出される庭園",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 9,
+       "title": "ニグレド（黒化）",
+       "song": "ニグレド（黒化）",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 10,
+       "title": "ロタティオン（LOTUS-2）",
+       "song": "ロタティオン",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 11,
+       "title": "ルベド（赤化）",
+       "song": "ルベド（赤化）",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 12,
+       "title": "賢者のプロペラ-1",
+       "song": "賢者のプロペラ",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 13,
+       "title": "賢者のプロペラ-2",
+       "song": "賢者のプロペラ-2",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 14,
+       "title": "TOWN-0 PHASE-5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2000-11-12",
+     "label": "11.12",
+     "venue": "大阪BIG CAT",
+     "note": "ゲストMIRAI",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "庭師KING",
+       "song": "庭師KING",
+       "release": "救済の技法"
+      },
+      {
+       "no": 2,
+       "title": "達人の山",
+       "song": "達人の山",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 3,
+       "title": "アルベド（白化）",
+       "song": "アルベド（白化）",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 4,
+       "title": "作業（愚者の薔薇園）（CD ver）",
+       "song": "OPUS",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 5,
+       "title": "円積法",
+       "song": "円積法",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 6,
+       "title": "INTERSTELLA（kuro） featuring MIRAI",
+       "song": "INTERSTELLA",
+       "release": "—（未音源化）"
+      },
+      {
+       "no": 7,
+       "title": "ナーシサス次元から来た人",
+       "song": "ナーシサス次元から来た人",
+       "release": "救済の技法"
+      },
+      {
+       "no": 8,
+       "title": "課題が見出される庭園",
+       "song": "課題が見出される庭園",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 9,
+       "title": "ルベド（赤化）",
+       "song": "ルベド（赤化）",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 10,
+       "title": "ニグレド（黒化）",
+       "song": "ニグレド（黒化）",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 11,
+       "title": "ロタティオン（LOTUS-2）",
+       "song": "ロタティオン",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 12,
+       "title": "賢者のプロペラ-1",
+       "song": "賢者のプロペラ",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 13,
+       "title": "賢者のプロペラ-2",
+       "song": "賢者のプロペラ-2",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 14,
+       "title": "TOWN-0 PHASE-5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2000-12-06",
+     "label": "12.6",
+     "venue": "東京メルパルクホール",
+     "note": "ゲストMIRAI",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "庭師KING",
+       "song": "庭師KING",
+       "release": "救済の技法"
+      },
+      {
+       "no": 2,
+       "title": "達人の山",
+       "song": "達人の山",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 3,
+       "title": "アルベド（白化）",
+       "song": "アルベド（白化）",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 4,
+       "title": "作業（愚者の薔薇園）（MP3 ver）",
+       "song": "OPUS",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 5,
+       "title": "円積法",
+       "song": "円積法",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 6,
+       "title": "INTERSTELLA（kuro） featuring MIRAI",
+       "song": "INTERSTELLA",
+       "release": "—（未音源化）"
+      },
+      {
+       "no": 7,
+       "title": "Moon Plant-I",
+       "song": "Moon Plant-I",
+       "release": "音楽産業廃棄物〜P-MODEL OR DIE"
+      },
+      {
+       "no": 8,
+       "title": "課題が見出される庭園",
+       "song": "課題が見出される庭園",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 9,
+       "title": "ニグレド（黒化）",
+       "song": "ニグレド（黒化）",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 10,
+       "title": "ロタティオン（LOTUS-2）",
+       "song": "ロタティオン",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 11,
+       "title": "ルベド（赤化）",
+       "song": "ルベド（赤化）",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 12,
+       "title": "賢者のプロペラ-1",
+       "song": "賢者のプロペラ",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 13,
+       "title": "賢者のプロペラ-2",
+       "song": "賢者のプロペラ-2",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 14,
+       "title": "TOWN-0 PHASE-5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2000-12-18",
+     "label": "12.18",
+     "venue": "東京メルパルクホール",
+     "note": "ゲスト小西健司。DVD収録日（DVDはEN2曲目庭師KINGなし）",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "庭師KING",
+       "song": "庭師KING",
+       "release": "救済の技法"
+      },
+      {
+       "no": 2,
+       "title": "達人の山",
+       "song": "達人の山",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 3,
+       "title": "アルベド（白化）",
+       "song": "アルベド（白化）",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 4,
+       "title": "作業（愚者の薔薇園）（CD ver）",
+       "song": "OPUS",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 5,
+       "title": "円積法",
+       "song": "円積法",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 6,
+       "title": "installworld featuring 小西健司",
+       "song": "installworld",
+       "release": "—（未音源化）"
+      },
+      {
+       "no": 7,
+       "title": "ナーシサス次元から来た人",
+       "song": "ナーシサス次元から来た人",
+       "release": "救済の技法"
+      },
+      {
+       "no": 8,
+       "title": "課題が見出される庭園",
+       "song": "課題が見出される庭園",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 9,
+       "title": "ニグレド（黒化）",
+       "song": "ニグレド（黒化）",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 10,
+       "title": "ロタティオン（LOTUS-2）",
+       "song": "ロタティオン",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 11,
+       "title": "ルベド（赤化）",
+       "song": "ルベド（赤化）",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 12,
+       "title": "賢者のプロペラ-1",
+       "song": "賢者のプロペラ",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 13,
+       "title": "賢者のプロペラ-2",
+       "song": "賢者のプロペラ-2",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 14,
+       "title": "TOWN-0 PHASE-5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法",
+       "encore": true
+      },
+      {
+       "no": 15,
+       "title": "庭師KING",
+       "song": "庭師KING",
+       "release": "救済の技法",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Live-Phonon 渡橋する声軍",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "1999-04-12",
+     "label": "4.12",
+     "venue": "渋谷・ON AIR EAST",
+     "note": "メンバー: 平沢進, 中野テルヲ, 福間創, TAINACO-2",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "Recall",
+       "song": "Recall",
+       "release": "Sim City"
+      },
+      {
+       "no": 2,
+       "title": "Archetype Engine",
+       "song": "Archetype Engine",
+       "release": "Sim City"
+      },
+      {
+       "no": 3,
+       "title": "On Line Malaysia",
+       "song": "On Line Malaysia",
+       "release": "SIREN"
+      },
+      {
+       "no": 4,
+       "title": "TOWN-0 PHASE-5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法"
+      },
+      {
+       "no": 5,
+       "title": "SIREN*セイレーン*",
+       "song": "SIREN*セイレーン*",
+       "release": "SIREN"
+      },
+      {
+       "no": 6,
+       "title": "Gemini",
+       "song": "Gemini",
+       "release": "SIREN"
+      },
+      {
+       "no": 7,
+       "title": "橋大工",
+       "song": "橋大工",
+       "release": "救済の技法"
+      },
+      {
+       "no": 8,
+       "title": "万象の奇夜",
+       "song": "万象の奇夜",
+       "release": "救済の技法"
+      },
+      {
+       "no": 9,
+       "title": "広場で",
+       "song": "広場で",
+       "release": "AURORA"
+      },
+      {
+       "no": 10,
+       "title": "ハルディン・ホテル（Thai Ver）",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水"
+      },
+      {
+       "no": 11,
+       "title": "庭師KING",
+       "song": "庭師KING",
+       "release": "救済の技法"
+      },
+      {
+       "no": 12,
+       "title": "サイボーグ（Thai Ver）",
+       "song": "サイボーグ",
+       "release": "KARKADOR"
+      },
+      {
+       "no": 13,
+       "title": "環太平洋擬装網",
+       "song": "環太平洋擬装網",
+       "release": "Sim City"
+      },
+      {
+       "no": 14,
+       "title": "Sim City",
+       "song": "Sim City",
+       "release": "Sim City"
+      },
+      {
+       "no": 15,
+       "title": "Lotus",
+       "song": "Lotus",
+       "release": "Sim City"
+      },
+      {
+       "no": 16,
+       "title": "Caravan",
+       "song": "Caravan",
+       "release": "Sim City"
+      },
+      {
+       "no": 17,
+       "title": "Echoes",
+       "song": "Echoes",
+       "release": "Sim City"
+      },
+      {
+       "no": 18,
+       "title": "Nurse Cafe",
+       "song": "Nurse Cafe",
+       "release": "SIREN",
+       "encore": true
+      },
+      {
+       "no": 19,
+       "title": "救済の技法",
+       "song": "救済の技法",
+       "release": "救済の技法",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "1999-04-13",
+     "label": "4.13",
+     "venue": "渋谷・ON AIR EAST",
+     "note": "",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "Nurse Cafe",
+       "song": "Nurse Cafe",
+       "release": "SIREN"
+      },
+      {
+       "no": 2,
+       "title": "救済の技法",
+       "song": "救済の技法",
+       "release": "救済の技法"
+      },
+      {
+       "no": 3,
+       "title": "Sim City",
+       "song": "Sim City",
+       "release": "Sim City"
+      },
+      {
+       "no": 4,
+       "title": "Caravan",
+       "song": "Caravan",
+       "release": "Sim City"
+      },
+      {
+       "no": 5,
+       "title": "サイボーグ（Thai Ver）",
+       "song": "サイボーグ",
+       "release": "KARKADOR"
+      },
+      {
+       "no": 6,
+       "title": "ナーシサス次元から来た人",
+       "song": "ナーシサス次元から来た人",
+       "release": "救済の技法"
+      },
+      {
+       "no": 7,
+       "title": "バンディリア旅行団",
+       "song": "バンディリア旅行団",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 8,
+       "title": "Gemini",
+       "song": "Gemini",
+       "release": "SIREN"
+      },
+      {
+       "no": 9,
+       "title": "ハルディン・ホテル（Thai Ver）",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水"
+      },
+      {
+       "no": 10,
+       "title": "庭師KING",
+       "song": "庭師KING",
+       "release": "救済の技法"
+      },
+      {
+       "no": 11,
+       "title": "On Line Malaysia",
+       "song": "On Line Malaysia",
+       "release": "SIREN"
+      },
+      {
+       "no": 12,
+       "title": "環太平洋擬装網",
+       "song": "環太平洋擬装網",
+       "release": "Sim City"
+      },
+      {
+       "no": 13,
+       "title": "Archetype Engine",
+       "song": "Archetype Engine",
+       "release": "Sim City"
+      },
+      {
+       "no": 14,
+       "title": "TOWN-0 PHASE-5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法"
+      },
+      {
+       "no": 15,
+       "title": "トビラ島",
+       "song": "トビラ島（パラネシアン・サークル）",
+       "release": "AURORA"
+      },
+      {
+       "no": 16,
+       "title": "Lotus",
+       "song": "Lotus",
+       "release": "Sim City",
+       "encore": true
+      },
+      {
+       "no": 17,
+       "title": "SIREN*セイレーン*",
+       "song": "SIREN*セイレーン*",
+       "release": "SIREN",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "1999-04-23",
+     "label": "4.23",
+     "venue": "Zepp大阪",
+     "note": "4.13と同一セトリ（MODEROOM記録）",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "Nurse Cafe",
+       "song": "Nurse Cafe",
+       "release": "SIREN"
+      },
+      {
+       "no": 2,
+       "title": "救済の技法",
+       "song": "救済の技法",
+       "release": "救済の技法"
+      },
+      {
+       "no": 3,
+       "title": "Sim City",
+       "song": "Sim City",
+       "release": "Sim City"
+      },
+      {
+       "no": 4,
+       "title": "Caravan",
+       "song": "Caravan",
+       "release": "Sim City"
+      },
+      {
+       "no": 5,
+       "title": "サイボーグ（Thai Ver）",
+       "song": "サイボーグ",
+       "release": "KARKADOR"
+      },
+      {
+       "no": 6,
+       "title": "ナーシサス次元から来た人",
+       "song": "ナーシサス次元から来た人",
+       "release": "救済の技法"
+      },
+      {
+       "no": 7,
+       "title": "バンディリア旅行団",
+       "song": "バンディリア旅行団",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 8,
+       "title": "Gemini",
+       "song": "Gemini",
+       "release": "SIREN"
+      },
+      {
+       "no": 9,
+       "title": "ハルディン・ホテル（Thai Ver）",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水"
+      },
+      {
+       "no": 10,
+       "title": "庭師KING",
+       "song": "庭師KING",
+       "release": "救済の技法"
+      },
+      {
+       "no": 11,
+       "title": "On Line Malaysia",
+       "song": "On Line Malaysia",
+       "release": "SIREN"
+      },
+      {
+       "no": 12,
+       "title": "環太平洋擬装網",
+       "song": "環太平洋擬装網",
+       "release": "Sim City"
+      },
+      {
+       "no": 13,
+       "title": "Archetype Engine",
+       "song": "Archetype Engine",
+       "release": "Sim City"
+      },
+      {
+       "no": 14,
+       "title": "TOWN-0 PHASE-5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法"
+      },
+      {
+       "no": 15,
+       "title": "トビラ島",
+       "song": "トビラ島（パラネシアン・サークル）",
+       "release": "AURORA"
+      },
+      {
+       "no": 16,
+       "title": "Lotus",
+       "song": "Lotus",
+       "release": "Sim City",
+       "encore": true
+      },
+      {
+       "no": 17,
+       "title": "SIREN*セイレーン*",
+       "song": "SIREN*セイレーン*",
+       "release": "SIREN",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "INTERACTIVE LIVE SHOW WORLD CELL",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "1998-10-21",
+     "label": "10.21",
+     "venue": "中野サンプラザ",
+     "note": "",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "TOWN-0 PHASE-5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法"
+      },
+      {
+       "no": 2,
+       "title": "救済の技法",
+       "song": "救済の技法",
+       "release": "救済の技法"
+      },
+      {
+       "no": 3,
+       "title": "Caravan",
+       "song": "Caravan",
+       "release": "Sim City"
+      },
+      {
+       "no": 4,
+       "title": "庭師KING",
+       "song": "庭師KING",
+       "release": "救済の技法"
+      },
+      {
+       "no": 5,
+       "title": "BERSERK―Forces―",
+       "song": "BERSERK -Forces-",
+       "release": "救済の技法"
+      },
+      {
+       "no": 6,
+       "title": "GHOST BRIDGE",
+       "song": "GHOST BRIDGE",
+       "release": "救済の技法"
+      },
+      {
+       "no": 7,
+       "title": "ナーシサス次元から来た人",
+       "song": "ナーシサス次元から来た人",
+       "release": "救済の技法"
+      },
+      {
+       "no": 8,
+       "title": "MOTHER",
+       "song": "MOTHER",
+       "release": "救済の技法"
+      },
+      {
+       "no": 9,
+       "title": "万象の奇夜",
+       "song": "万象の奇夜",
+       "release": "救済の技法"
+      },
+      {
+       "no": 10,
+       "title": "MOON TIME",
+       "song": "MOON TIME",
+       "release": "救済の技法"
+      },
+      {
+       "no": 11,
+       "title": "橋大工",
+       "song": "橋大工",
+       "release": "救済の技法"
+      },
+      {
+       "no": 12,
+       "title": "WORLD CELL",
+       "song": "WORLD CELL",
+       "release": "救済の技法"
+      },
+      {
+       "no": 13,
+       "title": "TOWN-0 PHASE-5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法"
+      },
+      {
+       "no": 14,
+       "title": "Kingdom",
+       "song": "Kingdom",
+       "release": "Sim City",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "1998-10-27",
+     "label": "10.27",
+     "venue": "大阪・IMPホール",
+     "note": "アンコールはWORLD CELL～救済の技法のメドレー表記",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "TOWN-0 PHASE-5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法"
+      },
+      {
+       "no": 2,
+       "title": "救済の技法",
+       "song": "救済の技法",
+       "release": "救済の技法"
+      },
+      {
+       "no": 3,
+       "title": "Caravan",
+       "song": "Caravan",
+       "release": "Sim City"
+      },
+      {
+       "no": 4,
+       "title": "Kingdom",
+       "song": "Kingdom",
+       "release": "Sim City"
+      },
+      {
+       "no": 5,
+       "title": "庭師KING",
+       "song": "庭師KING",
+       "release": "救済の技法"
+      },
+      {
+       "no": 6,
+       "title": "ナーシサス次元から来た人",
+       "song": "ナーシサス次元から来た人",
+       "release": "救済の技法"
+      },
+      {
+       "no": 7,
+       "title": "GHOST BRIDGE",
+       "song": "GHOST BRIDGE",
+       "release": "救済の技法"
+      },
+      {
+       "no": 8,
+       "title": "MOON TIME",
+       "song": "MOON TIME",
+       "release": "救済の技法"
+      },
+      {
+       "no": 9,
+       "title": "万象の奇夜",
+       "song": "万象の奇夜",
+       "release": "救済の技法"
+      },
+      {
+       "no": 10,
+       "title": "MOTHER",
+       "song": "MOTHER",
+       "release": "救済の技法"
+      },
+      {
+       "no": 11,
+       "title": "橋大工",
+       "song": "橋大工",
+       "release": "救済の技法"
+      },
+      {
+       "no": 12,
+       "title": "WORLD CELL",
+       "song": "WORLD CELL",
+       "release": "救済の技法"
+      },
+      {
+       "no": 13,
+       "title": "TOWN-0 PHASE-5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法"
+      },
+      {
+       "no": 14,
+       "title": "WORLD CELL",
+       "song": "WORLD CELL",
+       "release": "救済の技法",
+       "encore": true
+      },
+      {
+       "no": 15,
+       "title": "救済の技法",
+       "song": "救済の技法",
+       "release": "救済の技法",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "'98夏「ベルセルク」エンジョイ&エキサイティングフェスティバル",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "1998-08-28",
+     "label": "8.28",
+     "venue": "有楽町・よみうりホール",
+     "note": "アニメ「ベルセルク」イベントでのミニ・ライブ",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "BERSERK―Forces―（New Ver）",
+       "song": "BERSERK -Forces-",
+       "release": "救済の技法"
+      },
+      {
+       "no": 2,
+       "title": "救済の技法",
+       "song": "救済の技法",
+       "release": "救済の技法"
+      },
+      {
+       "no": 3,
+       "title": "庭師KING",
+       "song": "庭師KING",
+       "release": "救済の技法"
+      },
+      {
+       "no": 4,
+       "title": "TOWN-0 PHASE-5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "INTERACTIVE LIVE SHOW Vol.5 SIREN",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "1996-09-02",
+     "label": "9.2",
+     "venue": "大阪・メルパルクホール（大阪郵便貯金ホール）",
+     "note": "セトリ記録なし。ゲストMiss N, Miss Aeh。公式略年譜は大阪IMPホールと記載するが、MODEROOM/Wikipediaは大阪メルパルクホール",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": []
+    },
+    {
+     "date": "1996-09-04",
+     "label": "9.4",
+     "venue": "東京・メルパルクホール（東京郵便貯金ホール）",
+     "note": "ゲストMiss N, Miss Aeh",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "電光浴",
+       "song": "電光浴",
+       "release": "SIREN"
+      },
+      {
+       "no": 2,
+       "title": "On Line Malaysia",
+       "song": "On Line Malaysia",
+       "release": "SIREN"
+      },
+      {
+       "no": 3,
+       "title": "Nurse Cafe",
+       "song": "Nurse Cafe",
+       "release": "SIREN"
+      },
+      {
+       "no": 4,
+       "title": "Gemini",
+       "song": "Gemini",
+       "release": "SIREN"
+      },
+      {
+       "no": 5,
+       "title": "Holy Delay",
+       "song": "Holy Delay",
+       "release": "SIREN"
+      },
+      {
+       "no": 6,
+       "title": "サイボーグ（Thai Ver）",
+       "song": "サイボーグ",
+       "release": "KARKADOR"
+      },
+      {
+       "no": 7,
+       "title": "Sim City",
+       "song": "Sim City",
+       "release": "Sim City"
+      },
+      {
+       "no": 8,
+       "title": "LOVE SONG",
+       "song": "LOVE SONG",
+       "release": "AURORA"
+      },
+      {
+       "no": 9,
+       "title": "Siam Lights",
+       "song": "SIAM LIGHTS",
+       "release": "SIREN"
+      },
+      {
+       "no": 10,
+       "title": "Kingdom",
+       "song": "Kingdom",
+       "release": "Sim City"
+      },
+      {
+       "no": 11,
+       "title": "Siren*セイレーン*",
+       "song": "SIREN*セイレーン*",
+       "release": "SIREN"
+      },
+      {
+       "no": 12,
+       "title": "サイレン*Siren*",
+       "song": "サイレン *Siren*",
+       "release": "SIREN"
+      },
+      {
+       "no": 13,
+       "title": "Archetype Engine",
+       "song": "Archetype Engine",
+       "release": "Sim City"
+      },
+      {
+       "no": 14,
+       "title": "Day Scanner",
+       "song": "Day Scanner",
+       "release": "SIREN"
+      },
+      {
+       "no": 15,
+       "title": "Mermaid Song",
+       "song": "Mermaid Song",
+       "release": "SIREN"
+      },
+      {
+       "no": 16,
+       "title": "Lotus",
+       "song": "Lotus",
+       "release": "Sim City",
+       "encore": true
+      },
+      {
+       "no": 17,
+       "title": "ハルディン・ホテル（Thai Ver）",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "1996-09-05",
+     "label": "9.5",
+     "venue": "東京・メルパルクホール（東京郵便貯金ホール）",
+     "note": "ゲストMiss N, Miss Aeh。配信音源『架空のソプラノ』はこの日の収録とされるが曲目・順序が異なる（Opening/Closing/ASOK含む15曲）ためMODEROOM演奏曲目を採用",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "電光浴",
+       "song": "電光浴",
+       "release": "SIREN"
+      },
+      {
+       "no": 2,
+       "title": "On Line Malaysia",
+       "song": "On Line Malaysia",
+       "release": "SIREN"
+      },
+      {
+       "no": 3,
+       "title": "Nurse Cafe",
+       "song": "Nurse Cafe",
+       "release": "SIREN"
+      },
+      {
+       "no": 4,
+       "title": "Gemini",
+       "song": "Gemini",
+       "release": "SIREN"
+      },
+      {
+       "no": 5,
+       "title": "Holy Delay",
+       "song": "Holy Delay",
+       "release": "SIREN"
+      },
+      {
+       "no": 6,
+       "title": "Lotus",
+       "song": "Lotus",
+       "release": "Sim City"
+      },
+      {
+       "no": 7,
+       "title": "Caravan",
+       "song": "Caravan",
+       "release": "Sim City"
+      },
+      {
+       "no": 8,
+       "title": "Siam Lights",
+       "song": "SIAM LIGHTS",
+       "release": "SIREN"
+      },
+      {
+       "no": 9,
+       "title": "LOVE SONG",
+       "song": "LOVE SONG",
+       "release": "AURORA"
+      },
+      {
+       "no": 10,
+       "title": "スノーブラインド",
+       "song": "スノーブラインド",
+       "release": "AURORA"
+      },
+      {
+       "no": 11,
+       "title": "サイレン*Siren*",
+       "song": "サイレン *Siren*",
+       "release": "SIREN"
+      },
+      {
+       "no": 12,
+       "title": "Siren*セイレーン*",
+       "song": "SIREN*セイレーン*",
+       "release": "SIREN"
+      },
+      {
+       "no": 13,
+       "title": "環太平洋擬装網",
+       "song": "環太平洋擬装網",
+       "release": "Sim City"
+      },
+      {
+       "no": 14,
+       "title": "Day Scanner",
+       "song": "Day Scanner",
+       "release": "SIREN"
+      },
+      {
+       "no": 15,
+       "title": "Mermaid Song",
+       "song": "Mermaid Song",
+       "release": "SIREN"
+      },
+      {
+       "no": 16,
+       "title": "サイボーグ（Thai Ver）",
+       "song": "サイボーグ",
+       "release": "KARKADOR",
+       "encore": true
+      },
+      {
+       "no": 17,
+       "title": "ハルディン・ホテル（Thai Ver）",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "INTERACTIVE LIVE SHOW SIM CITY TOUR",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "1995-09-01",
+     "label": "9.1",
+     "venue": "福岡・スカラエスパシオホール",
+     "note": "セトリ記録なし（Miss Nは福岡に間に合わず不参加）",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": []
+    },
+    {
+     "date": "1995-09-04",
+     "label": "9.4",
+     "venue": "大阪・メルパルクホール（大阪郵便貯金ホール）",
+     "note": "セトリ記録なし。ゲストMiss N",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": []
+    },
+    {
+     "date": "1995-09-06",
+     "label": "9.6",
+     "venue": "渋谷公会堂",
+     "note": "ゲストMiss N。DVD収録曲目（16曲）には広場でがなく、MODEROOM演奏曲目（17曲）を採用",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "Recall",
+       "song": "Recall",
+       "release": "Sim City"
+      },
+      {
+       "no": 2,
+       "title": "Archetype Engine",
+       "song": "Archetype Engine",
+       "release": "Sim City"
+      },
+      {
+       "no": 3,
+       "title": "Kingdom",
+       "song": "Kingdom",
+       "release": "Sim City"
+      },
+      {
+       "no": 4,
+       "title": "サイボーグ（Thai Ver）",
+       "song": "サイボーグ",
+       "release": "KARKADOR"
+      },
+      {
+       "no": 5,
+       "title": "Sim City",
+       "song": "Sim City",
+       "release": "Sim City"
+      },
+      {
+       "no": 6,
+       "title": "月の影",
+       "song": "月の影",
+       "release": "Sim City"
+      },
+      {
+       "no": 7,
+       "title": "広場で",
+       "song": "広場で",
+       "release": "AURORA"
+      },
+      {
+       "no": 8,
+       "title": "バンディリア旅行団",
+       "song": "バンディリア旅行団",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 9,
+       "title": "オーロラ",
+       "song": "オーロラ",
+       "release": "AURORA"
+      },
+      {
+       "no": 10,
+       "title": "環太平洋擬装網",
+       "song": "環太平洋擬装網",
+       "release": "Sim City"
+      },
+      {
+       "no": 11,
+       "title": "舵をとれ",
+       "song": "舵をとれ",
+       "release": "AURORA"
+      },
+      {
+       "no": 12,
+       "title": "Colony",
+       "song": "Colony",
+       "release": "Sim City"
+      },
+      {
+       "no": 13,
+       "title": "LOVE SONG",
+       "song": "LOVE SONG",
+       "release": "AURORA"
+      },
+      {
+       "no": 14,
+       "title": "Echoes",
+       "song": "Echoes",
+       "release": "Sim City"
+      },
+      {
+       "no": 15,
+       "title": "Caravan",
+       "song": "Caravan",
+       "release": "Sim City"
+      },
+      {
+       "no": 16,
+       "title": "Lotus",
+       "song": "Lotus",
+       "release": "Sim City"
+      },
+      {
+       "no": 17,
+       "title": "ハルディン・ホテル（Thai Ver）",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "POSITION",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "1995-04-09",
+     "label": "4.9",
+     "venue": "クラブ・チッタ川崎",
+     "note": "イベント出演（共演: THE MAD CAPSULE MARKET'S, THE YELLOW MONKEY, SOFT BALLETほか）。女装した福間創と共に「Recall～Archetype Engine」のみ演奏",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "Recall",
+       "song": "Recall",
+       "release": "Sim City"
+      },
+      {
+       "no": 2,
+       "title": "Archetype Engine",
+       "song": "Archetype Engine",
+       "release": "Sim City"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Adios Jay（第3回INTERACTIVE LIVE）",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "1994-12-13",
+     "label": "12.13",
+     "venue": "新宿リキッドルーム",
+     "note": "I3DAYS'94 TOKYO&OSAKA内公演。ゲスト:上領亘",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "夢みる機械",
+       "song": "夢みる機械",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 2,
+       "title": "ハルディン・ホテル",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水"
+      },
+      {
+       "no": 3,
+       "title": "オーロラ",
+       "song": "オーロラ",
+       "release": "AURORA"
+      },
+      {
+       "no": 4,
+       "title": "ヴァーチュアル・ラビット",
+       "song": "ヴァーチュアル・ラビット",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 5,
+       "title": "スノーブラインド",
+       "song": "スノーブラインド",
+       "release": "AURORA"
+      },
+      {
+       "no": 6,
+       "title": "力の唄",
+       "song": "力の唄",
+       "release": "AURORA"
+      },
+      {
+       "no": 7,
+       "title": "LOVE SONG（New Ver）",
+       "song": "LOVE SONG",
+       "release": "AURORA"
+      },
+      {
+       "no": 8,
+       "title": "広場で",
+       "song": "広場で",
+       "release": "AURORA"
+      },
+      {
+       "no": 9,
+       "title": "フローズン・ビーチ'94",
+       "song": "フローズン・ビーチ",
+       "release": "時空の水"
+      },
+      {
+       "no": 10,
+       "title": "世界タービン",
+       "song": "世界タービン",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 11,
+       "title": "舵をとれ",
+       "song": "舵をとれ",
+       "release": "AURORA"
+      },
+      {
+       "no": 12,
+       "title": "ロケット",
+       "song": "ロケット",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 13,
+       "title": "トビラ島",
+       "song": "トビラ島（パラネシアン・サークル）",
+       "release": "AURORA"
+      },
+      {
+       "no": 14,
+       "title": "QUIT",
+       "song": "QUIT",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 15,
+       "title": "デューン",
+       "song": "デューン",
+       "release": "時空の水",
+       "encore": true
+      },
+      {
+       "no": 16,
+       "title": "ハルディン・ホテル",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "TOKYOパラネシアン（第2回INTERACTIVE LIVE）",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "1994-06-13",
+     "label": "6.13",
+     "venue": "新宿・日清パワーステーション",
+     "note": "",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "世界タービン",
+       "song": "世界タービン",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 2,
+       "title": "ROCKET TECH",
+       "song": "ROCKET TECH",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 3,
+       "title": "仕事場はタブー",
+       "song": "仕事場はタブー",
+       "release": "時空の水"
+      },
+      {
+       "no": 4,
+       "title": "コヨーテ",
+       "song": "コヨーテ",
+       "release": "時空の水"
+      },
+      {
+       "no": 5,
+       "title": "カムイ・ミンタラ",
+       "song": "カムイ・ミンタラ",
+       "release": "魂のふる里 ESSENCE OF HIRASAWA SOLO WORKS"
+      },
+      {
+       "no": 6,
+       "title": "静かの海",
+       "song": "静かの海",
+       "release": "Virtual Rabbit"
+      },
+      {
+       "no": 7,
+       "title": "スノーブラインド",
+       "song": "スノーブラインド",
+       "release": "AURORA"
+      },
+      {
+       "no": 8,
+       "title": "LOVE SONG",
+       "song": "LOVE SONG",
+       "release": "AURORA"
+      },
+      {
+       "no": 9,
+       "title": "石の庭",
+       "song": "石の庭",
+       "release": "AURORA"
+      },
+      {
+       "no": 10,
+       "title": "広場で",
+       "song": "広場で",
+       "release": "AURORA"
+      },
+      {
+       "no": 11,
+       "title": "オーロラ",
+       "song": "オーロラ",
+       "release": "AURORA"
+      },
+      {
+       "no": 12,
+       "title": "ハルディン・ホテル",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水"
+      },
+      {
+       "no": 13,
+       "title": "風の分身",
+       "song": "風の分身",
+       "release": "AURORA"
+      },
+      {
+       "no": 14,
+       "title": "フローズン・ビーチ",
+       "song": "フローズン・ビーチ",
+       "release": "時空の水"
+      },
+      {
+       "no": 15,
+       "title": "舵をとれ",
+       "song": "舵をとれ",
+       "release": "AURORA"
+      },
+      {
+       "no": 16,
+       "title": "トビラ島",
+       "song": "トビラ島（パラネシアン・サークル）",
+       "release": "AURORA"
+      },
+      {
+       "no": 17,
+       "title": "嵐の海",
+       "song": "嵐の海",
+       "release": "ヴァーチュアル・ラビット",
+       "encore": true
+      },
+      {
+       "no": 18,
+       "title": "力の唄",
+       "song": "力の唄",
+       "release": "AURORA",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "1994-06-14",
+     "label": "6.14",
+     "venue": "新宿・日清パワーステーション",
+     "note": "",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "世界タービン",
+       "song": "世界タービン",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 2,
+       "title": "ROCKET TECH",
+       "song": "ROCKET TECH",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 3,
+       "title": "仕事場はタブー",
+       "song": "仕事場はタブー",
+       "release": "時空の水"
+      },
+      {
+       "no": 4,
+       "title": "フィッシュ・ソング",
+       "song": "フィッシュ・ソング",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 5,
+       "title": "力の唄",
+       "song": "力の唄",
+       "release": "AURORA"
+      },
+      {
+       "no": 6,
+       "title": "静かの海",
+       "song": "静かの海",
+       "release": "Virtual Rabbit"
+      },
+      {
+       "no": 7,
+       "title": "スノーブラインド",
+       "song": "スノーブラインド",
+       "release": "AURORA"
+      },
+      {
+       "no": 8,
+       "title": "LOVE SONG",
+       "song": "LOVE SONG",
+       "release": "AURORA"
+      },
+      {
+       "no": 9,
+       "title": "石の庭",
+       "song": "石の庭",
+       "release": "AURORA"
+      },
+      {
+       "no": 10,
+       "title": "広場で",
+       "song": "広場で",
+       "release": "AURORA"
+      },
+      {
+       "no": 11,
+       "title": "オーロラ",
+       "song": "オーロラ",
+       "release": "AURORA"
+      },
+      {
+       "no": 12,
+       "title": "ハルディン・ホテル",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水"
+      },
+      {
+       "no": 13,
+       "title": "風の分身",
+       "song": "風の分身",
+       "release": "AURORA"
+      },
+      {
+       "no": 14,
+       "title": "フローズン・ビーチ",
+       "song": "フローズン・ビーチ",
+       "release": "時空の水"
+      },
+      {
+       "no": 15,
+       "title": "舵をとれ",
+       "song": "舵をとれ",
+       "release": "AURORA"
+      },
+      {
+       "no": 16,
+       "title": "トビラ島",
+       "song": "トビラ島（パラネシアン・サークル）",
+       "release": "AURORA"
+      },
+      {
+       "no": 17,
+       "title": "ヴァーチュアル・ラビット",
+       "song": "ヴァーチュアル・ラビット",
+       "release": "ヴァーチュアル・ラビット",
+       "encore": true
+      },
+      {
+       "no": 18,
+       "title": "カムイ・ミンタラ",
+       "song": "カムイ・ミンタラ",
+       "release": "魂のふる里 ESSENCE OF HIRASAWA SOLO WORKS",
+       "encore": true
+      },
+      {
+       "no": 19,
+       "title": "嵐の海",
+       "song": "嵐の海",
+       "release": "ヴァーチュアル・ラビット",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "1994-12-02",
+     "label": "12.2",
+     "venue": "難波・W'OHOL",
+     "note": "I3DAYS'94 TOKYO&OSAKA内公演。曲目は6/13と同一",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "世界タービン",
+       "song": "世界タービン",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 2,
+       "title": "ROCKET TECH",
+       "song": "ROCKET TECH",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 3,
+       "title": "仕事場はタブー",
+       "song": "仕事場はタブー",
+       "release": "時空の水"
+      },
+      {
+       "no": 4,
+       "title": "コヨーテ",
+       "song": "コヨーテ",
+       "release": "時空の水"
+      },
+      {
+       "no": 5,
+       "title": "カムイ・ミンタラ",
+       "song": "カムイ・ミンタラ",
+       "release": "魂のふる里 ESSENCE OF HIRASAWA SOLO WORKS"
+      },
+      {
+       "no": 6,
+       "title": "静かの海",
+       "song": "静かの海",
+       "release": "Virtual Rabbit"
+      },
+      {
+       "no": 7,
+       "title": "スノーブラインド",
+       "song": "スノーブラインド",
+       "release": "AURORA"
+      },
+      {
+       "no": 8,
+       "title": "LOVE SONG",
+       "song": "LOVE SONG",
+       "release": "AURORA"
+      },
+      {
+       "no": 9,
+       "title": "石の庭",
+       "song": "石の庭",
+       "release": "AURORA"
+      },
+      {
+       "no": 10,
+       "title": "広場で",
+       "song": "広場で",
+       "release": "AURORA"
+      },
+      {
+       "no": 11,
+       "title": "オーロラ",
+       "song": "オーロラ",
+       "release": "AURORA"
+      },
+      {
+       "no": 12,
+       "title": "ハルディン・ホテル",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水"
+      },
+      {
+       "no": 13,
+       "title": "風の分身",
+       "song": "風の分身",
+       "release": "AURORA"
+      },
+      {
+       "no": 14,
+       "title": "フローズン・ビーチ",
+       "song": "フローズン・ビーチ",
+       "release": "時空の水"
+      },
+      {
+       "no": 15,
+       "title": "舵をとれ",
+       "song": "舵をとれ",
+       "release": "AURORA"
+      },
+      {
+       "no": 16,
+       "title": "トビラ島",
+       "song": "トビラ島（パラネシアン・サークル）",
+       "release": "AURORA"
+      },
+      {
+       "no": 17,
+       "title": "嵐の海",
+       "song": "嵐の海",
+       "release": "ヴァーチュアル・ラビット",
+       "encore": true
+      },
+      {
+       "no": 18,
+       "title": "力の唄",
+       "song": "力の唄",
+       "release": "AURORA",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ERROR ENGINE 平沢三幕三時間",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "1994-09-23",
+     "label": "9.23",
+     "venue": "日比谷野外音楽堂",
+     "note": "共演:4-D。第一幕:小西健司とのコラボレーション、第二幕:完全ソロ、第三幕:バンド・ヴァージョン",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "石の庭",
+       "song": "石の庭",
+       "release": "AURORA"
+      },
+      {
+       "no": 2,
+       "title": "FGG",
+       "song": "FGG",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 3,
+       "title": "トビラ島",
+       "song": "トビラ島（パラネシアン・サークル）",
+       "release": "AURORA"
+      },
+      {
+       "no": 4,
+       "title": "フローズン・ビーチ'94",
+       "song": "フローズン・ビーチ",
+       "release": "時空の水"
+      },
+      {
+       "no": 5,
+       "title": "ソーラ・レイ",
+       "song": "ソーラ・レイ",
+       "release": "時空の水"
+      },
+      {
+       "no": 6,
+       "title": "風の分身",
+       "song": "風の分身",
+       "release": "AURORA"
+      },
+      {
+       "no": 7,
+       "title": "力の唄",
+       "song": "力の唄",
+       "release": "AURORA"
+      },
+      {
+       "no": 8,
+       "title": "カムイ・ミンタラ",
+       "song": "カムイ・ミンタラ",
+       "release": "魂のふる里 ESSENCE OF HIRASAWA SOLO WORKS"
+      },
+      {
+       "no": 9,
+       "title": "死のない男",
+       "song": "死のない男",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 10,
+       "title": "金星",
+       "song": "金星",
+       "release": "時空の水"
+      },
+      {
+       "no": 11,
+       "title": "スノーブラインド",
+       "song": "スノーブラインド",
+       "release": "AURORA"
+      },
+      {
+       "no": 12,
+       "title": "広場で",
+       "song": "広場で",
+       "release": "AURORA"
+      },
+      {
+       "no": 13,
+       "title": "LOVE SONG",
+       "song": "LOVE SONG",
+       "release": "AURORA"
+      },
+      {
+       "no": 14,
+       "title": "オーロラ",
+       "song": "オーロラ",
+       "release": "AURORA"
+      },
+      {
+       "no": 15,
+       "title": "舵をとれ",
+       "song": "舵をとれ",
+       "release": "AURORA"
+      },
+      {
+       "no": 16,
+       "title": "嵐の海",
+       "song": "嵐の海",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 17,
+       "title": "夢みる機械",
+       "song": "夢みる機械",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 18,
+       "title": "スケルトン・コースト公園",
+       "song": "スケルトン・コースト公園",
+       "release": "時空の水"
+      },
+      {
+       "no": 19,
+       "title": "バンディリア旅行団",
+       "song": "バンディリア旅行団",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 20,
+       "title": "ヴァーチュアル・ラビット",
+       "song": "ヴァーチュアル・ラビット",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 21,
+       "title": "ハルディン・ホテル",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水"
+      },
+      {
+       "no": 22,
+       "title": "世界タービン",
+       "song": "世界タービン",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 23,
+       "title": "カウボーイとインディアン",
+       "song": "カウボーイとインディアン",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 24,
+       "title": "仕事場はタブー",
+       "song": "仕事場はタブー",
+       "release": "時空の水"
+      },
+      {
+       "no": 25,
+       "title": "山頂晴れて",
+       "song": "山頂晴れて",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 26,
+       "title": "QUIT",
+       "song": "QUIT",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 27,
+       "title": "ROCKET TECH",
+       "song": "ROCKET TECH",
+       "release": "サイエンスの幽霊",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AURORA TOUR 1994 INTERACTIVE LIVE（第1回 オーロラ伝説）",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "1994-03-10",
+     "label": "3.10",
+     "venue": "大阪・メルパルクホール（大阪郵便貯金ホール）",
+     "note": "ゲスト:戸川純",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "フローズン・ビーチ'94",
+       "song": "フローズン・ビーチ",
+       "release": "時空の水"
+      },
+      {
+       "no": 2,
+       "title": "テクノの娘",
+       "song": "テクノの娘",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 3,
+       "title": "風の分身",
+       "song": "風の分身",
+       "release": "AURORA"
+      },
+      {
+       "no": 4,
+       "title": "スノーブラインド",
+       "song": "スノーブラインド",
+       "release": "AURORA"
+      },
+      {
+       "no": 5,
+       "title": "広場で",
+       "song": "広場で",
+       "release": "AURORA"
+      },
+      {
+       "no": 6,
+       "title": "力の唄",
+       "song": "力の唄",
+       "release": "AURORA"
+      },
+      {
+       "no": 7,
+       "title": "LOVE SONG",
+       "song": "LOVE SONG",
+       "release": "AURORA"
+      },
+      {
+       "no": 8,
+       "title": "山頂晴れて",
+       "song": "山頂晴れて",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 9,
+       "title": "カウボーイとインディアン",
+       "song": "カウボーイとインディアン",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 10,
+       "title": "ロケット",
+       "song": "ロケット",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 11,
+       "title": "舵をとれ",
+       "song": "舵をとれ",
+       "release": "AURORA"
+      },
+      {
+       "no": 12,
+       "title": "ヴァーチュアル・ラビット",
+       "song": "ヴァーチュアル・ラビット",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 13,
+       "title": "嵐の海",
+       "song": "嵐の海",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 14,
+       "title": "石の庭",
+       "song": "石の庭",
+       "release": "AURORA"
+      },
+      {
+       "no": 15,
+       "title": "トビラ島",
+       "song": "トビラ島（パラネシアン・サークル）",
+       "release": "AURORA"
+      },
+      {
+       "no": 16,
+       "title": "オーロラ",
+       "song": "オーロラ",
+       "release": "AURORA",
+       "encore": true
+      },
+      {
+       "no": 17,
+       "title": "ハルディン・ホテル",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "1994-03-11",
+     "label": "3.11",
+     "venue": "名古屋ダイアモンドホール",
+     "note": "ゲスト:戸川純",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "フローズン・ビーチ'94",
+       "song": "フローズン・ビーチ",
+       "release": "時空の水"
+      },
+      {
+       "no": 2,
+       "title": "テクノの娘",
+       "song": "テクノの娘",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 3,
+       "title": "風の分身",
+       "song": "風の分身",
+       "release": "AURORA"
+      },
+      {
+       "no": 4,
+       "title": "スノーブラインド",
+       "song": "スノーブラインド",
+       "release": "AURORA"
+      },
+      {
+       "no": 5,
+       "title": "広場で",
+       "song": "広場で",
+       "release": "AURORA"
+      },
+      {
+       "no": 6,
+       "title": "力の唄",
+       "song": "力の唄",
+       "release": "AURORA"
+      },
+      {
+       "no": 7,
+       "title": "LOVE SONG",
+       "song": "LOVE SONG",
+       "release": "AURORA"
+      },
+      {
+       "no": 8,
+       "title": "山頂晴れて",
+       "song": "山頂晴れて",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 9,
+       "title": "カウボーイとインディアン",
+       "song": "カウボーイとインディアン",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 10,
+       "title": "ロケット",
+       "song": "ロケット",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 11,
+       "title": "舵をとれ",
+       "song": "舵をとれ",
+       "release": "AURORA"
+      },
+      {
+       "no": 12,
+       "title": "ヴァーチュアル・ラビット",
+       "song": "ヴァーチュアル・ラビット",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 13,
+       "title": "嵐の海",
+       "song": "嵐の海",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 14,
+       "title": "石の庭",
+       "song": "石の庭",
+       "release": "AURORA"
+      },
+      {
+       "no": 15,
+       "title": "トビラ島",
+       "song": "トビラ島（パラネシアン・サークル）",
+       "release": "AURORA"
+      },
+      {
+       "no": 16,
+       "title": "オーロラ",
+       "song": "オーロラ",
+       "release": "AURORA",
+       "encore": true
+      },
+      {
+       "no": 17,
+       "title": "ハルディン・ホテル",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "1994-03-21",
+     "label": "3.21",
+     "venue": "渋谷公会堂",
+     "note": "ゲスト:戸川純",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "フローズン・ビーチ'94",
+       "song": "フローズン・ビーチ",
+       "release": "時空の水"
+      },
+      {
+       "no": 2,
+       "title": "テクノの娘",
+       "song": "テクノの娘",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 3,
+       "title": "風の分身",
+       "song": "風の分身",
+       "release": "AURORA"
+      },
+      {
+       "no": 4,
+       "title": "スノーブラインド",
+       "song": "スノーブラインド",
+       "release": "AURORA"
+      },
+      {
+       "no": 5,
+       "title": "広場で",
+       "song": "広場で",
+       "release": "AURORA"
+      },
+      {
+       "no": 6,
+       "title": "力の唄",
+       "song": "力の唄",
+       "release": "AURORA"
+      },
+      {
+       "no": 7,
+       "title": "LOVE SONG",
+       "song": "LOVE SONG",
+       "release": "AURORA"
+      },
+      {
+       "no": 8,
+       "title": "山頂晴れて",
+       "song": "山頂晴れて",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 9,
+       "title": "カウボーイとインディアン",
+       "song": "カウボーイとインディアン",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 10,
+       "title": "ロケット",
+       "song": "ロケット",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 11,
+       "title": "舵をとれ",
+       "song": "舵をとれ",
+       "release": "AURORA"
+      },
+      {
+       "no": 12,
+       "title": "ヴァーチュアル・ラビット",
+       "song": "ヴァーチュアル・ラビット",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 13,
+       "title": "嵐の海",
+       "song": "嵐の海",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 14,
+       "title": "石の庭",
+       "song": "石の庭",
+       "release": "AURORA"
+      },
+      {
+       "no": 15,
+       "title": "トビラ島",
+       "song": "トビラ島（パラネシアン・サークル）",
+       "release": "AURORA"
+      },
+      {
+       "no": 16,
+       "title": "オーロラ",
+       "song": "オーロラ",
+       "release": "AURORA",
+       "encore": true
+      },
+      {
+       "no": 17,
+       "title": "ハルディン・ホテル",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水",
+       "encore": true
+      },
+      {
+       "no": 18,
+       "title": "カウボーイとインディアン",
+       "song": "カウボーイとインディアン",
+       "release": "サイエンスの幽霊",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "I3DAYS'93",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "1993-12-15",
+     "label": "12.15",
+     "venue": "渋谷・ON AIR",
+     "note": "",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "ハルディン・ホテル",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水"
+      },
+      {
+       "no": 2,
+       "title": "嵐の海",
+       "song": "嵐の海",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 3,
+       "title": "ロケット",
+       "song": "ロケット",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 4,
+       "title": "ソーラ・レイ",
+       "song": "ソーラ・レイ",
+       "release": "時空の水"
+      },
+      {
+       "no": 5,
+       "title": "夢みる機械",
+       "song": "夢みる機械",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 6,
+       "title": "オーロラ",
+       "song": "オーロラ",
+       "release": "AURORA"
+      },
+      {
+       "no": 7,
+       "title": "死のない男",
+       "song": "死のない男",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 8,
+       "title": "スケルトン・コースト公園",
+       "song": "スケルトン・コースト公園",
+       "release": "時空の水"
+      },
+      {
+       "no": 9,
+       "title": "カムイ・ミンタラ",
+       "song": "カムイ・ミンタラ",
+       "release": "魂のふる里 ESSENCE OF HIRASAWA SOLO WORKS"
+      },
+      {
+       "no": 10,
+       "title": "LOVE SONG",
+       "song": "LOVE SONG",
+       "release": "AURORA"
+      },
+      {
+       "no": 11,
+       "title": "金星",
+       "song": "金星",
+       "release": "時空の水"
+      },
+      {
+       "no": 12,
+       "title": "ヴァーチュアル・ラビット",
+       "song": "ヴァーチュアル・ラビット",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 13,
+       "title": "舵をとれ",
+       "song": "舵をとれ",
+       "release": "AURORA"
+      },
+      {
+       "no": 14,
+       "title": "フローズン・ビーチ",
+       "song": "フローズン・ビーチ",
+       "release": "時空の水"
+      },
+      {
+       "no": 15,
+       "title": "世界タービン",
+       "song": "世界タービン",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 16,
+       "title": "山頂晴れて",
+       "song": "山頂晴れて",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 17,
+       "title": "スノーブラインド",
+       "song": "スノーブラインド",
+       "release": "AURORA"
+      },
+      {
+       "no": 18,
+       "title": "サイボーグ",
+       "song": "サイボーグ",
+       "release": "KARKADOR",
+       "encore": true
+      },
+      {
+       "no": 19,
+       "title": "バンディリア旅行団",
+       "song": "バンディリア旅行団",
+       "release": "ヴァーチュアル・ラビット",
+       "encore": true
+      },
+      {
+       "no": 20,
+       "title": "ハルディン・ホテル",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ERROR OF INFORMATION 待機",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "1993-10-11",
+     "label": "10.11",
+     "venue": "日比谷野外音楽堂",
+     "note": "共演:コP-MODEL,KATANA,4-D,P-MODEL,ザ・グルーヴァーズ,プノンペンモデル,ヒア・イズ・エデン。平沢ソロの演奏曲目",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "Fire Drill（力の唄）",
+       "song": "力の唄",
+       "release": "AURORA"
+      },
+      {
+       "no": 2,
+       "title": "LOVE SONG",
+       "song": "LOVE SONG",
+       "release": "AURORA"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "I3DAYS'92",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "1992-12-31",
+     "label": "12.31",
+     "venue": "渋谷・ON AIR",
+     "note": "",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "FGG",
+       "song": "FGG",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 2,
+       "title": "嵐の海",
+       "song": "嵐の海",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 3,
+       "title": "コヨーテ",
+       "song": "コヨーテ",
+       "release": "時空の水"
+      },
+      {
+       "no": 4,
+       "title": "ハルディン・ホテル",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水"
+      },
+      {
+       "no": 5,
+       "title": "バンディリア旅行団",
+       "song": "バンディリア旅行団",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 6,
+       "title": "仕事場はタブー",
+       "song": "仕事場はタブー",
+       "release": "時空の水"
+      },
+      {
+       "no": 7,
+       "title": "テクノの娘",
+       "song": "テクノの娘",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 8,
+       "title": "死のない男",
+       "song": "死のない男",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 9,
+       "title": "金星",
+       "song": "金星",
+       "release": "時空の水"
+      },
+      {
+       "no": 10,
+       "title": "静かの海",
+       "song": "静かの海",
+       "release": "Virtual Rabbit"
+      },
+      {
+       "no": 11,
+       "title": "魂のふる里",
+       "song": "魂のふる里",
+       "release": "時空の水"
+      },
+      {
+       "no": 12,
+       "title": "スケルトン・コースト公園",
+       "song": "スケルトン・コースト公園",
+       "release": "時空の水"
+      },
+      {
+       "no": 13,
+       "title": "ヴァーチュアル・ラビット",
+       "song": "ヴァーチュアル・ラビット",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 14,
+       "title": "ロケット",
+       "song": "ロケット",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 15,
+       "title": "フローズン・ビーチ",
+       "song": "フローズン・ビーチ",
+       "release": "時空の水"
+      },
+      {
+       "no": 16,
+       "title": "カウボーイとインディアン",
+       "song": "カウボーイとインディアン",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 17,
+       "title": "山頂晴れて",
+       "song": "山頂晴れて",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 18,
+       "title": "フィッシュ・ソング",
+       "song": "フィッシュ・ソング",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 19,
+       "title": "世界タービン",
+       "song": "世界タービン",
+       "release": "サイエンスの幽霊",
+       "encore": true
+      },
+      {
+       "no": 20,
+       "title": "QUIT",
+       "song": "QUIT",
+       "release": "サイエンスの幽霊",
+       "encore": true
+      },
+      {
+       "no": 21,
+       "title": "カムイ・ミンタラ",
+       "song": "カムイ・ミンタラ",
+       "release": "魂のふる里 ESSENCE OF HIRASAWA SOLO WORKS",
+       "encore": true
+      },
+      {
+       "no": 22,
+       "title": "ハルディン・ホテル",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Hi-Res",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "1992-09-23",
+     "label": "9.23",
+     "venue": "渋谷公会堂",
+     "note": "完全ソロ・コンサート（Amiga同期）",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "ハルディン・ホテル",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水"
+      },
+      {
+       "no": 2,
+       "title": "フローズン・ビーチ",
+       "song": "フローズン・ビーチ",
+       "release": "時空の水"
+      },
+      {
+       "no": 3,
+       "title": "ロケット",
+       "song": "ロケット",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 4,
+       "title": "ソーラ・レイ",
+       "song": "ソーラ・レイ",
+       "release": "時空の水"
+      },
+      {
+       "no": 5,
+       "title": "テクノの娘",
+       "song": "テクノの娘",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 6,
+       "title": "死のない男",
+       "song": "死のない男",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 7,
+       "title": "バンディリア旅行団",
+       "song": "バンディリア旅行団",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 8,
+       "title": "フィッシュ・ソング",
+       "song": "フィッシュ・ソング",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 9,
+       "title": "スケルトン・コースト公園",
+       "song": "スケルトン・コースト公園",
+       "release": "時空の水"
+      },
+      {
+       "no": 10,
+       "title": "静かの海",
+       "song": "静かの海",
+       "release": "Virtual Rabbit"
+      },
+      {
+       "no": 11,
+       "title": "金星",
+       "song": "金星",
+       "release": "時空の水"
+      },
+      {
+       "no": 12,
+       "title": "魂のふる里",
+       "song": "魂のふる里",
+       "release": "時空の水"
+      },
+      {
+       "no": 13,
+       "title": "カムイ・ミンタラ",
+       "song": "カムイ・ミンタラ",
+       "release": "魂のふる里 ESSENCE OF HIRASAWA SOLO WORKS"
+      },
+      {
+       "no": 14,
+       "title": "太陽の木",
+       "song": "太陽の木",
+       "release": "Virtual Rabbit"
+      },
+      {
+       "no": 15,
+       "title": "嵐の海",
+       "song": "嵐の海",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 16,
+       "title": "コヨーテ",
+       "song": "コヨーテ",
+       "release": "時空の水"
+      },
+      {
+       "no": 17,
+       "title": "カウボーイとインディアン",
+       "song": "カウボーイとインディアン",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 18,
+       "title": "ヴァーチュアル・ラビット",
+       "song": "ヴァーチュアル・ラビット",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 19,
+       "title": "山頂晴れて",
+       "song": "山頂晴れて",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 20,
+       "title": "QUIT",
+       "song": "QUIT",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 21,
+       "title": "世界タービン",
+       "song": "世界タービン",
+       "release": "サイエンスの幽霊",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "I3DAYS",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "1991-12-05",
+     "label": "12.5",
+     "venue": "渋谷・ON AIR",
+     "note": "ゲスト:戸川純",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "嵐の海",
+       "song": "嵐の海",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 2,
+       "title": "世界タービン",
+       "song": "世界タービン",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 3,
+       "title": "ソーラ・レイ",
+       "song": "ソーラ・レイ",
+       "release": "時空の水"
+      },
+      {
+       "no": 4,
+       "title": "ヴァーチュアル・ラビット",
+       "song": "ヴァーチュアル・ラビット",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 5,
+       "title": "ハルディン・ホテル",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水"
+      },
+      {
+       "no": 6,
+       "title": "スケルトン・コースト公園",
+       "song": "スケルトン・コースト公園",
+       "release": "時空の水"
+      },
+      {
+       "no": 7,
+       "title": "バンディリア旅行団",
+       "song": "バンディリア旅行団",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 8,
+       "title": "QUIT",
+       "song": "QUIT",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 9,
+       "title": "山頂晴れて",
+       "song": "山頂晴れて",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 10,
+       "title": "仕事場はタブー",
+       "song": "仕事場はタブー",
+       "release": "時空の水"
+      },
+      {
+       "no": 11,
+       "title": "ロケット",
+       "song": "ロケット",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 12,
+       "title": "カウボーイとインディアン",
+       "song": "カウボーイとインディアン",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 13,
+       "title": "フローズン・ビーチ",
+       "song": "フローズン・ビーチ",
+       "release": "時空の水"
+      },
+      {
+       "no": 14,
+       "title": "コヨーテ",
+       "song": "コヨーテ",
+       "release": "時空の水",
+       "encore": true
+      },
+      {
+       "no": 15,
+       "title": "フィッシュ・ソング",
+       "song": "フィッシュ・ソング",
+       "release": "サイエンスの幽霊",
+       "encore": true
+      },
+      {
+       "no": 16,
+       "title": "ハルディン・ホテル",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SOFT BALLET meets 平沢進",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "1991-09-30",
+     "label": "9.30",
+     "venue": "新宿・日清パワーステーション",
+     "note": "ソフト・バレエのライヴにゲスト出演。お互いの曲を演奏、ソフト・バレエがアレンジ。TVK『ライブトマト』公録",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "スケルトン・コースト公園",
+       "song": "スケルトン・コースト公園",
+       "release": "時空の水"
+      },
+      {
+       "no": 2,
+       "title": "嵐の海",
+       "song": "嵐の海",
+       "release": "ヴァーチュアル・ラビット"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ヴァーチュアル・ラビット・ツアー",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "1991-06-21",
+     "label": "6.21",
+     "venue": "大阪・クラブクアトロ",
+     "note": "セトリ記録なし（公演の存在のみ確認）",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": []
+    },
+    {
+     "date": "1991-06-22",
+     "label": "6.22",
+     "venue": "名古屋・ボトムライン",
+     "note": "セトリ記録なし（公演の存在のみ確認）",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": []
+    },
+    {
+     "date": "1991-06-25",
+     "label": "6.25",
+     "venue": "渋谷公会堂",
+     "note": "",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "嵐の海",
+       "song": "嵐の海",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 2,
+       "title": "ハルディン・ホテル",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水"
+      },
+      {
+       "no": 3,
+       "title": "我が心の鷲よ 月を奪うな",
+       "song": "我が心の鷲よ［プラネット・イーグル］",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 4,
+       "title": "ソーラ・レイ",
+       "song": "ソーラ・レイ",
+       "release": "時空の水"
+      },
+      {
+       "no": 5,
+       "title": "コヨーテ",
+       "song": "コヨーテ",
+       "release": "時空の水"
+      },
+      {
+       "no": 6,
+       "title": "バンディリア旅行団",
+       "song": "バンディリア旅行団",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 7,
+       "title": "UNDOをどうぞ",
+       "song": "UNDOをどうぞ",
+       "release": "Virtual Rabbit"
+      },
+      {
+       "no": 8,
+       "title": "ヴァーチュアル・ラビット",
+       "song": "ヴァーチュアル・ラビット",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 9,
+       "title": "死のない男",
+       "song": "死のない男",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 10,
+       "title": "フィッシュ・ソング",
+       "song": "フィッシュ・ソング",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 11,
+       "title": "スケルトン・コースト公園",
+       "song": "スケルトン・コースト公園",
+       "release": "時空の水"
+      },
+      {
+       "no": 12,
+       "title": "ロシアン・トビスコープ",
+       "song": "ロシアン・トビスコープ",
+       "release": "Virtual Rabbit"
+      },
+      {
+       "no": 13,
+       "title": "金星",
+       "song": "金星",
+       "release": "時空の水"
+      },
+      {
+       "no": 14,
+       "title": "静かの海",
+       "song": "静かの海",
+       "release": "Virtual Rabbit"
+      },
+      {
+       "no": 15,
+       "title": "ロケット",
+       "song": "ロケット",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 16,
+       "title": "仕事場はタブー",
+       "song": "仕事場はタブー",
+       "release": "時空の水"
+      },
+      {
+       "no": 17,
+       "title": "山頂晴れて",
+       "song": "山頂晴れて",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 18,
+       "title": "世界タービン",
+       "song": "世界タービン",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 19,
+       "title": "カウボーイとインディアン",
+       "song": "カウボーイとインディアン",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 20,
+       "title": "太陽の木",
+       "song": "太陽の木",
+       "release": "Virtual Rabbit"
+      },
+      {
+       "no": 21,
+       "title": "フローズン・ビーチ",
+       "song": "フローズン・ビーチ",
+       "release": "時空の水",
+       "encore": true
+      },
+      {
+       "no": 22,
+       "title": "QUIT",
+       "song": "QUIT",
+       "release": "サイエンスの幽霊",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "世界タービン・ツアー Vol.2",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "1990-12-02",
+     "label": "12.2昼",
+     "venue": "新宿シアター・アプル",
+     "note": "昼公演。セトリ記録なし（公演の存在のみ確認）",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": []
+    },
+    {
+     "date": "1990-12-02",
+     "label": "12.2夜",
+     "venue": "新宿シアター・アプル",
+     "note": "夜公演。ゲスト:戸川純",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "ハルディン・ホテル",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水"
+      },
+      {
+       "no": 2,
+       "title": "世界タービン",
+       "song": "世界タービン",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 3,
+       "title": "ソーラ・レイ",
+       "song": "ソーラ・レイ",
+       "release": "時空の水"
+      },
+      {
+       "no": 4,
+       "title": "コヨーテ",
+       "song": "コヨーテ",
+       "release": "時空の水"
+      },
+      {
+       "no": 5,
+       "title": "デューン",
+       "song": "デューン",
+       "release": "時空の水"
+      },
+      {
+       "no": 6,
+       "title": "夢みる機械",
+       "song": "夢みる機械",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 7,
+       "title": "ロケット",
+       "song": "ロケット",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 8,
+       "title": "仕事場はタブー",
+       "song": "仕事場はタブー",
+       "release": "時空の水"
+      },
+      {
+       "no": 9,
+       "title": "スケルトン・コースト公園",
+       "song": "スケルトン・コースト公園",
+       "release": "時空の水"
+      },
+      {
+       "no": 10,
+       "title": "金星",
+       "song": "金星",
+       "release": "時空の水"
+      },
+      {
+       "no": 11,
+       "title": "魂のふる里",
+       "song": "魂のふる里",
+       "release": "時空の水"
+      },
+      {
+       "no": 12,
+       "title": "フローズン・ビーチ",
+       "song": "フローズン・ビーチ",
+       "release": "時空の水"
+      },
+      {
+       "no": 13,
+       "title": "カウボーイとインディアン",
+       "song": "カウボーイとインディアン",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 14,
+       "title": "サイボーグ",
+       "song": "サイボーグ",
+       "release": "KARKADOR"
+      },
+      {
+       "no": 15,
+       "title": "QUIT",
+       "song": "QUIT",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 16,
+       "title": "OH MAMA!",
+       "song": "OH MAMA!",
+       "release": "ONE PATTERN",
+       "encore": true
+      },
+      {
+       "no": 17,
+       "title": "フィッシュ・ソング",
+       "song": "フィッシュ・ソング",
+       "release": "サイエンスの幽霊",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "1990-12-10",
+     "label": "12.10",
+     "venue": "名古屋・フレックスホール",
+     "note": "セトリ記録なし（公演の存在のみ確認）",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": []
+    },
+    {
+     "date": "1990-12-11",
+     "label": "12.11",
+     "venue": "大阪・MIDシアター",
+     "note": "セトリ記録なし（公演の存在のみ確認）",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": []
+    }
+   ]
+  },
+  {
+   "name": "中日本自動車短期大学学園祭",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "1990-10-21",
+     "label": "10.21",
+     "venue": "中日本自動車短期大学",
+     "note": "学園祭出演。セトリ記録なし（公演の存在のみ確認）",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": []
+    }
+   ]
+  },
+  {
+   "name": "ERROR FORCE",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "1990-09-23",
+     "label": "9.23",
+     "venue": "日比谷野外音楽堂",
+     "note": "平沢進プロデュースのイベント。共演:ヒカシュー,ヒア・イズ・エデン,P-MODEL,戸川純。平沢ソロの演奏曲目",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "ハルディン・ホテル",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水"
+      },
+      {
+       "no": 2,
+       "title": "コヨーテ",
+       "song": "コヨーテ",
+       "release": "時空の水"
+      },
+      {
+       "no": 3,
+       "title": "ソーラ・レイ",
+       "song": "ソーラ・レイ",
+       "release": "時空の水"
+      },
+      {
+       "no": 4,
+       "title": "夢みる機械",
+       "song": "夢みる機械",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 5,
+       "title": "ロケット",
+       "song": "ロケット",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 6,
+       "title": "世界タービン",
+       "song": "世界タービン",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 7,
+       "title": "仕事場はタブー",
+       "song": "仕事場はタブー",
+       "release": "時空の水"
+      },
+      {
+       "no": 8,
+       "title": "カウボーイとインディアン",
+       "song": "カウボーイとインディアン",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 9,
+       "title": "QUIT",
+       "song": "QUIT",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 10,
+       "title": "OH MAMA!",
+       "song": "OH MAMA!",
+       "release": "ONE PATTERN",
+       "encore": true
+      },
+      {
+       "no": 11,
+       "title": "フィッシュ・ソング",
+       "song": "フィッシュ・ソング",
+       "release": "サイエンスの幽霊",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "人間大地・めざめの里 Festival'90",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "1990-07-29",
+     "label": "7.29",
+     "venue": "群馬県吾妻郡・めざめの里",
+     "note": "フェス出演。セトリ記録なし（公演の存在のみ確認）",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": []
+    }
+   ]
+  },
+  {
+   "name": "世界タービン・ツアー",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "1990-07-04",
+     "label": "7.4",
+     "venue": "大阪・MIDシアター",
+     "note": "セトリ記録なし（公演の存在のみ確認）。ゲスト:どくとる梅津（和時/Sax）,戸川純",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": []
+    },
+    {
+     "date": "1990-07-05",
+     "label": "7.5",
+     "venue": "名古屋・クラブクアトロ",
+     "note": "セトリ記録なし（公演の存在のみ確認）",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": []
+    },
+    {
+     "date": "1990-07-11",
+     "label": "7.11",
+     "venue": "渋谷公会堂",
+     "note": "ゲスト:オーケストラル・マヌーヴァース・イン・ザ・ナース。ライブビデオ『error』収録公演",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "FGG",
+       "song": "FGG",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 2,
+       "title": "ハルディン・ホテル",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水"
+      },
+      {
+       "no": 3,
+       "title": "ソーラ・レイ",
+       "song": "ソーラ・レイ",
+       "release": "時空の水"
+      },
+      {
+       "no": 4,
+       "title": "コヨーテ",
+       "song": "コヨーテ",
+       "release": "時空の水"
+      },
+      {
+       "no": 5,
+       "title": "デューン",
+       "song": "デューン",
+       "release": "時空の水"
+      },
+      {
+       "no": 6,
+       "title": "夢みる機械",
+       "song": "夢みる機械",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 7,
+       "title": "仕事場はタブー",
+       "song": "仕事場はタブー",
+       "release": "時空の水"
+      },
+      {
+       "no": 8,
+       "title": "スケルトン・コースト公園",
+       "song": "スケルトン・コースト公園",
+       "release": "時空の水"
+      },
+      {
+       "no": 9,
+       "title": "金星",
+       "song": "金星",
+       "release": "時空の水"
+      },
+      {
+       "no": 10,
+       "title": "世界タービン",
+       "song": "世界タービン",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 11,
+       "title": "カウボーイとインディアン",
+       "song": "カウボーイとインディアン",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 12,
+       "title": "テクノの娘",
+       "song": "テクノの娘",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 13,
+       "title": "フィッシュ・ソング",
+       "song": "フィッシュ・ソング",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 14,
+       "title": "魂のふる里",
+       "song": "魂のふる里",
+       "release": "時空の水"
+      },
+      {
+       "no": 15,
+       "title": "フローズン・ビーチ",
+       "song": "フローズン・ビーチ",
+       "release": "時空の水"
+      },
+      {
+       "no": 16,
+       "title": "アモール・バッファー",
+       "song": "アモール・バッファー",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 17,
+       "title": "ロケット",
+       "song": "ロケット",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 18,
+       "title": "QUIT",
+       "song": "QUIT",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 19,
+       "title": "OH MAMA!",
+       "song": "OH MAMA!",
+       "release": "ONE PATTERN",
+       "encore": true
+      },
+      {
+       "no": 20,
+       "title": "サイボーグ",
+       "song": "サイボーグ",
+       "release": "KARKADOR",
+       "encore": true
+      },
+      {
+       "no": 21,
+       "title": "時空の水",
+       "song": "時空の水",
+       "release": "時空の水",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ライヴ・フォトン",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "1990-05-07",
+     "label": "5.7",
+     "venue": "渋谷・クラブクアトロ",
+     "note": "",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "おやすみDOG",
+       "song": "おやすみDOG",
+       "release": "ONE PATTERN"
+      },
+      {
+       "no": 2,
+       "title": "BOAT",
+       "song": "BOAT",
+       "release": "SCUBA"
+      },
+      {
+       "no": 3,
+       "title": "ソーラ・レイ",
+       "song": "ソーラ・レイ",
+       "release": "時空の水"
+      },
+      {
+       "no": 4,
+       "title": "仕事場はタブー",
+       "song": "仕事場はタブー",
+       "release": "時空の水"
+      },
+      {
+       "no": 5,
+       "title": "熔鉱",
+       "song": "熔鉱",
+       "release": "—（未音源化）"
+      },
+      {
+       "no": 6,
+       "title": "橋の軌跡",
+       "song": "橋の軌跡",
+       "release": "—（未音源化）"
+      },
+      {
+       "no": 7,
+       "title": "ブフォー",
+       "song": "ブフォー",
+       "release": "—（未音源化）"
+      },
+      {
+       "no": 8,
+       "title": "FLOOR",
+       "song": "FLOOR",
+       "release": "ANOTHER GAME"
+      },
+      {
+       "no": 9,
+       "title": "世界タービン",
+       "song": "世界タービン",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 10,
+       "title": "ロケット",
+       "song": "ロケット",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 11,
+       "title": "ハルディン・ホテル",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水"
+      },
+      {
+       "no": 12,
+       "title": "OH MAMA!",
+       "song": "OH MAMA!",
+       "release": "ONE PATTERN"
+      },
+      {
+       "no": 13,
+       "title": "時空の水",
+       "song": "時空の水",
+       "release": "時空の水",
+       "encore": true
+      },
+      {
+       "no": 14,
+       "title": "世界タービン",
+       "song": "世界タービン",
+       "release": "サイエンスの幽霊",
+       "encore": true
+      },
+      {
+       "no": 15,
+       "title": "ロケット",
+       "song": "ロケット",
+       "release": "サイエンスの幽霊",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "1990-05-19",
+     "label": "5.19",
+     "venue": "大阪・国際交流センター",
+     "note": "共演:戸川純バンド、ゲスト:戸川純",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "おやすみDOG",
+       "song": "おやすみDOG",
+       "release": "ONE PATTERN"
+      },
+      {
+       "no": 2,
+       "title": "BOAT",
+       "song": "BOAT",
+       "release": "SCUBA"
+      },
+      {
+       "no": 3,
+       "title": "ソーラ・レイ",
+       "song": "ソーラ・レイ",
+       "release": "時空の水"
+      },
+      {
+       "no": 4,
+       "title": "ハルディン・ホテル",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水"
+      },
+      {
+       "no": 5,
+       "title": "熔鉱",
+       "song": "熔鉱",
+       "release": "—（未音源化）"
+      },
+      {
+       "no": 6,
+       "title": "不幸はいかが?",
+       "song": "不幸はいかが?",
+       "release": "—（未音源化）"
+      },
+      {
+       "no": 7,
+       "title": "FLOOR",
+       "song": "FLOOR",
+       "release": "ANOTHER GAME"
+      },
+      {
+       "no": 8,
+       "title": "仕事場はタブー",
+       "song": "仕事場はタブー",
+       "release": "時空の水"
+      },
+      {
+       "no": 9,
+       "title": "世界タービン",
+       "song": "世界タービン",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 10,
+       "title": "ロケット",
+       "song": "ロケット",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 11,
+       "title": "OH MAMA!",
+       "song": "OH MAMA!",
+       "release": "ONE PATTERN"
+      },
+      {
+       "no": 12,
+       "title": "時空の水",
+       "song": "時空の水",
+       "release": "時空の水",
+       "encore": true
+      },
+      {
+       "no": 13,
+       "title": "吹けば飛ぶよな男だが",
+       "song": "吹けば飛ぶよな男だが",
+       "release": "バージン・ブルース",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "across the forewaters",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "1989-11-05",
+     "label": "11.5",
+     "venue": "江古田・日本大学芸術学部大講堂",
+     "note": "学園祭公演",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "フィッシュ・ソング",
+       "song": "フィッシュ・ソング",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 2,
+       "title": "ハルディン・ホテル",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水"
+      },
+      {
+       "no": 3,
+       "title": "コヨーテ",
+       "song": "コヨーテ",
+       "release": "時空の水"
+      },
+      {
+       "no": 4,
+       "title": "デューン",
+       "song": "デューン",
+       "release": "時空の水"
+      },
+      {
+       "no": 5,
+       "title": "LEAK",
+       "song": "LEAK",
+       "release": "KARKADOR"
+      },
+      {
+       "no": 6,
+       "title": "仕事場はタブー",
+       "song": "仕事場はタブー",
+       "release": "時空の水"
+      },
+      {
+       "no": 7,
+       "title": "魂のふる里",
+       "song": "魂のふる里",
+       "release": "時空の水"
+      },
+      {
+       "no": 8,
+       "title": "金星",
+       "song": "金星",
+       "release": "時空の水"
+      },
+      {
+       "no": 9,
+       "title": "フローズン・ビーチ",
+       "song": "フローズン・ビーチ",
+       "release": "時空の水"
+      },
+      {
+       "no": 10,
+       "title": "ソーラ・レイ",
+       "song": "ソーラ・レイ",
+       "release": "時空の水"
+      },
+      {
+       "no": 11,
+       "title": "サイボーグ",
+       "song": "サイボーグ",
+       "release": "KARKADOR"
+      },
+      {
+       "no": 12,
+       "title": "スケルトン・コースト公園",
+       "song": "スケルトン・コースト公園",
+       "release": "時空の水"
+      },
+      {
+       "no": 13,
+       "title": "Perspective II",
+       "song": "PERSPECTIVE II",
+       "release": "Perspective",
+       "encore": true
+      },
+      {
+       "no": 14,
+       "title": "Zebra",
+       "song": "Zebra",
+       "release": "ONE PATTERN",
+       "encore": true
+      },
+      {
+       "no": 15,
+       "title": "時空の水",
+       "song": "時空の水",
+       "release": "時空の水",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "第2回“時空の水”ツアー",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "1989-09-03",
+     "label": "9.3",
+     "venue": "渋谷・クラブクアトロ",
+     "note": "",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "フィッシュ・ソング",
+       "song": "フィッシュ・ソング",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 2,
+       "title": "ハルディン・ホテル",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水"
+      },
+      {
+       "no": 3,
+       "title": "LEAK",
+       "song": "LEAK",
+       "release": "KARKADOR"
+      },
+      {
+       "no": 4,
+       "title": "仕事場はタブー",
+       "song": "仕事場はタブー",
+       "release": "時空の水"
+      },
+      {
+       "no": 5,
+       "title": "ソーラ・レイ",
+       "song": "ソーラ・レイ",
+       "release": "時空の水"
+      },
+      {
+       "no": 6,
+       "title": "金星",
+       "song": "金星",
+       "release": "時空の水"
+      },
+      {
+       "no": 7,
+       "title": "魂のふる里",
+       "song": "魂のふる里",
+       "release": "時空の水"
+      },
+      {
+       "no": 8,
+       "title": "デューン",
+       "song": "デューン",
+       "release": "時空の水"
+      },
+      {
+       "no": 9,
+       "title": "フ・ル・ヘッ・ヘッ・ヘッ",
+       "song": "フ・ル・ヘッ・ヘッ・ヘッ",
+       "release": "ANOTHER GAME"
+      },
+      {
+       "no": 10,
+       "title": "コヨーテ",
+       "song": "コヨーテ",
+       "release": "時空の水"
+      },
+      {
+       "no": 11,
+       "title": "フローズン・ビーチ",
+       "song": "フローズン・ビーチ",
+       "release": "時空の水"
+      },
+      {
+       "no": 12,
+       "title": "PERSPECTIVE II",
+       "song": "PERSPECTIVE II",
+       "release": "Perspective"
+      },
+      {
+       "no": 13,
+       "title": "スケルトン・コースト公園",
+       "song": "スケルトン・コースト公園",
+       "release": "時空の水"
+      },
+      {
+       "no": 14,
+       "title": "サイボーグ",
+       "song": "サイボーグ",
+       "release": "KARKADOR",
+       "encore": true
+      },
+      {
+       "no": 15,
+       "title": "Zebra",
+       "song": "Zebra",
+       "release": "ONE PATTERN",
+       "encore": true
+      },
+      {
+       "no": 16,
+       "title": "時空の水",
+       "song": "時空の水",
+       "release": "時空の水",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "1989-09-08",
+     "label": "9.8",
+     "venue": "品川・寺田F号倉庫",
+     "note": "共演:ソフト・バレエ",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "スケルトン・コースト公園",
+       "song": "スケルトン・コースト公園",
+       "release": "時空の水"
+      },
+      {
+       "no": 2,
+       "title": "ハルディン・ホテル",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水"
+      },
+      {
+       "no": 3,
+       "title": "仕事場はタブー",
+       "song": "仕事場はタブー",
+       "release": "時空の水"
+      },
+      {
+       "no": 4,
+       "title": "デューン",
+       "song": "デューン",
+       "release": "時空の水"
+      },
+      {
+       "no": 5,
+       "title": "魂のふる里",
+       "song": "魂のふる里",
+       "release": "時空の水"
+      },
+      {
+       "no": 6,
+       "title": "フローズン・ビーチ",
+       "song": "フローズン・ビーチ",
+       "release": "時空の水"
+      },
+      {
+       "no": 7,
+       "title": "ソーラ・レイ",
+       "song": "ソーラ・レイ",
+       "release": "時空の水"
+      },
+      {
+       "no": 8,
+       "title": "サイボーグ",
+       "song": "サイボーグ",
+       "release": "KARKADOR"
+      }
+     ]
+    },
+    {
+     "date": "1989-09-19",
+     "label": "9.19",
+     "venue": "博多・Be-1",
+     "note": "セトリ記録なし（公演の存在のみ確認）",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": []
+    },
+    {
+     "date": "1989-09-20",
+     "label": "9.20",
+     "venue": "広島・ウディストリート",
+     "note": "セトリ記録なし（公演の存在のみ確認）",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": []
+    },
+    {
+     "date": "1989-09-22",
+     "label": "9.22",
+     "venue": "大阪・ミューズホール",
+     "note": "セトリ記録なし（公演の存在のみ確認）",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": []
+    },
+    {
+     "date": "1989-09-24",
+     "label": "9.24",
+     "venue": "名古屋・クラブクアトロ",
+     "note": "セトリ記録なし（公演の存在のみ確認）",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": []
+    },
+    {
+     "date": "1989-09-28",
+     "label": "9.28",
+     "venue": "インクスティック芝浦ファクトリィ",
+     "note": "共演:橋本一子。橋本一子とはギター+ピアノでお互いの曲を1曲ずつ共演、平沢の曲は「時空の水」（曲目表への包含は不明）",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "スケルトン・コースト公園",
+       "song": "スケルトン・コースト公園",
+       "release": "時空の水"
+      },
+      {
+       "no": 2,
+       "title": "ハルディン・ホテル",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水"
+      },
+      {
+       "no": 3,
+       "title": "カルカドル",
+       "song": "カルカドル",
+       "release": "KARKADOR"
+      },
+      {
+       "no": 4,
+       "title": "デューン",
+       "song": "デューン",
+       "release": "時空の水"
+      },
+      {
+       "no": 5,
+       "title": "コヨーテ",
+       "song": "コヨーテ",
+       "release": "時空の水"
+      },
+      {
+       "no": 6,
+       "title": "仕事場はタブー",
+       "song": "仕事場はタブー",
+       "release": "時空の水"
+      },
+      {
+       "no": 7,
+       "title": "ソーラ・レイ",
+       "song": "ソーラ・レイ",
+       "release": "時空の水"
+      },
+      {
+       "no": 8,
+       "title": "魂のふる里",
+       "song": "魂のふる里",
+       "release": "時空の水"
+      },
+      {
+       "no": 9,
+       "title": "金星",
+       "song": "金星",
+       "release": "時空の水"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "人間大地・めざめの里 Festival'89",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "1989-07-30",
+     "label": "7.30",
+     "venue": "群馬県吾妻郡・めざめの里",
+     "note": "フェス出演。この日のみ平沢進＋秋元一秀（B）",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "魂のふる里",
+       "song": "魂のふる里",
+       "release": "時空の水"
+      },
+      {
+       "no": 2,
+       "title": "フィッシュ・ソング",
+       "song": "フィッシュ・ソング",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 3,
+       "title": "金星",
+       "song": "金星",
+       "release": "時空の水"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "第1回“時空の水”ツアー",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "1989-07-04",
+     "label": "7.4",
+     "venue": "博多・Be-1",
+     "note": "セトリ記録なし（公演の存在のみ確認）",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": []
+    },
+    {
+     "date": "1989-07-05",
+     "label": "7.5",
+     "venue": "広島・ウディストリート",
+     "note": "セトリ記録なし（公演の存在のみ確認）",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": []
+    },
+    {
+     "date": "1989-07-07",
+     "label": "7.7",
+     "venue": "大阪・ミューズホール",
+     "note": "セトリ記録なし（公演の存在のみ確認）",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": []
+    },
+    {
+     "date": "1989-07-08",
+     "label": "7.8",
+     "venue": "名古屋・E.L.L.",
+     "note": "セトリ記録なし（公演の存在のみ確認）",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": []
+    },
+    {
+     "date": "1989-07-14",
+     "label": "7.14",
+     "venue": "渋谷・クラブクアトロ",
+     "note": "",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "ハルディン・ホテル",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水"
+      },
+      {
+       "no": 2,
+       "title": "コヨーテ",
+       "song": "コヨーテ",
+       "release": "時空の水"
+      },
+      {
+       "no": 3,
+       "title": "ソーラ・レイ",
+       "song": "ソーラ・レイ",
+       "release": "時空の水"
+      },
+      {
+       "no": 4,
+       "title": "デューン",
+       "song": "デューン",
+       "release": "時空の水"
+      },
+      {
+       "no": 5,
+       "title": "仕事場はタブー",
+       "song": "仕事場はタブー",
+       "release": "時空の水"
+      },
+      {
+       "no": 6,
+       "title": "LEAK",
+       "song": "LEAK",
+       "release": "KARKADOR"
+      },
+      {
+       "no": 7,
+       "title": "魂のふる里",
+       "song": "魂のふる里",
+       "release": "時空の水"
+      },
+      {
+       "no": 8,
+       "title": "フローズン・ビーチ",
+       "song": "フローズン・ビーチ",
+       "release": "時空の水"
+      },
+      {
+       "no": 9,
+       "title": "Zebra",
+       "song": "Zebra",
+       "release": "ONE PATTERN"
+      },
+      {
+       "no": 10,
+       "title": "スケルトン・コースト公園",
+       "song": "スケルトン・コースト公園",
+       "release": "時空の水"
+      },
+      {
+       "no": 11,
+       "title": "サイボーグ",
+       "song": "サイボーグ",
+       "release": "KARKADOR"
+      },
+      {
+       "no": 12,
+       "title": "金星",
+       "song": "金星",
+       "release": "時空の水",
+       "encore": true
+      },
+      {
+       "no": 13,
+       "title": "ハルディン・ホテル",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水",
+       "encore": true
+      }
+     ]
+    }
+   ]
   }
  ],
  "songs": {
@@ -9574,8 +15031,208 @@
    "year": 1989
   },
   "GOES ON GHOST": {
-   "album": "突弦変異",
-   "year": 2010
+   "album": "ANOTHER GAME",
+   "year": 1984
+  },
+  "BOAT": {
+   "album": "SCUBA",
+   "year": 1984
+  },
+  "Colony": {
+   "album": "Sim City",
+   "year": 1995
+  },
+  "Day Scanner": {
+   "album": "SIREN",
+   "year": 1996
+  },
+  "Echoes": {
+   "album": "Sim City",
+   "year": 1995
+  },
+  "FLOOR": {
+   "album": "ANOTHER GAME",
+   "year": 1984
+  },
+  "GHOST BRIDGE": {
+   "album": "救済の技法",
+   "year": 1998
+  },
+  "HALO": {
+   "album": "BLUE LIMBO",
+   "year": 2003
+  },
+  "Holy Delay": {
+   "album": "SIREN",
+   "year": 1996
+  },
+  "INDRA": {
+   "album": "ベルセルク 千年帝国の鷹篇 喪失花の章 ORIGINAL GAME SOUNDTRACK",
+   "year": 1999
+  },
+  "INTERSTELLA": {
+   "album": "—（未音源化）",
+   "year": null
+  },
+  "LIMBO-54": {
+   "album": "BLUE LIMBO",
+   "year": 2003
+  },
+  "LOVE SONG": {
+   "album": "AURORA",
+   "year": 1994
+  },
+  "Mermaid Song": {
+   "album": "SIREN",
+   "year": 1996
+  },
+  "Moon Plant-I": {
+   "album": "音楽産業廃棄物〜P-MODEL OR DIE",
+   "year": 1999
+  },
+  "On Line Malaysia": {
+   "album": "SIREN",
+   "year": 1996
+  },
+  "PERSPECTIVE II": {
+   "album": "Perspective",
+   "year": 1982
+  },
+  "ROCKET TECH": {
+   "album": "サイエンスの幽霊",
+   "year": 1990
+  },
+  "Recall": {
+   "album": "Sim City",
+   "year": 1995
+  },
+  "UNDOをどうぞ": {
+   "album": "Virtual Rabbit",
+   "year": 1991
+  },
+  "installworld": {
+   "album": "—（未音源化）",
+   "year": null
+  },
+  "アモール・バッファー": {
+   "album": "サイエンスの幽霊",
+   "year": 1990
+  },
+  "アルベド（白化）": {
+   "album": "賢者のプロペラ",
+   "year": 2000
+  },
+  "カウボーイとインディアン": {
+   "album": "サイエンスの幽霊",
+   "year": 1990
+  },
+  "カムイ・ミンタラ": {
+   "album": "魂のふる里 ESSENCE OF HIRASAWA SOLO WORKS",
+   "year": 1992
+  },
+  "サトワン暦8888": {
+   "album": "ナノ重複記念曲集",
+   "year": 2003
+  },
+  "スケルトン・コースト公園": {
+   "album": "時空の水",
+   "year": 1989
+  },
+  "ツオルコフスキー・クレーターの無口な門": {
+   "album": "BLUE LIMBO",
+   "year": 2003
+  },
+  "テクノの娘": {
+   "album": "サイエンスの幽霊",
+   "year": 1990
+  },
+  "ニグレド（黒化）": {
+   "album": "賢者のプロペラ",
+   "year": 2000
+  },
+  "ブフォー": {
+   "album": "—（未音源化）",
+   "year": null
+  },
+  "ロシアン・トビスコープ": {
+   "album": "Virtual Rabbit",
+   "year": 1991
+  },
+  "不幸はいかが?": {
+   "album": "—（未音源化）",
+   "year": null
+  },
+  "円積法": {
+   "album": "賢者のプロペラ",
+   "year": 2000
+  },
+  "力の唄": {
+   "album": "AURORA",
+   "year": 1994
+  },
+  "吹けば飛ぶよな男だが": {
+   "album": "バージン・ブルース",
+   "year": 1990
+  },
+  "太陽の木": {
+   "album": "Virtual Rabbit",
+   "year": 1991
+  },
+  "星を知る者": {
+   "album": "配信「Hirasawa Energy Works」",
+   "year": 2001
+  },
+  "時空の水": {
+   "album": "時空の水",
+   "year": 1989
+  },
+  "月の影": {
+   "album": "Sim City",
+   "year": 1995
+  },
+  "橋の軌跡": {
+   "album": "—（未音源化）",
+   "year": null
+  },
+  "熔鉱": {
+   "album": "—（未音源化）",
+   "year": null
+  },
+  "石の庭": {
+   "album": "AURORA",
+   "year": 1994
+  },
+  "静かの海": {
+   "album": "Virtual Rabbit",
+   "year": 1991
+  },
+  "風の分身": {
+   "album": "AURORA",
+   "year": 1994
+  },
+  "魂のふる里": {
+   "album": "時空の水",
+   "year": 1989
+  },
+  "MOON TIME": {
+   "album": "救済の技法",
+   "year": 1998
+  },
+  "我が心の鷲よ［プラネット・イーグル］": {
+   "album": "ヴァーチュアル・ラビット",
+   "year": 1991
+  },
+  "カルカドル": {
+   "album": "KARKADOR",
+   "year": 1985
+  },
+  "賢者のプロペラ-2": {
+   "album": "賢者のプロペラ",
+   "year": 2000
+  },
+  "フィッシュ・ソング": {
+   "album": "サイエンスの幽霊",
+   "year": 1990
   }
  }
 }
