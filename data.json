@@ -6297,6 +6297,2471 @@
      ]
     }
    ]
+  },
+  {
+   "name": "PHONON2555",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "2012-06-06",
+     "label": "6.6",
+     "venue": "五反田ゆうぽうとホール",
+     "note": "ゲスト: 荒木康弘（ティンパニ）、PEVO1号（ギター）。華の影は発売前『現象の花の秘密』の暫定版披露",
+     "source": "https://ja.wikipedia.org/wiki/PHONON2555",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "ハルディン・ホテル",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水"
+      },
+      {
+       "no": 2,
+       "title": "舵をとれ",
+       "song": "舵をとれ",
+       "release": "AURORA"
+      },
+      {
+       "no": 3,
+       "title": "サイボーグ",
+       "song": "サイボーグ",
+       "release": "KARKADOR"
+      },
+      {
+       "no": 4,
+       "title": "デューン",
+       "song": "デューン",
+       "release": "時空の水"
+      },
+      {
+       "no": 5,
+       "title": "作業（愚者の薔薇園）",
+       "song": "OPUS",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 6,
+       "title": "サイレン*Siren*",
+       "song": "サイレン *Siren*",
+       "release": "SIREN"
+      },
+      {
+       "no": 7,
+       "title": "仕事場はタブー",
+       "song": "仕事場はタブー",
+       "release": "時空の水"
+      },
+      {
+       "no": 8,
+       "title": "万象の奇夜",
+       "song": "万象の奇夜",
+       "release": "救済の技法"
+      },
+      {
+       "no": 9,
+       "title": "白虎",
+       "song": "白虎",
+       "release": "白虎野"
+      },
+      {
+       "no": 10,
+       "title": "人体夜行",
+       "song": "人体夜行",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 11,
+       "title": "生まれなかった都市",
+       "song": "生まれなかった都市",
+       "release": "白虎野"
+      },
+      {
+       "no": 12,
+       "title": "華の影",
+       "song": "華の影",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 13,
+       "title": "ルベド（赤化）",
+       "song": "ルベド（赤化）",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 14,
+       "title": "確率の丘",
+       "song": "確率の丘",
+       "release": "白虎野"
+      },
+      {
+       "no": 15,
+       "title": "庭師KING",
+       "song": "庭師KING",
+       "release": "救済の技法"
+      },
+      {
+       "no": 16,
+       "title": "Lotus",
+       "song": "Lotus",
+       "release": "Sim City"
+      },
+      {
+       "no": 17,
+       "title": "Aria",
+       "song": "Aria",
+       "release": "シングル『Aria』"
+      },
+      {
+       "no": 18,
+       "title": "TOWN-0 PHASE-5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法"
+      },
+      {
+       "no": 19,
+       "title": "聖馬蹄形惑星の大詐欺師",
+       "song": "聖馬蹄形惑星の大詐欺師",
+       "release": "点呼する惑星",
+       "encore": true
+      },
+      {
+       "no": 20,
+       "title": "夢みる機械",
+       "song": "夢みる機械",
+       "release": "サイエンスの幽霊",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2012-06-07",
+     "label": "6.7",
+     "venue": "五反田ゆうぽうとホール",
+     "note": "ゲスト: 荒木康弘（ティンパニ）、PEVO1号（ギター）。脳動説は発売前『現象の花の秘密』の暫定版披露",
+     "source": "https://ja.wikipedia.org/wiki/PHONON2555",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "ハルディン・ホテル",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水"
+      },
+      {
+       "no": 2,
+       "title": "サイボーグ",
+       "song": "サイボーグ",
+       "release": "KARKADOR"
+      },
+      {
+       "no": 3,
+       "title": "作業（愚者の薔薇園）",
+       "song": "OPUS",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 4,
+       "title": "仕事場はタブー",
+       "song": "仕事場はタブー",
+       "release": "時空の水"
+      },
+      {
+       "no": 5,
+       "title": "ルベド（赤化）",
+       "song": "ルベド（赤化）",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 6,
+       "title": "デューン",
+       "song": "デューン",
+       "release": "時空の水"
+      },
+      {
+       "no": 7,
+       "title": "サイレン*Siren*",
+       "song": "サイレン *Siren*",
+       "release": "SIREN"
+      },
+      {
+       "no": 8,
+       "title": "人体夜行",
+       "song": "人体夜行",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 9,
+       "title": "万象の奇夜",
+       "song": "万象の奇夜",
+       "release": "救済の技法"
+      },
+      {
+       "no": 10,
+       "title": "サトワン暦 8869年",
+       "song": "サトワン暦 8869年",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 11,
+       "title": "生まれなかった都市",
+       "song": "生まれなかった都市",
+       "release": "白虎野"
+      },
+      {
+       "no": 12,
+       "title": "確率の丘",
+       "song": "確率の丘",
+       "release": "白虎野"
+      },
+      {
+       "no": 13,
+       "title": "脳動説",
+       "song": "脳動説",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 14,
+       "title": "庭師KING",
+       "song": "庭師KING",
+       "release": "救済の技法"
+      },
+      {
+       "no": 15,
+       "title": "Aria",
+       "song": "Aria",
+       "release": "シングル『Aria』"
+      },
+      {
+       "no": 16,
+       "title": "Lotus",
+       "song": "Lotus",
+       "release": "Sim City"
+      },
+      {
+       "no": 17,
+       "title": "TOWN-0 PHASE-5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法"
+      },
+      {
+       "no": 18,
+       "title": "舵をとれ",
+       "song": "舵をとれ",
+       "release": "AURORA"
+      },
+      {
+       "no": 19,
+       "title": "聖馬蹄形惑星の大詐欺師",
+       "song": "聖馬蹄形惑星の大詐欺師",
+       "release": "点呼する惑星",
+       "encore": true
+      },
+      {
+       "no": 20,
+       "title": "夢みる機械",
+       "song": "夢みる機械",
+       "release": "サイエンスの幽霊",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2012-06-08",
+     "label": "6.8",
+     "venue": "五反田ゆうぽうとホール",
+     "note": "ゲスト: 荒木康弘（ティンパニ）、PEVO1号（ギター）。空転Gは発売前『現象の花の秘密』の暫定版披露",
+     "source": "https://ja.wikipedia.org/wiki/PHONON2555",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "ハルディン・ホテル",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水"
+      },
+      {
+       "no": 2,
+       "title": "TOWN-0 PHASE-5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法"
+      },
+      {
+       "no": 3,
+       "title": "サイボーグ",
+       "song": "サイボーグ",
+       "release": "KARKADOR"
+      },
+      {
+       "no": 4,
+       "title": "作業（愚者の薔薇園）",
+       "song": "OPUS",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 5,
+       "title": "サイレン*Siren*",
+       "song": "サイレン *Siren*",
+       "release": "SIREN"
+      },
+      {
+       "no": 6,
+       "title": "仕事場はタブー",
+       "song": "仕事場はタブー",
+       "release": "時空の水"
+      },
+      {
+       "no": 7,
+       "title": "デューン",
+       "song": "デューン",
+       "release": "時空の水"
+      },
+      {
+       "no": 8,
+       "title": "万象の奇夜",
+       "song": "万象の奇夜",
+       "release": "救済の技法"
+      },
+      {
+       "no": 9,
+       "title": "水脈",
+       "song": "水脈",
+       "release": "白虎野"
+      },
+      {
+       "no": 10,
+       "title": "生まれなかった都市",
+       "song": "生まれなかった都市",
+       "release": "白虎野"
+      },
+      {
+       "no": 11,
+       "title": "人体夜行",
+       "song": "人体夜行",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 12,
+       "title": "空転G",
+       "song": "空転G",
+       "release": "現象の花の秘密"
+      },
+      {
+       "no": 13,
+       "title": "ルベド（赤化）",
+       "song": "ルベド（赤化）",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 14,
+       "title": "確率の丘",
+       "song": "確率の丘",
+       "release": "白虎野"
+      },
+      {
+       "no": 15,
+       "title": "Lotus",
+       "song": "Lotus",
+       "release": "Sim City"
+      },
+      {
+       "no": 16,
+       "title": "庭師KING",
+       "song": "庭師KING",
+       "release": "救済の技法"
+      },
+      {
+       "no": 17,
+       "title": "舵をとれ",
+       "song": "舵をとれ",
+       "release": "AURORA"
+      },
+      {
+       "no": 18,
+       "title": "Aria",
+       "song": "Aria",
+       "release": "シングル『Aria』"
+      },
+      {
+       "no": 19,
+       "title": "聖馬蹄形惑星の大詐欺師",
+       "song": "聖馬蹄形惑星の大詐欺師",
+       "release": "点呼する惑星",
+       "encore": true
+      },
+      {
+       "no": 20,
+       "title": "夢みる機械",
+       "song": "夢みる機械",
+       "release": "サイエンスの幽霊",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "東京異次弦空洞",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "2011-01-13",
+     "label": "1.13",
+     "venue": "SHIBUYA-AX",
+     "note": "「凝集する過去 還弦主義8760時間」フィナーレ。突弦変異・変弦自在収録曲中心（還弦ver.）。ゲスト: Neng、Rang（パフォーマンス）。出典Wikipediaの1/13表記「Ghoes on Ghost」は誤記とみてGoes on Ghostに修正",
+     "source": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E7%95%B0%E6%AC%A1%E5%BC%A6%E7%A9%BA%E6%B4%9E",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "アート・ブラインド",
+       "song": "アート・ブラインド",
+       "release": "IN A MODEL ROOM",
+       "album": "突弦変異",
+       "year": 2010
+      },
+      {
+       "no": 2,
+       "title": "DUSToidよ歩行は快適か？",
+       "song": "DUSToidよ歩行は快適か？",
+       "release": "音楽産業廃棄物〜P-MODEL OR DIE",
+       "album": "突弦変異",
+       "year": 2010
+      },
+      {
+       "no": 3,
+       "title": "ミサイル",
+       "song": "ミサイル",
+       "release": "ランドセル",
+       "album": "突弦変異",
+       "year": 2010
+      },
+      {
+       "no": 4,
+       "title": "Solid Air",
+       "song": "Solid Air",
+       "release": "Perspective",
+       "album": "突弦変異",
+       "year": 2010
+      },
+      {
+       "no": 5,
+       "title": "環太平洋擬装網",
+       "song": "環太平洋擬装網",
+       "release": "Sim City",
+       "album": "変弦自在",
+       "year": 2010
+      },
+      {
+       "no": 6,
+       "title": "CHEVRON",
+       "song": "CHEVRON",
+       "release": "big body",
+       "album": "突弦変異",
+       "year": 2010
+      },
+      {
+       "no": 7,
+       "title": "サイレン *Siren*",
+       "song": "サイレン *Siren*",
+       "release": "SIREN",
+       "album": "変弦自在",
+       "year": 2010
+      },
+      {
+       "no": 8,
+       "title": "Goes on Ghost",
+       "song": "GOES ON GHOST",
+       "release": "突弦変異",
+       "album": "突弦変異",
+       "year": 2010
+      },
+      {
+       "no": 9,
+       "title": "金星",
+       "song": "金星",
+       "release": "時空の水",
+       "album": "変弦自在",
+       "year": 2010
+      },
+      {
+       "no": 10,
+       "title": "夢みる機械",
+       "song": "夢みる機械",
+       "release": "サイエンスの幽霊",
+       "album": "変弦自在",
+       "year": 2010
+      },
+      {
+       "no": 11,
+       "title": "バンディリア旅行団",
+       "song": "バンディリア旅行団",
+       "release": "ヴァーチュアル・ラビット",
+       "album": "変弦自在",
+       "year": 2010
+      },
+      {
+       "no": 12,
+       "title": "LEAK",
+       "song": "LEAK",
+       "release": "KARKADOR",
+       "album": "突弦変異",
+       "year": 2010
+      },
+      {
+       "no": 13,
+       "title": "ASHURA CLOCK",
+       "song": "ASHURA CLOCK",
+       "release": "電子悲劇/〜ENOLA",
+       "album": "突弦変異",
+       "year": 2010
+      },
+      {
+       "no": 14,
+       "title": "MOTHER",
+       "song": "MOTHER",
+       "release": "救済の技法",
+       "album": "変弦自在",
+       "year": 2010
+      },
+      {
+       "no": 15,
+       "title": "Another Day",
+       "song": "Another Day",
+       "release": "ONE PATTERN",
+       "album": "突弦変異",
+       "year": 2010
+      },
+      {
+       "no": 16,
+       "title": "トビラ島 (パラネシアン・サークル)",
+       "song": "トビラ島（パラネシアン・サークル）",
+       "release": "AURORA",
+       "album": "変弦自在",
+       "year": 2010
+      },
+      {
+       "no": 17,
+       "title": "WIRE SELF",
+       "song": "WIRE SELF",
+       "release": "P-MODEL",
+       "encore": true,
+       "album": "突弦変異",
+       "year": 2010
+      },
+      {
+       "no": 18,
+       "title": "ルクトゥン or DIE",
+       "song": "ルクトゥン OR DIE",
+       "release": "配信「Ruktun or Die」",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2011-01-14",
+     "label": "1.14",
+     "venue": "SHIBUYA-AX",
+     "note": "「凝集する過去 還弦主義8760時間」フィナーレ。突弦変異・変弦自在収録曲中心（還弦ver.）。ゲスト: Neng、Rang（パフォーマンス）。DVD収録日",
+     "source": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E7%95%B0%E6%AC%A1%E5%BC%A6%E7%A9%BA%E6%B4%9E",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "アート・ブラインド",
+       "song": "アート・ブラインド",
+       "release": "IN A MODEL ROOM",
+       "album": "突弦変異",
+       "year": 2010
+      },
+      {
+       "no": 2,
+       "title": "DUSToidよ歩行は快適か？",
+       "song": "DUSToidよ歩行は快適か？",
+       "release": "音楽産業廃棄物〜P-MODEL OR DIE",
+       "album": "突弦変異",
+       "year": 2010
+      },
+      {
+       "no": 3,
+       "title": "CHEVRON",
+       "song": "CHEVRON",
+       "release": "big body",
+       "album": "突弦変異",
+       "year": 2010
+      },
+      {
+       "no": 4,
+       "title": "MOTHER",
+       "song": "MOTHER",
+       "release": "救済の技法",
+       "album": "変弦自在",
+       "year": 2010
+      },
+      {
+       "no": 5,
+       "title": "ANOTHER DAY",
+       "song": "Another Day",
+       "release": "ONE PATTERN",
+       "album": "突弦変異",
+       "year": 2010
+      },
+      {
+       "no": 6,
+       "title": "ミサイル",
+       "song": "ミサイル",
+       "release": "ランドセル",
+       "album": "突弦変異",
+       "year": 2010
+      },
+      {
+       "no": 7,
+       "title": "サイレン *Siren*",
+       "song": "サイレン *Siren*",
+       "release": "SIREN",
+       "album": "変弦自在",
+       "year": 2010
+      },
+      {
+       "no": 8,
+       "title": "金星",
+       "song": "金星",
+       "release": "時空の水",
+       "album": "変弦自在",
+       "year": 2010
+      },
+      {
+       "no": 9,
+       "title": "Goes on Ghost",
+       "song": "GOES ON GHOST",
+       "release": "突弦変異",
+       "album": "突弦変異",
+       "year": 2010
+      },
+      {
+       "no": 10,
+       "title": "夢みる機械",
+       "song": "夢みる機械",
+       "release": "サイエンスの幽霊",
+       "album": "変弦自在",
+       "year": 2010
+      },
+      {
+       "no": 11,
+       "title": "バンディリア旅行団",
+       "song": "バンディリア旅行団",
+       "release": "ヴァーチュアル・ラビット",
+       "album": "変弦自在",
+       "year": 2010
+      },
+      {
+       "no": 12,
+       "title": "LEAK",
+       "song": "LEAK",
+       "release": "KARKADOR",
+       "album": "突弦変異",
+       "year": 2010
+      },
+      {
+       "no": 13,
+       "title": "Solid Air",
+       "song": "Solid Air",
+       "release": "Perspective",
+       "album": "突弦変異",
+       "year": 2010
+      },
+      {
+       "no": 14,
+       "title": "ASHURA CLOCK",
+       "song": "ASHURA CLOCK",
+       "release": "電子悲劇/〜ENOLA",
+       "album": "突弦変異",
+       "year": 2010
+      },
+      {
+       "no": 15,
+       "title": "環太平洋擬装網",
+       "song": "環太平洋擬装網",
+       "release": "Sim City",
+       "album": "変弦自在",
+       "year": 2010
+      },
+      {
+       "no": 16,
+       "title": "トビラ島 (パラネシアン・サークル)",
+       "song": "トビラ島（パラネシアン・サークル）",
+       "release": "AURORA",
+       "album": "変弦自在",
+       "year": 2010
+      },
+      {
+       "no": 17,
+       "title": "WIRE SELF",
+       "song": "WIRE SELF",
+       "release": "P-MODEL",
+       "encore": true,
+       "album": "突弦変異",
+       "year": 2010
+      },
+      {
+       "no": 18,
+       "title": "ルクトゥン or DIE",
+       "song": "ルクトゥン OR DIE",
+       "release": "配信「Ruktun or Die」",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "点呼する惑星",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "2009-04-16",
+     "label": "4.16",
+     "venue": "江戸川区総合文化センター 大ホール",
+     "note": "INTERACTIVE LIVE SHOW 2009。冒頭Hard LandingはDVD（4.18収録）より推定で補完。アンコールはI Will Survive〜Nurse Cafeを2曲に分割",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "Hard Landing",
+       "song": "Hard Landing",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 2,
+       "title": "論理空軍",
+       "song": "論理空軍",
+       "release": "音楽産業廃棄物～P-MODEL OR DIE"
+      },
+      {
+       "no": 3,
+       "title": "点呼する惑星",
+       "song": "点呼する惑星",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 4,
+       "title": "人体夜行",
+       "song": "人体夜行",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 5,
+       "title": "ENOLA",
+       "song": "ENOLA",
+       "release": "電子悲劇/〜ENOLA"
+      },
+      {
+       "no": 6,
+       "title": "時間の西方",
+       "song": "時間の西方",
+       "release": "白虎野"
+      },
+      {
+       "no": 7,
+       "title": "ルベド（赤化）",
+       "song": "ルベド（赤化）",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 8,
+       "title": "SIREN*セイレーン*",
+       "song": "SIREN*セイレーン*",
+       "release": "SIREN"
+      },
+      {
+       "no": 9,
+       "title": "王道楽土",
+       "song": "王道楽土",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 10,
+       "title": "可視海",
+       "song": "可視海",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 11,
+       "title": "Mirror Gate",
+       "song": "Mirror Gate",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 12,
+       "title": "ナーシサス次元から来た人",
+       "song": "ナーシサス次元から来た人",
+       "release": "救済の技法"
+      },
+      {
+       "no": 13,
+       "title": "上空初期値",
+       "song": "上空初期値",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 14,
+       "title": "夢みる機械",
+       "song": "夢みる機械",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 15,
+       "title": "聖馬蹄形惑星の大詐欺師",
+       "song": "聖馬蹄形惑星の大詐欺師",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 16,
+       "title": "FGG",
+       "song": "FGG",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 17,
+       "title": "Astro-Ho!帰還",
+       "song": "Astro-Ho!帰還",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 18,
+       "title": "Phonon Belt",
+       "song": "Phonon Belt",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 19,
+       "title": "I Will Survive",
+       "song": "I Will Survive",
+       "release": "—（カバー）",
+       "encore": true
+      },
+      {
+       "no": 20,
+       "title": "Nurse Cafe",
+       "song": "Nurse Cafe",
+       "release": "SIREN",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2009-04-17",
+     "label": "4.17",
+     "venue": "江戸川区総合文化センター 大ホール",
+     "note": "INTERACTIVE LIVE SHOW 2009。冒頭Hard LandingはDVD（4.18収録）より推定で補完。アンコールはI Will Survive〜Nurse Cafeを2曲に分割",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "Hard Landing",
+       "song": "Hard Landing",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 2,
+       "title": "論理空軍",
+       "song": "論理空軍",
+       "release": "音楽産業廃棄物～P-MODEL OR DIE"
+      },
+      {
+       "no": 3,
+       "title": "点呼する惑星",
+       "song": "点呼する惑星",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 4,
+       "title": "人体夜行",
+       "song": "人体夜行",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 5,
+       "title": "ENOLA",
+       "song": "ENOLA",
+       "release": "電子悲劇/〜ENOLA"
+      },
+      {
+       "no": 6,
+       "title": "時間の西方",
+       "song": "時間の西方",
+       "release": "白虎野"
+      },
+      {
+       "no": 7,
+       "title": "ルベド（赤化）",
+       "song": "ルベド（赤化）",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 8,
+       "title": "SIREN*セイレーン*",
+       "song": "SIREN*セイレーン*",
+       "release": "SIREN"
+      },
+      {
+       "no": 9,
+       "title": "Mirror Gate",
+       "song": "Mirror Gate",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 10,
+       "title": "王道楽土",
+       "song": "王道楽土",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 11,
+       "title": "可視海",
+       "song": "可視海",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 12,
+       "title": "ナーシサス次元から来た人",
+       "song": "ナーシサス次元から来た人",
+       "release": "救済の技法"
+      },
+      {
+       "no": 13,
+       "title": "聖馬蹄形惑星の大詐欺師",
+       "song": "聖馬蹄形惑星の大詐欺師",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 14,
+       "title": "夢みる機械",
+       "song": "夢みる機械",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 15,
+       "title": "Phonon Belt",
+       "song": "Phonon Belt",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 16,
+       "title": "FGG",
+       "song": "FGG",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 17,
+       "title": "上空初期値",
+       "song": "上空初期値",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 18,
+       "title": "Astro-Ho!帰還",
+       "song": "Astro-Ho!帰還",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 19,
+       "title": "I Will Survive",
+       "song": "I Will Survive",
+       "release": "—（カバー）",
+       "encore": true
+      },
+      {
+       "no": 20,
+       "title": "Nurse Cafe",
+       "song": "Nurse Cafe",
+       "release": "SIREN",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2009-04-18",
+     "label": "4.18",
+     "venue": "江戸川区総合文化センター 大ホール",
+     "note": "INTERACTIVE LIVE SHOW 2009。Hard Landing含めDVD収録曲順と一致。アンコールはI Will Survive〜Nurse Cafeを2曲に分割",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "Hard Landing",
+       "song": "Hard Landing",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 2,
+       "title": "論理空軍",
+       "song": "論理空軍",
+       "release": "音楽産業廃棄物～P-MODEL OR DIE"
+      },
+      {
+       "no": 3,
+       "title": "点呼する惑星",
+       "song": "点呼する惑星",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 4,
+       "title": "人体夜行",
+       "song": "人体夜行",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 5,
+       "title": "ENOLA",
+       "song": "ENOLA",
+       "release": "電子悲劇/〜ENOLA"
+      },
+      {
+       "no": 6,
+       "title": "王道楽土",
+       "song": "王道楽土",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 7,
+       "title": "庭師KING",
+       "song": "庭師KING",
+       "release": "救済の技法"
+      },
+      {
+       "no": 8,
+       "title": "SIREN*セイレーン*",
+       "song": "SIREN*セイレーン*",
+       "release": "SIREN"
+      },
+      {
+       "no": 9,
+       "title": "Mirror Gate",
+       "song": "Mirror Gate",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 10,
+       "title": "可視海",
+       "song": "可視海",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 11,
+       "title": "ナーシサス次元から来た人",
+       "song": "ナーシサス次元から来た人",
+       "release": "救済の技法"
+      },
+      {
+       "no": 12,
+       "title": "聖馬蹄形惑星の大詐欺師",
+       "song": "聖馬蹄形惑星の大詐欺師",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 13,
+       "title": "Sign",
+       "song": "Sign",
+       "release": "ベルセルク 千年帝国の鷹篇 聖魔戦記の章 オリジナルサウンドトラック"
+      },
+      {
+       "no": 14,
+       "title": "Phonon Belt",
+       "song": "Phonon Belt",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 15,
+       "title": "夢みる機械",
+       "song": "夢みる機械",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 16,
+       "title": "FGG",
+       "song": "FGG",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 17,
+       "title": "上空初期値",
+       "song": "上空初期値",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 18,
+       "title": "Astro-Ho!帰還",
+       "song": "Astro-Ho!帰還",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 19,
+       "title": "I Will Survive",
+       "song": "I Will Survive",
+       "release": "—（カバー）",
+       "encore": true
+      },
+      {
+       "no": 20,
+       "title": "Nurse Cafe",
+       "song": "Nurse Cafe",
+       "release": "SIREN",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "PHONON2551",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "2008-11-28",
+     "label": "11.28",
+     "venue": "東京キネマ倶楽部",
+     "note": "DVD『PHONON2551 VISION』ボーナス映像のロケット/Archetype Engine/課題が見出される庭園はこの日のみ演奏",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "TOWN-0 PHASE-5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法"
+      },
+      {
+       "no": 2,
+       "title": "ロケット",
+       "song": "ロケット",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 3,
+       "title": "RIDE THE BLUE LIMBO",
+       "song": "RIDE THE BLUE LIMBO",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 4,
+       "title": "Archetype Engine",
+       "song": "Archetype Engine",
+       "release": "Sim City"
+      },
+      {
+       "no": 5,
+       "title": "達人の山",
+       "song": "達人の山",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 6,
+       "title": "作業（愚者の薔薇園）",
+       "song": "OPUS",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 7,
+       "title": "帆船108",
+       "song": "帆船108",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 8,
+       "title": "王道楽土",
+       "song": "王道楽土",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 9,
+       "title": "聖馬蹄形惑星の大詐欺師",
+       "song": "聖馬蹄形惑星の大詐欺師",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 10,
+       "title": "庭師KING",
+       "song": "庭師KING",
+       "release": "救済の技法"
+      },
+      {
+       "no": 11,
+       "title": "夢みる機械",
+       "song": "夢みる機械",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 12,
+       "title": "課題が見出される庭園",
+       "song": "課題が見出される庭園",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 13,
+       "title": "Kingdom",
+       "song": "Kingdom",
+       "release": "Sim City",
+       "album": "SWITCHED-ON LOTUS",
+       "year": 2004
+      },
+      {
+       "no": 14,
+       "title": "Nurse Cafe",
+       "song": "Nurse Cafe",
+       "release": "SIREN"
+      },
+      {
+       "no": 15,
+       "title": "CODE-COSTARICA",
+       "song": "CODE-COSTARICA",
+       "release": "白虎野"
+      },
+      {
+       "no": 16,
+       "title": "賢者のプロペラ 3",
+       "song": "賢者のプロペラ",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 17,
+       "title": "救済の技法",
+       "song": "救済の技法",
+       "release": "救済の技法"
+      },
+      {
+       "no": 18,
+       "title": "パレード",
+       "song": "パレード",
+       "release": "白虎野",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2008-11-29",
+     "label": "11.29",
+     "venue": "東京キネマ倶楽部",
+     "note": "DVD『PHONON2551 VISION』本編収録曲と一致（KingdomはSWITCHED-ON LOTUS Ver.とLiveFansに注記）",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "救済の技法",
+       "song": "救済の技法",
+       "release": "救済の技法"
+      },
+      {
+       "no": 2,
+       "title": "ヴァーチュアル・ラビット 2",
+       "song": "ヴァーチュアル・ラビット",
+       "release": "ヴァーチュアル・ラビット",
+       "album": "SOLAR RAY",
+       "year": 2001
+      },
+      {
+       "no": 3,
+       "title": "RIDE THE BLUE LIMBO",
+       "song": "RIDE THE BLUE LIMBO",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 4,
+       "title": "ロタティオン（LOTUS-2）",
+       "song": "ロタティオン",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 5,
+       "title": "達人の山",
+       "song": "達人の山",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 6,
+       "title": "作業（愚者の薔薇園）",
+       "song": "OPUS",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 7,
+       "title": "帆船108",
+       "song": "帆船108",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 8,
+       "title": "王道楽土",
+       "song": "王道楽土",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 9,
+       "title": "聖馬蹄形惑星の大詐欺師",
+       "song": "聖馬蹄形惑星の大詐欺師",
+       "release": "点呼する惑星"
+      },
+      {
+       "no": 10,
+       "title": "庭師KING",
+       "song": "庭師KING",
+       "release": "救済の技法"
+      },
+      {
+       "no": 11,
+       "title": "夢みる機械",
+       "song": "夢みる機械",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 12,
+       "title": "WORLD CELL",
+       "song": "WORLD CELL",
+       "release": "救済の技法"
+      },
+      {
+       "no": 13,
+       "title": "Kingdom",
+       "song": "Kingdom",
+       "release": "Sim City",
+       "album": "SWITCHED-ON LOTUS",
+       "year": 2004
+      },
+      {
+       "no": 14,
+       "title": "Nurse Cafe",
+       "song": "Nurse Cafe",
+       "release": "SIREN"
+      },
+      {
+       "no": 15,
+       "title": "CODE-COSTARICA",
+       "song": "CODE-COSTARICA",
+       "release": "白虎野"
+      },
+      {
+       "no": 16,
+       "title": "賢者のプロペラ 3",
+       "song": "賢者のプロペラ",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 17,
+       "title": "TOWN-0 PHASE-5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法"
+      },
+      {
+       "no": 18,
+       "title": "パレード",
+       "song": "パレード",
+       "release": "白虎野",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "PHONON2550",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "2007-03-03",
+     "label": "3.3",
+     "venue": "恵比寿LIQUIDROOM",
+     "note": "",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "嵐の海",
+       "song": "嵐の海",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 2,
+       "title": "AURORA 3",
+       "song": "オーロラ",
+       "release": "AURORA"
+      },
+      {
+       "no": 3,
+       "title": "Caravan",
+       "song": "Caravan",
+       "release": "Sim City"
+      },
+      {
+       "no": 4,
+       "title": "サイボーグ（Thai ver.）",
+       "song": "サイボーグ",
+       "release": "KARKADOR"
+      },
+      {
+       "no": 5,
+       "title": "時間の西方",
+       "song": "時間の西方",
+       "release": "白虎野"
+      },
+      {
+       "no": 6,
+       "title": "白虎野の娘",
+       "song": "白虎野の娘",
+       "release": "パプリカ オリジナルサウンドトラック"
+      },
+      {
+       "no": 7,
+       "title": "ルベド（赤化）",
+       "song": "ルベド（赤化）",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 8,
+       "title": "死のない男",
+       "song": "死のない男",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 9,
+       "title": "ナーシサス次元から来た人",
+       "song": "ナーシサス次元から来た人",
+       "release": "救済の技法"
+      },
+      {
+       "no": 10,
+       "title": "生まれなかった都市",
+       "song": "生まれなかった都市",
+       "release": "白虎野"
+      },
+      {
+       "no": 11,
+       "title": "広場で 2",
+       "song": "広場で",
+       "release": "AURORA",
+       "album": "SOLAR RAY",
+       "year": 2001
+      },
+      {
+       "no": 12,
+       "title": "スノーブラインド",
+       "song": "スノーブラインド",
+       "release": "AURORA"
+      },
+      {
+       "no": 13,
+       "title": "万象の奇夜",
+       "song": "万象の奇夜",
+       "release": "救済の技法"
+      },
+      {
+       "no": 14,
+       "title": "ハルディン・ホテル",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水"
+      },
+      {
+       "no": 15,
+       "title": "山頂晴れて",
+       "song": "山頂晴れて",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 16,
+       "title": "救済の技法",
+       "song": "救済の技法",
+       "release": "救済の技法"
+      },
+      {
+       "no": 17,
+       "title": "TOWN-0 PHASE-5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法"
+      },
+      {
+       "no": 18,
+       "title": "QUIT",
+       "song": "QUIT",
+       "release": "サイエンスの幽霊"
+      },
+      {
+       "no": 19,
+       "title": "賢者のプロペラ 3",
+       "song": "賢者のプロペラ",
+       "release": "賢者のプロペラ",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2007-03-04",
+     "label": "3.4",
+     "venue": "恵比寿LIQUIDROOM",
+     "note": "",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "フローズン・ビーチ",
+       "song": "フローズン・ビーチ",
+       "release": "時空の水"
+      },
+      {
+       "no": 2,
+       "title": "AURORA 3",
+       "song": "オーロラ",
+       "release": "AURORA"
+      },
+      {
+       "no": 3,
+       "title": "帆船108",
+       "song": "帆船108",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 4,
+       "title": "サイボーグ（Thai ver.）",
+       "song": "サイボーグ",
+       "release": "KARKADOR"
+      },
+      {
+       "no": 5,
+       "title": "時間の西方",
+       "song": "時間の西方",
+       "release": "白虎野"
+      },
+      {
+       "no": 6,
+       "title": "白虎野",
+       "song": "白虎野",
+       "release": "白虎野"
+      },
+      {
+       "no": 7,
+       "title": "ルベド（赤化）",
+       "song": "ルベド（赤化）",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 8,
+       "title": "死のない男",
+       "song": "死のない男",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 9,
+       "title": "Gemini 2",
+       "song": "Gemini",
+       "release": "SIREN",
+       "album": "SOLAR RAY",
+       "year": 2001
+      },
+      {
+       "no": 10,
+       "title": "生まれなかった都市",
+       "song": "生まれなかった都市",
+       "release": "白虎野"
+      },
+      {
+       "no": 11,
+       "title": "広場で 2",
+       "song": "広場で",
+       "release": "AURORA",
+       "album": "SOLAR RAY",
+       "year": 2001
+      },
+      {
+       "no": 12,
+       "title": "スノーブラインド",
+       "song": "スノーブラインド",
+       "release": "AURORA"
+      },
+      {
+       "no": 13,
+       "title": "CAMBODIAN LIMBO",
+       "song": "CAMBODIAN LIMBO",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 14,
+       "title": "パレード",
+       "song": "パレード",
+       "release": "白虎野"
+      },
+      {
+       "no": 15,
+       "title": "山頂晴れて",
+       "song": "山頂晴れて",
+       "release": "ヴァーチュアル・ラビット"
+      },
+      {
+       "no": 16,
+       "title": "Sign",
+       "song": "Sign",
+       "release": "ベルセルク 千年帝国の鷹篇 聖魔戦記の章 オリジナルサウンドトラック"
+      },
+      {
+       "no": 17,
+       "title": "TOWN-0 PHASE-5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法"
+      },
+      {
+       "no": 18,
+       "title": "賢者のプロペラ 3",
+       "song": "賢者のプロペラ",
+       "release": "賢者のプロペラ"
+      },
+      {
+       "no": 19,
+       "title": "ハルディン・ホテル",
+       "song": "ハルディン・ホテル",
+       "release": "時空の水",
+       "encore": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "LIVE 白虎野",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "2006-05-01",
+     "label": "5.1",
+     "venue": "なんばHatch",
+     "note": "INTERACTIVE LIVE SHOW 2006。アンコールなし（終演後MCのみ）。グッドエンディング未到達。",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "AURORA 3",
+       "song": "オーロラ",
+       "release": "AURORA"
+      },
+      {
+       "no": 2,
+       "title": "ソーラ・レイ 2",
+       "song": "ソーラ・レイ",
+       "release": "時空の水",
+       "album": "SOLAR RAY",
+       "year": 2001
+      },
+      {
+       "no": 3,
+       "title": "時間の西方",
+       "song": "時間の西方",
+       "release": "白虎野"
+      },
+      {
+       "no": 4,
+       "title": "SEH LE MAO",
+       "song": "SEH LE MAO",
+       "release": "SWITCHED-ON LOTUS"
+      },
+      {
+       "no": 5,
+       "title": "パレード",
+       "song": "パレード",
+       "release": "白虎野"
+      },
+      {
+       "no": 6,
+       "title": "水脈",
+       "song": "水脈",
+       "release": "白虎野"
+      },
+      {
+       "no": 7,
+       "title": "記憶から来た男",
+       "song": "記憶から来た男",
+       "release": "白虎野"
+      },
+      {
+       "no": 8,
+       "title": "CODE-COSTARICA",
+       "song": "CODE-COSTARICA",
+       "release": "白虎野"
+      },
+      {
+       "no": 9,
+       "title": "帆船108",
+       "song": "帆船108",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 10,
+       "title": "生まれなかった都市",
+       "song": "生まれなかった都市",
+       "release": "白虎野"
+      },
+      {
+       "no": 11,
+       "title": "白虎",
+       "song": "白虎",
+       "release": "白虎野"
+      },
+      {
+       "no": 12,
+       "title": "確率の丘",
+       "song": "確率の丘",
+       "release": "白虎野"
+      },
+      {
+       "no": 13,
+       "title": "Σ星のシダ",
+       "song": "Σ星のシダ",
+       "release": "白虎野"
+      },
+      {
+       "no": 14,
+       "title": "SWITCHED-ON LOTUS",
+       "song": "SWITCHED-ON LOTUS",
+       "release": "SWITCHED-ON LOTUS"
+      },
+      {
+       "no": 15,
+       "title": "白虎野",
+       "song": "白虎野",
+       "release": "白虎野"
+      }
+     ]
+    },
+    {
+     "date": "2006-05-03",
+     "label": "5.3",
+     "venue": "日本青年館",
+     "note": "INTERACTIVE LIVE SHOW 2006。アンコールなし。グッドエンディング到達日。DVD『Interactive Live Show 2006「LIVE 白虎野」』本編収録日（曲順一致、DVD表記は「オーロラ 3」）。",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "AURORA 3",
+       "song": "オーロラ",
+       "release": "AURORA"
+      },
+      {
+       "no": 2,
+       "title": "ソーラ・レイ 2",
+       "song": "ソーラ・レイ",
+       "release": "時空の水",
+       "album": "SOLAR RAY",
+       "year": 2001
+      },
+      {
+       "no": 3,
+       "title": "時間の西方",
+       "song": "時間の西方",
+       "release": "白虎野"
+      },
+      {
+       "no": 4,
+       "title": "生まれなかった都市",
+       "song": "生まれなかった都市",
+       "release": "白虎野"
+      },
+      {
+       "no": 5,
+       "title": "Sim City 2",
+       "song": "Sim City",
+       "release": "Sim City"
+      },
+      {
+       "no": 6,
+       "title": "パレード",
+       "song": "パレード",
+       "release": "白虎野"
+      },
+      {
+       "no": 7,
+       "title": "記憶から来た男",
+       "song": "記憶から来た男",
+       "release": "白虎野"
+      },
+      {
+       "no": 8,
+       "title": "水脈",
+       "song": "水脈",
+       "release": "白虎野"
+      },
+      {
+       "no": 9,
+       "title": "祖父なる風",
+       "song": "祖父なる風",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 10,
+       "title": "CODE-COSTARICA",
+       "song": "CODE-COSTARICA",
+       "release": "白虎野"
+      },
+      {
+       "no": 11,
+       "title": "確率の丘",
+       "song": "確率の丘",
+       "release": "白虎野"
+      },
+      {
+       "no": 12,
+       "title": "白虎",
+       "song": "白虎",
+       "release": "白虎野"
+      },
+      {
+       "no": 13,
+       "title": "SWITCHED-ON LOTUS",
+       "song": "SWITCHED-ON LOTUS",
+       "release": "SWITCHED-ON LOTUS"
+      },
+      {
+       "no": 14,
+       "title": "Σ星のシダ",
+       "song": "Σ星のシダ",
+       "release": "白虎野"
+      },
+      {
+       "no": 15,
+       "title": "白虎野",
+       "song": "白虎野",
+       "release": "白虎野"
+      }
+     ]
+    },
+    {
+     "date": "2006-05-04",
+     "label": "5.4",
+     "venue": "日本青年館",
+     "note": "INTERACTIVE LIVE SHOW 2006。アンコールなし。グッドエンディング未到達。5/1との差は11〜13曲目の順序のみ。",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "AURORA 3",
+       "song": "オーロラ",
+       "release": "AURORA"
+      },
+      {
+       "no": 2,
+       "title": "ソーラ・レイ 2",
+       "song": "ソーラ・レイ",
+       "release": "時空の水",
+       "album": "SOLAR RAY",
+       "year": 2001
+      },
+      {
+       "no": 3,
+       "title": "時間の西方",
+       "song": "時間の西方",
+       "release": "白虎野"
+      },
+      {
+       "no": 4,
+       "title": "SEH LE MAO",
+       "song": "SEH LE MAO",
+       "release": "SWITCHED-ON LOTUS"
+      },
+      {
+       "no": 5,
+       "title": "パレード",
+       "song": "パレード",
+       "release": "白虎野"
+      },
+      {
+       "no": 6,
+       "title": "水脈",
+       "song": "水脈",
+       "release": "白虎野"
+      },
+      {
+       "no": 7,
+       "title": "記憶から来た男",
+       "song": "記憶から来た男",
+       "release": "白虎野"
+      },
+      {
+       "no": 8,
+       "title": "CODE-COSTARICA",
+       "song": "CODE-COSTARICA",
+       "release": "白虎野"
+      },
+      {
+       "no": 9,
+       "title": "帆船108",
+       "song": "帆船108",
+       "release": "BLUE LIMBO"
+      },
+      {
+       "no": 10,
+       "title": "生まれなかった都市",
+       "song": "生まれなかった都市",
+       "release": "白虎野"
+      },
+      {
+       "no": 11,
+       "title": "確率の丘",
+       "song": "確率の丘",
+       "release": "白虎野"
+      },
+      {
+       "no": 12,
+       "title": "白虎",
+       "song": "白虎",
+       "release": "白虎野"
+      },
+      {
+       "no": 13,
+       "title": "Σ星のシダ",
+       "song": "Σ星のシダ",
+       "release": "白虎野"
+      },
+      {
+       "no": 14,
+       "title": "SWITCHED-ON LOTUS",
+       "song": "SWITCHED-ON LOTUS",
+       "release": "SWITCHED-ON LOTUS"
+      },
+      {
+       "no": 15,
+       "title": "白虎野",
+       "song": "白虎野",
+       "release": "白虎野"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "反射の集いは氷の9",
+   "artist": "平沢進",
+   "concerts": [
+    {
+     "date": "2005-09-19",
+     "label": "9.19昼",
+     "venue": "南青山MANDALA",
+     "note": "-GREEN NERVE PRESENTS- FC限定ライブ＆トークイベント（14:00）。ミニ・ギター・アルバム『ICE-9』全5曲のギターソロ演奏＋トーク。統計に数えるか要裁定。昼夜同一セトリ。",
+     "source": "https://shopmecano.hatenablog.com/entry/41333939",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "Nice Nice Very Nice",
+       "song": "Nice Nice Very Nice",
+       "release": "ICE-9"
+      },
+      {
+       "no": 2,
+       "title": "肺いっぱいの金属",
+       "song": "肺いっぱいの金属",
+       "release": "ICE-9"
+      },
+      {
+       "no": 3,
+       "title": "ユーラシア21℃",
+       "song": "ユーラシア21℃",
+       "release": "ICE-9"
+      },
+      {
+       "no": 4,
+       "title": "廃墟の水溜り",
+       "song": "廃墟の水溜り",
+       "release": "ICE-9"
+      },
+      {
+       "no": 5,
+       "title": "カプセルを開けますか？",
+       "song": "カプセルを開けますか？",
+       "release": "ICE-9"
+      }
+     ]
+    },
+    {
+     "date": "2005-09-19",
+     "label": "9.19夜",
+     "venue": "南青山MANDALA",
+     "note": "-GREEN NERVE PRESENTS- FC限定ライブ＆トークイベント（17:00）。昼と同一セトリ。統計に数えるか要裁定。",
+     "source": "https://shopmecano.hatenablog.com/entry/41333939",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "Nice Nice Very Nice",
+       "song": "Nice Nice Very Nice",
+       "release": "ICE-9"
+      },
+      {
+       "no": 2,
+       "title": "肺いっぱいの金属",
+       "song": "肺いっぱいの金属",
+       "release": "ICE-9"
+      },
+      {
+       "no": 3,
+       "title": "ユーラシア21℃",
+       "song": "ユーラシア21℃",
+       "release": "ICE-9"
+      },
+      {
+       "no": 4,
+       "title": "廃墟の水溜り",
+       "song": "廃墟の水溜り",
+       "release": "ICE-9"
+      },
+      {
+       "no": 5,
+       "title": "カプセルを開けますか？",
+       "song": "カプセルを開けますか？",
+       "release": "ICE-9"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "トーキョー・ビストロン",
+   "artist": "核P-MODEL",
+   "concerts": [
+    {
+     "date": "2004-11-08",
+     "label": "11.8",
+     "venue": "新宿 全労済ホール／スペース・ゼロ",
+     "note": "核P-MODEL初ライブ。1曲目出典表記は「二重展望3」（日別SE 3.1）。LiveFansと曲目・アンコール一致。",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "二重展望3.1",
+       "song": "二重展望3",
+       "release": "ビストロン"
+      },
+      {
+       "no": 2,
+       "title": "論理空軍",
+       "song": "論理空軍",
+       "release": "音楽産業廃棄物～P-MODEL OR DIE"
+      },
+      {
+       "no": 3,
+       "title": "Big Brother",
+       "song": "Big Brother",
+       "release": "ビストロン"
+      },
+      {
+       "no": 4,
+       "title": "崇めよ我はTVなり",
+       "song": "崇めよ我はTVなり",
+       "release": "ビストロン"
+      },
+      {
+       "no": 5,
+       "title": "パラ・ユニフス",
+       "song": "パラ・ユニフス",
+       "release": "ビストロン"
+      },
+      {
+       "no": 6,
+       "title": "Waste Cabaret",
+       "song": "Waste Cabaret",
+       "release": "音楽産業廃棄物〜P-MODEL OR DIE"
+      },
+      {
+       "no": 7,
+       "title": "GRID",
+       "song": "GRID",
+       "release": "P-MODEL"
+      },
+      {
+       "no": 8,
+       "title": "ビストロン",
+       "song": "ビストロン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 9,
+       "title": "CHEVRON",
+       "song": "CHEVRON",
+       "release": "big body"
+      },
+      {
+       "no": 10,
+       "title": "巡航プシクラオン",
+       "song": "巡航プシクラオン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 11,
+       "title": "Space hook",
+       "song": "Space hook",
+       "release": "ビストロン"
+      },
+      {
+       "no": 12,
+       "title": "アンチ・ビストロン",
+       "song": "アンチビストロン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 13,
+       "title": "DUSToidよ歩行は快適か?",
+       "song": "DUSToidよ歩行は快適か？",
+       "release": "音楽産業廃棄物〜P-MODEL OR DIE"
+      },
+      {
+       "no": 14,
+       "title": "暗黒πドゥアイ",
+       "song": "暗黒πドゥアイ",
+       "release": "ビストロン"
+      },
+      {
+       "no": 15,
+       "title": "Solid air",
+       "song": "Solid Air",
+       "release": "Perspective"
+      },
+      {
+       "no": 16,
+       "title": "アンチモネシア",
+       "song": "アンチモネシア",
+       "release": "ビストロン"
+      },
+      {
+       "no": 17,
+       "title": "ENOLA",
+       "song": "ENOLA",
+       "release": "電子悲劇/〜ENOLA",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2004-11-09",
+     "label": "11.9",
+     "venue": "新宿 全労済ホール／スペース・ゼロ",
+     "note": "1曲目出典表記は「二重展望3」（日別SE 3.2）。セトリ出典はファンサイト1件のみ（日替わり曲LAYER-GREEN・Black in WhiteはDVD特典映像で裏付け）。",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "二重展望3.2",
+       "song": "二重展望3",
+       "release": "ビストロン"
+      },
+      {
+       "no": 2,
+       "title": "ENOLA",
+       "song": "ENOLA",
+       "release": "電子悲劇/〜ENOLA"
+      },
+      {
+       "no": 3,
+       "title": "アンチ・ビストロン",
+       "song": "アンチビストロン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 4,
+       "title": "巡航プシクラオン",
+       "song": "巡航プシクラオン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 5,
+       "title": "崇めよ我はTVなり",
+       "song": "崇めよ我はTVなり",
+       "release": "ビストロン"
+      },
+      {
+       "no": 6,
+       "title": "DUSToidよ歩行は快適か?",
+       "song": "DUSToidよ歩行は快適か？",
+       "release": "音楽産業廃棄物〜P-MODEL OR DIE"
+      },
+      {
+       "no": 7,
+       "title": "LAYER-GREEN",
+       "song": "LAYER-GREEN",
+       "release": "LAYER-GREEN"
+      },
+      {
+       "no": 8,
+       "title": "CHEVRON",
+       "song": "CHEVRON",
+       "release": "big body"
+      },
+      {
+       "no": 9,
+       "title": "アンチモネシア",
+       "song": "アンチモネシア",
+       "release": "ビストロン"
+      },
+      {
+       "no": 10,
+       "title": "ビストロン",
+       "song": "ビストロン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 11,
+       "title": "Space hook",
+       "song": "Space hook",
+       "release": "ビストロン"
+      },
+      {
+       "no": 12,
+       "title": "Big Brother",
+       "song": "Big Brother",
+       "release": "ビストロン"
+      },
+      {
+       "no": 13,
+       "title": "パラ・ユニフス",
+       "song": "パラ・ユニフス",
+       "release": "ビストロン"
+      },
+      {
+       "no": 14,
+       "title": "論理空軍",
+       "song": "論理空軍",
+       "release": "音楽産業廃棄物～P-MODEL OR DIE"
+      },
+      {
+       "no": 15,
+       "title": "暗黒πドゥアイ",
+       "song": "暗黒πドゥアイ",
+       "release": "ビストロン"
+      },
+      {
+       "no": 16,
+       "title": "Solid air",
+       "song": "Solid Air",
+       "release": "Perspective"
+      },
+      {
+       "no": 17,
+       "title": "Black in White",
+       "song": "Black in White",
+       "release": "電子悲劇/〜ENOLA",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2004-11-12",
+     "label": "11.12",
+     "venue": "新宿 全労済ホール／スペース・ゼロ",
+     "note": "1曲目出典表記は「二重展望3」（日別SE 3.3）。セトリ出典はファンサイト1件のみ（日替わり曲Rocket Shoot II・STONE AGE!・Moon Plant-IIはDVD特典映像で裏付け）。",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "二重展望3.3",
+       "song": "二重展望3",
+       "release": "ビストロン"
+      },
+      {
+       "no": 2,
+       "title": "Rocket Shoot II",
+       "song": "Rocket Shoot II",
+       "release": "電子悲劇/〜ENOLA"
+      },
+      {
+       "no": 3,
+       "title": "パラ・ユニフス",
+       "song": "パラ・ユニフス",
+       "release": "ビストロン"
+      },
+      {
+       "no": 4,
+       "title": "Big Brother",
+       "song": "Big Brother",
+       "release": "ビストロン"
+      },
+      {
+       "no": 5,
+       "title": "アンチ・ビストロン",
+       "song": "アンチビストロン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 6,
+       "title": "論理空軍",
+       "song": "論理空軍",
+       "release": "音楽産業廃棄物～P-MODEL OR DIE"
+      },
+      {
+       "no": 7,
+       "title": "STONE AGE!",
+       "song": "STONE AGE!",
+       "release": "P-MODEL"
+      },
+      {
+       "no": 8,
+       "title": "Space hook",
+       "song": "Space hook",
+       "release": "ビストロン"
+      },
+      {
+       "no": 9,
+       "title": "ビストロン",
+       "song": "ビストロン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 10,
+       "title": "アンチモネシア",
+       "song": "アンチモネシア",
+       "release": "ビストロン"
+      },
+      {
+       "no": 11,
+       "title": "Moon Plant-II",
+       "song": "Moon Plant-II",
+       "release": "音楽産業廃棄物〜P-MODEL OR DIE"
+      },
+      {
+       "no": 12,
+       "title": "崇めよ我はTVなり",
+       "song": "崇めよ我はTVなり",
+       "release": "ビストロン"
+      },
+      {
+       "no": 13,
+       "title": "暗黒πドゥアイ",
+       "song": "暗黒πドゥアイ",
+       "release": "ビストロン"
+      },
+      {
+       "no": 14,
+       "title": "Solid air",
+       "song": "Solid Air",
+       "release": "Perspective"
+      },
+      {
+       "no": 15,
+       "title": "ENOLA",
+       "song": "ENOLA",
+       "release": "電子悲劇/〜ENOLA"
+      },
+      {
+       "no": 16,
+       "title": "巡航プシクラオン",
+       "song": "巡航プシクラオン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 17,
+       "title": "DUSToidよ歩行は快適か?",
+       "song": "DUSToidよ歩行は快適か？",
+       "release": "音楽産業廃棄物〜P-MODEL OR DIE",
+       "encore": true
+      }
+     ]
+    },
+    {
+     "date": "2004-11-13",
+     "label": "11.13",
+     "venue": "新宿 全労済ホール／スペース・ゼロ",
+     "note": "DVD『LIVE VISTORON』（綴りはVISTORON）本編収録日、曲目・順序完全一致。1曲目はDVDで「二重展望3.4」。",
+     "source": "https://moderoom.fascination.co.jp/archives/h_live.txt",
+     "setlist": [
+      {
+       "no": 1,
+       "title": "二重展望3.4",
+       "song": "二重展望3",
+       "release": "ビストロン"
+      },
+      {
+       "no": 2,
+       "title": "SPEED TUBE",
+       "song": "SPEED TUBE",
+       "release": "P-MODEL"
+      },
+      {
+       "no": 3,
+       "title": "パラ・ユニフス",
+       "song": "パラ・ユニフス",
+       "release": "ビストロン"
+      },
+      {
+       "no": 4,
+       "title": "アンチ・ビストロン",
+       "song": "アンチビストロン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 5,
+       "title": "DUSToidよ歩行は快適か?",
+       "song": "DUSToidよ歩行は快適か？",
+       "release": "音楽産業廃棄物〜P-MODEL OR DIE"
+      },
+      {
+       "no": 6,
+       "title": "Big Brother",
+       "song": "Big Brother",
+       "release": "ビストロン"
+      },
+      {
+       "no": 7,
+       "title": "巡航プシクラオン",
+       "song": "巡航プシクラオン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 8,
+       "title": "崇めよ我はTVなり",
+       "song": "崇めよ我はTVなり",
+       "release": "ビストロン"
+      },
+      {
+       "no": 9,
+       "title": "ビストロン",
+       "song": "ビストロン",
+       "release": "ビストロン"
+      },
+      {
+       "no": 10,
+       "title": "CHEVRON",
+       "song": "CHEVRON",
+       "release": "big body"
+      },
+      {
+       "no": 11,
+       "title": "アンチモネシア",
+       "song": "アンチモネシア",
+       "release": "ビストロン"
+      },
+      {
+       "no": 12,
+       "title": "Space hook",
+       "song": "Space hook",
+       "release": "ビストロン"
+      },
+      {
+       "no": 13,
+       "title": "暗黒πドゥアイ",
+       "song": "暗黒πドゥアイ",
+       "release": "ビストロン"
+      },
+      {
+       "no": 14,
+       "title": "Solid air",
+       "song": "Solid Air",
+       "release": "Perspective"
+      },
+      {
+       "no": 15,
+       "title": "論理空軍",
+       "song": "論理空軍",
+       "release": "音楽産業廃棄物～P-MODEL OR DIE"
+      },
+      {
+       "no": 16,
+       "title": "ENOLA",
+       "song": "ENOLA",
+       "release": "電子悲劇/〜ENOLA"
+      },
+      {
+       "no": 17,
+       "title": "フ・ル・ヘッ・ヘッ・ヘッ",
+       "song": "フ・ル・ヘッ・ヘッ・ヘッ",
+       "release": "ANOTHER GAME",
+       "encore": true
+      }
+     ]
+    }
+   ]
   }
  ],
  "songs": {
@@ -6501,8 +8966,8 @@
    "year": 1986
   },
   "OPUS": {
-   "album": "回＝回",
-   "year": 2018
+   "album": "賢者のプロペラ",
+   "year": 2000
   },
   "PHASE-6": {
    "album": "unZIP",
@@ -6947,6 +9412,170 @@
   "課題が見出される庭園": {
    "album": "賢者のプロペラ",
    "year": 2000
+  },
+  "Astro-Ho!帰還": {
+   "album": "点呼する惑星",
+   "year": 2009
+  },
+  "CAMBODIAN LIMBO": {
+   "album": "BLUE LIMBO",
+   "year": 2003
+  },
+  "CHEVRON": {
+   "album": "big body",
+   "year": 1993
+  },
+  "Hard Landing": {
+   "album": "点呼する惑星",
+   "year": 2009
+  },
+  "I Will Survive": {
+   "album": "—（カバー）",
+   "year": null
+  },
+  "LAYER-GREEN": {
+   "album": "LAYER-GREEN",
+   "year": 1997
+  },
+  "Mirror Gate": {
+   "album": "点呼する惑星",
+   "year": 2009
+  },
+  "Moon Plant-II": {
+   "album": "音楽産業廃棄物〜P-MODEL OR DIE",
+   "year": 1999
+  },
+  "Nice Nice Very Nice": {
+   "album": "ICE-9",
+   "year": 2005
+  },
+  "SEH LE MAO": {
+   "album": "SWITCHED-ON LOTUS",
+   "year": 2004
+  },
+  "SIREN*セイレーン*": {
+   "album": "SIREN",
+   "year": 1996
+  },
+  "STONE AGE!": {
+   "album": "P-MODEL",
+   "year": 1992
+  },
+  "Sign": {
+   "album": "ベルセルク 千年帝国の鷹篇 聖魔戦記の章 オリジナルサウンドトラック",
+   "year": 2004
+  },
+  "Space hook": {
+   "album": "ビストロン",
+   "year": 2004
+  },
+  "WIRE SELF": {
+   "album": "P-MODEL",
+   "year": 1992
+  },
+  "Waste Cabaret": {
+   "album": "音楽産業廃棄物〜P-MODEL OR DIE",
+   "year": 1999
+  },
+  "カプセルを開けますか？": {
+   "album": "ICE-9",
+   "year": 2005
+  },
+  "サイレン *Siren*": {
+   "album": "SIREN",
+   "year": 1996
+  },
+  "サトワン暦 8869年": {
+   "album": "BLUE LIMBO",
+   "year": 2003
+  },
+  "ハルディン・ホテル": {
+   "album": "時空の水",
+   "year": 1989
+  },
+  "バンディリア旅行団": {
+   "album": "ヴァーチュアル・ラビット",
+   "year": 1991
+  },
+  "フローズン・ビーチ": {
+   "album": "時空の水",
+   "year": 1989
+  },
+  "ミサイル": {
+   "album": "ランドセル",
+   "year": 1980
+  },
+  "ユーラシア21℃": {
+   "album": "ICE-9",
+   "year": 2005
+  },
+  "万象の奇夜": {
+   "album": "救済の技法",
+   "year": 1998
+  },
+  "二重展望3": {
+   "album": "ビストロン",
+   "year": 2004
+  },
+  "可視海": {
+   "album": "点呼する惑星",
+   "year": 2009
+  },
+  "山頂晴れて": {
+   "album": "ヴァーチュアル・ラビット",
+   "year": 1991
+  },
+  "嵐の海": {
+   "album": "ヴァーチュアル・ラビット",
+   "year": 1991
+  },
+  "広場で": {
+   "album": "AURORA",
+   "year": 1994
+  },
+  "廃墟の水溜り": {
+   "album": "ICE-9",
+   "year": 2005
+  },
+  "時間の西方": {
+   "album": "白虎野",
+   "year": 2006
+  },
+  "水脈": {
+   "album": "白虎野",
+   "year": 2006
+  },
+  "点呼する惑星": {
+   "album": "点呼する惑星",
+   "year": 2009
+  },
+  "環太平洋擬装網": {
+   "album": "Sim City",
+   "year": 1995
+  },
+  "白虎": {
+   "album": "白虎野",
+   "year": 2006
+  },
+  "肺いっぱいの金属": {
+   "album": "ICE-9",
+   "year": 2005
+  },
+  "記憶から来た男": {
+   "album": "白虎野",
+   "year": 2006
+  },
+  "金星": {
+   "album": "時空の水",
+   "year": 1989
+  },
+  "ソーラ・レイ": {
+   "album": "時空の水",
+   "year": 1989
+  },
+  "GOES ON GHOST": {
+   "album": "突弦変異",
+   "year": 2010
   }
  }
 }

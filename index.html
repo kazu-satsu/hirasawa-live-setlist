@@ -276,7 +276,7 @@ fetch('data.json?v=20261224-1', { cache: 'no-store' }).then(r => r.json()).then(
       tr.appendChild(tdRel);
       const tdNum = document.createElement('td');
       tdNum.className = 'num';
-      tdNum.textContent = orig ? (concertYear - orig.year === 0 ? '同年' : (concertYear - orig.year) + '年前') : '—';
+      tdNum.textContent = (orig && orig.year) ? (concertYear - orig.year === 0 ? '同年' : (concertYear - orig.year) + '年前') : '—';
       tr.appendChild(tdNum);
       const tdPrev = document.createElement('td');
       if (prev) {
