@@ -81,7 +81,9 @@
        "no": 6,
        "title": "夢みる機械2019",
        "song": "夢みる機械",
-       "release": "サイエンスの幽霊"
+       "release": "サイエンスの幽霊",
+       "album": "RUBEDO/ALBEDO",
+       "year": 2019
       },
       {
        "no": 7,
@@ -2483,7 +2485,9 @@
        "no": 15,
        "title": "AURORA 2021",
        "song": "オーロラ",
-       "release": "AURORA"
+       "release": "AURORA",
+       "album": "RUBEDO/ALBEDO",
+       "year": 2021
       },
       {
        "no": 16,
@@ -2604,7 +2608,9 @@
        "no": 15,
        "title": "AURORA 2021",
        "song": "オーロラ",
-       "release": "AURORA"
+       "release": "AURORA",
+       "album": "RUBEDO/ALBEDO",
+       "year": 2021
       },
       {
        "no": 16,
@@ -3266,7 +3272,9 @@
        "no": 2,
        "title": "ジャングルベッド1.5",
        "song": "ジャングルベッドI",
-       "release": "Potpourri"
+       "release": "Potpourri",
+       "album": "RUBEDO/ALBEDO",
+       "year": 2019
       },
       {
        "no": 3,
@@ -3305,7 +3313,9 @@
        "no": 2,
        "title": "ジャングルベッド1.5",
        "song": "ジャングルベッドI",
-       "release": "Potpourri"
+       "release": "Potpourri",
+       "album": "RUBEDO/ALBEDO",
+       "year": 2019
       },
       {
        "no": 3,
@@ -3344,7 +3354,9 @@
        "no": 2,
        "title": "ジャングルベッド1.5",
        "song": "ジャングルベッドI",
-       "release": "Potpourri"
+       "release": "Potpourri",
+       "album": "RUBEDO/ALBEDO",
+       "year": 2019
       },
       {
        "no": 3,
@@ -3383,19 +3395,25 @@
        "no": 1,
        "title": "TOWN-0 PHASE-5 2019",
        "song": "TOWN-0 PHASE-5",
-       "release": "救済の技法"
+       "release": "救済の技法",
+       "album": "RUBEDO/ALBEDO",
+       "year": 2019
       },
       {
        "no": 2,
        "title": "Archetype Engine 2019",
        "song": "Archetype Engine",
-       "release": "Sim City"
+       "release": "Sim City",
+       "album": "RUBEDO/ALBEDO",
+       "year": 2019
       },
       {
        "no": 3,
        "title": "フ・ル・ヘッ・ヘッ・ヘッ 2019",
        "song": "フ・ル・ヘッ・ヘッ・ヘッ",
-       "release": "ANOTHER GAME"
+       "release": "ANOTHER GAME",
+       "album": "RUBEDO/ALBEDO",
+       "year": 2019
       },
       {
        "no": 4,
@@ -3419,13 +3437,17 @@
        "no": 7,
        "title": "夢みる機械 2019",
        "song": "夢みる機械",
-       "release": "サイエンスの幽霊"
+       "release": "サイエンスの幽霊",
+       "album": "RUBEDO/ALBEDO",
+       "year": 2019
       },
       {
        "no": 8,
        "title": "ジャングルベッド1.5",
        "song": "ジャングルベッドI",
-       "release": "Potpourri"
+       "release": "Potpourri",
+       "album": "RUBEDO/ALBEDO",
+       "year": 2019
       },
       {
        "no": 9,
@@ -3437,19 +3459,25 @@
        "no": 10,
        "title": "Nurse Cafe 2019",
        "song": "Nurse Cafe",
-       "release": "SIREN"
+       "release": "SIREN",
+       "album": "RUBEDO/ALBEDO",
+       "year": 2019
       },
       {
        "no": 11,
        "title": "AURORA 2019",
        "song": "オーロラ",
-       "release": "AURORA"
+       "release": "AURORA",
+       "album": "RUBEDO/ALBEDO",
+       "year": 2019
       },
       {
        "no": 12,
        "title": "白虎野 2019",
        "song": "白虎野",
-       "release": "白虎野"
+       "release": "白虎野",
+       "album": "RUBEDO/ALBEDO",
+       "year": 2019
       },
       {
        "no": 13,
@@ -14477,8 +14505,8 @@
    "year": 2018
   },
   "牛人": {
-   "album": "RUBEDO/ALBEDO -Songs for FUJI ROCK FESTIVAL 2019, 2021-",
-   "year": 2023
+   "album": "RUBEDO/ALBEDO",
+   "year": 2019
   },
   "王道楽土": {
    "album": "点呼する惑星",
