@@ -249,12 +249,13 @@ fetch('data.json?v=20261224-1', { cache: 'no-store' }).then(r => r.json()).then(
       }
       const tr = document.createElement('tr');
       const prev = prevPerformance(live, concert.date, s.song);
-      const relYear = releases[s.release] && releases[s.release].year;
+      // アルバム名・何年前は原曲アルバム基準
+      const orig = (data.songs || {})[s.song];
       const cells = [
         ['no', s.no],
         ['song', s.title || s.song],
-        ['rel', s.release],
-        ['num', relYear ? (concertYear - relYear === 0 ? '同年' : (concertYear - relYear) + '年前') : '—'],
+        ['rel', orig ? orig.album : s.release],
+        ['num', orig ? (concertYear - orig.year === 0 ? '同年' : (concertYear - orig.year) + '年前') : '—'],
       ];
       for (const [cls, text] of cells) {
         const td = document.createElement('td');
