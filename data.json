@@ -2494,7 +2494,9 @@
        "title": "Kingdom (Switched-on Lotus)",
        "song": "Kingdom",
        "release": "Sim City",
-       "encore": true
+       "encore": true,
+       "album": "SWITCHED-ON LOTUS",
+       "year": 2004
       },
       {
        "no": 18,
@@ -2613,7 +2615,9 @@
        "title": "Kingdom (Switched-on Lotus)",
        "song": "Kingdom",
        "release": "Sim City",
-       "encore": true
+       "encore": true,
+       "album": "SWITCHED-ON LOTUS",
+       "year": 2004
       },
       {
        "no": 18,
@@ -2897,7 +2901,9 @@
        "no": 4,
        "title": "ヴァーチュアル・ラビット2",
        "song": "ヴァーチュアル・ラビット",
-       "release": "ヴァーチュアル・ラビット"
+       "release": "ヴァーチュアル・ラビット",
+       "album": "SOLAR RAY",
+       "year": 2001
       },
       {
        "no": 5,
@@ -5169,7 +5175,9 @@
        "no": 18,
        "title": "KINGDOM （SWITCHED-ON LOTUSヴァージョン）",
        "song": "Kingdom",
-       "release": "Sim City"
+       "release": "Sim City",
+       "album": "SWITCHED-ON LOTUS",
+       "year": 2004
       },
       {
        "no": 19,
@@ -5306,7 +5314,9 @@
        "no": 18,
        "title": "KINGDOM （SWITCHED-ON LOTUSヴァージョン）",
        "song": "Kingdom",
-       "release": "Sim City"
+       "release": "Sim City",
+       "album": "SWITCHED-ON LOTUS",
+       "year": 2004
       },
       {
        "no": 19,
@@ -5443,7 +5453,9 @@
        "no": 18,
        "title": "KINGDOM （SWITCHED-ON LOTUSヴァージョン）",
        "song": "Kingdom",
-       "release": "Sim City"
+       "release": "Sim City",
+       "album": "SWITCHED-ON LOTUS",
+       "year": 2004
       },
       {
        "no": 19,

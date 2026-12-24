@@ -99,6 +99,7 @@
   table.setlist td.no { color: var(--sub); width: 2.2em; text-align: right; padding-right: 14px; font-variant-numeric: tabular-nums; }
   table.setlist td.song { font-weight: 600; color: var(--ink); }
   table.setlist td.rel { color: var(--text); }
+  table.setlist td.rel .rel-orig { display: block; color: var(--sub); font-size: .82rem; }
   table.setlist td.num { white-space: nowrap; font-variant-numeric: tabular-nums; }
   table.setlist td.prev { white-space: nowrap; }
   table.setlist td.prev .prev-date { color: var(--sub); font-size: .82rem; }
@@ -249,13 +250,13 @@ fetch('data.json?v=20261224-1', { cache: 'no-store' }).then(r => r.json()).then(
       }
       const tr = document.createElement('tr');
       const prev = prevPerformance(live, concert.date, s.song);
-      // アルバム名・何年前は原曲アルバム基準（還弦ver.等は公演ごとの上書きを優先）
-      const orig = s.album ? { album: s.album, year: s.year } : (data.songs || {})[s.song];
+      // アルバム名・何年前は原曲アルバム基準。アレンジ披露時は上下段
+      // （上段=披露ver.のアルバム、下段=本来のアルバム）。何年前は上段基準。
+      const base = (data.songs || {})[s.song];
+      const orig = s.album ? { album: s.album, year: s.year } : base;
       const cells = [
         ['no', s.no],
         ['song', s.title || s.song],
-        ['rel', orig ? orig.album : s.release],
-        ['num', orig ? (concertYear - orig.year === 0 ? '同年' : (concertYear - orig.year) + '年前') : '—'],
       ];
       for (const [cls, text] of cells) {
         const td = document.createElement('td');
@@ -263,6 +264,20 @@ fetch('data.json?v=20261224-1', { cache: 'no-store' }).then(r => r.json()).then(
         td.textContent = text;
         tr.appendChild(td);
       }
+      const tdRel = document.createElement('td');
+      tdRel.className = 'rel';
+      tdRel.textContent = orig ? orig.album : s.release;
+      if (s.album && base && base.album !== s.album) {
+        const sub = document.createElement('span');
+        sub.className = 'rel-orig';
+        sub.textContent = base.album;
+        tdRel.appendChild(sub);
+      }
+      tr.appendChild(tdRel);
+      const tdNum = document.createElement('td');
+      tdNum.className = 'num';
+      tdNum.textContent = orig ? (concertYear - orig.year === 0 ? '同年' : (concertYear - orig.year) + '年前') : '—';
+      tr.appendChild(tdNum);
       const tdPrev = document.createElement('td');
       if (prev) {
         tdPrev.className = 'prev';
