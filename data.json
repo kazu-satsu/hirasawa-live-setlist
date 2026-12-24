@@ -115,7 +115,7 @@
        "no": 12,
        "title": "BERSERK―Forces―",
        "song": "BERSERK -Forces-",
-       "release": "シングル『BERSERK -Forces-』"
+       "release": "救済の技法"
       },
       {
        "no": 13,
@@ -183,7 +183,7 @@
       {
        "no": 8,
        "title": "現象の花の秘密-E",
-       "song": "現象の花の秘密-E",
+       "song": "現象の花の秘密",
        "release": "現象の花の秘密"
       },
       {
@@ -290,7 +290,7 @@
       {
        "no": 8,
        "title": "現象の花の秘密-E",
-       "song": "現象の花の秘密-E",
+       "song": "現象の花の秘密",
        "release": "現象の花の秘密"
       },
       {
@@ -397,7 +397,7 @@
       {
        "no": 8,
        "title": "現象の花の秘密-E",
-       "song": "現象の花の秘密-E",
+       "song": "現象の花の秘密",
        "release": "現象の花の秘密"
       },
       {
@@ -2380,104 +2380,110 @@
      "source": "https://ja.wikipedia.org/wiki/24%E6%9B%BC%E8%8D%BC%E7%BE%85",
      "setlist": [
       {
-       "no": 1,
-       "title": "[e]dge#9~ロタティオン(Lotus-2)",
-       "song": "ロタティオン",
-       "release": "賢者のプロペラ"
+       "title": "[e]dge#9",
+       "song": "[e]dge#9",
+       "release": "第9曼荼羅東京公演メモリアル・パッケージカード",
+       "no": 1
       },
       {
-       "no": 2,
+       "title": "ロタティオン(Lotus-2)",
+       "song": "ロタティオン",
+       "release": "賢者のプロペラ",
+       "no": 2
+      },
+      {
+       "no": 3,
        "title": "論理空軍",
        "song": "論理空軍",
        "release": "音楽産業廃棄物～P-MODEL OR DIE"
       },
       {
-       "no": 3,
+       "no": 4,
        "title": "高貴な城",
        "song": "高貴な城",
        "release": "BLUE LIMBO"
       },
       {
-       "no": 4,
+       "no": 5,
        "title": "回路OFF回路ON",
        "song": "回路OFF回路ON",
        "release": "ホログラムを登る男"
       },
       {
-       "no": 5,
+       "no": 6,
        "title": "脳動説",
        "song": "脳動説",
        "release": "現象の花の秘密"
       },
       {
-       "no": 6,
+       "no": 7,
        "title": "Amputee ガーベラ",
        "song": "Amputee ガーベラ",
        "release": "現象の花の秘密"
       },
       {
-       "no": 7,
+       "no": 8,
        "title": "スノーブラインド",
        "song": "スノーブラインド",
        "release": "AURORA"
       },
       {
-       "no": 8,
+       "no": 9,
        "title": "Gemini",
        "song": "Gemini",
        "release": "SIREN"
       },
       {
-       "no": 9,
+       "no": 10,
        "title": "MURAMASA",
        "song": "MURAMASA",
        "release": "ホログラムを登る男"
       },
       {
-       "no": 10,
+       "no": 11,
        "title": "アヴァター・アローン",
        "song": "アヴァター・アローン",
        "release": "ホログラムを登る男"
       },
       {
-       "no": 11,
+       "no": 12,
        "title": "TOWN-0 PHASE-5",
        "song": "TOWN-0 PHASE-5",
        "release": "救済の技法"
       },
       {
-       "no": 12,
+       "no": 13,
        "title": "排時光",
        "song": "排時光",
        "release": "гипноза"
       },
       {
-       "no": 13,
+       "no": 14,
        "title": "遮眼大師",
        "song": "遮眼大師",
        "release": "回＝回"
       },
       {
-       "no": 14,
+       "no": 15,
        "title": "AURORA 2021",
        "song": "オーロラ",
        "release": "AURORA"
       },
       {
-       "no": 15,
+       "no": 16,
        "title": "空転G",
        "song": "空転G",
        "release": "現象の花の秘密"
       },
       {
-       "no": 16,
+       "no": 17,
        "title": "Kingdom (Switched-on Lotus)",
        "song": "Kingdom",
        "release": "Sim City",
        "encore": true
       },
       {
-       "no": 17,
+       "no": 18,
        "title": "BEACON",
        "song": "BEACON",
        "release": "BEACON",
@@ -2493,104 +2499,110 @@
      "source": "https://ja.wikipedia.org/wiki/24%E6%9B%BC%E8%8D%BC%E7%BE%85",
      "setlist": [
       {
-       "no": 1,
-       "title": "[e]dge#9~TOWN-0 PHASE-5",
-       "song": "TOWN-0 PHASE-5",
-       "release": "救済の技法"
+       "title": "[e]dge#9",
+       "song": "[e]dge#9",
+       "release": "第9曼荼羅東京公演メモリアル・パッケージカード",
+       "no": 1
       },
       {
-       "no": 2,
+       "title": "TOWN-0 PHASE-5",
+       "song": "TOWN-0 PHASE-5",
+       "release": "救済の技法",
+       "no": 2
+      },
+      {
+       "no": 3,
        "title": "幽霊飛行機",
        "song": "幽霊飛行機",
        "release": "回＝回"
       },
       {
-       "no": 3,
+       "no": 4,
        "title": "高貴な城",
        "song": "高貴な城",
        "release": "BLUE LIMBO"
       },
       {
-       "no": 4,
+       "no": 5,
        "title": "空転G",
        "song": "空転G",
        "release": "現象の花の秘密"
       },
       {
-       "no": 5,
+       "no": 6,
        "title": "脳動説",
        "song": "脳動説",
        "release": "現象の花の秘密"
       },
       {
-       "no": 6,
+       "no": 7,
        "title": "回路OFF回路ON",
        "song": "回路OFF回路ON",
        "release": "ホログラムを登る男"
       },
       {
-       "no": 7,
+       "no": 8,
        "title": "Gemini",
        "song": "Gemini",
        "release": "SIREN"
       },
       {
-       "no": 8,
+       "no": 9,
        "title": "スノーブラインド",
        "song": "スノーブラインド",
        "release": "AURORA"
       },
       {
-       "no": 9,
+       "no": 10,
        "title": "MURAMASA",
        "song": "MURAMASA",
        "release": "ホログラムを登る男"
       },
       {
-       "no": 10,
+       "no": 11,
        "title": "アヴァター・アローン",
        "song": "アヴァター・アローン",
        "release": "ホログラムを登る男"
       },
       {
-       "no": 11,
+       "no": 12,
        "title": "ロタティオン(Lotus-2)",
        "song": "ロタティオン",
        "release": "賢者のプロペラ"
       },
       {
-       "no": 12,
+       "no": 13,
        "title": "遮眼大師",
        "song": "遮眼大師",
        "release": "回＝回"
       },
       {
-       "no": 13,
+       "no": 14,
        "title": "排時光",
        "song": "排時光",
        "release": "гипноза"
       },
       {
-       "no": 14,
+       "no": 15,
        "title": "AURORA 2021",
        "song": "オーロラ",
        "release": "AURORA"
       },
       {
-       "no": 15,
+       "no": 16,
        "title": "Amputee ガーベラ",
        "song": "Amputee ガーベラ",
        "release": "現象の花の秘密"
       },
       {
-       "no": 16,
+       "no": 17,
        "title": "Kingdom (Switched-on Lotus)",
        "song": "Kingdom",
        "release": "Sim City",
        "encore": true
       },
       {
-       "no": 17,
+       "no": 18,
        "title": "TIMELINEの終わり",
        "song": "TIMELINEの終わり",
        "release": "BEACON",
@@ -3220,7 +3232,7 @@
       {
        "encore": false,
        "no": 1,
-       "release": "WORLD CELL 2015 メモリアル・パッケージカード",
+       "release": "AURORA",
        "song": "オーロラ",
        "title": "AURORA3"
       },
@@ -3276,21 +3288,21 @@
       {
        "encore": false,
        "no": 9,
-       "release": "第9曼荼羅東京公演メモリアル・パッケージカード",
+       "release": "点呼する惑星",
        "song": "人体夜行",
        "title": "人体夜行 2017"
       },
       {
        "encore": false,
        "no": 10,
-       "release": "第9曼荼羅東京公演メモリアル・パッケージカード",
+       "release": "SIREN",
        "song": "SIAM LIGHTS",
        "title": "Siam Lights 2017"
       },
       {
        "encore": false,
        "no": 11,
-       "release": "変弦自在",
+       "release": "AURORA",
        "song": "トビラ島（パラネシアン・サークル）",
        "title": "トビラ島（パラネシアン・サークル）"
       },
@@ -3309,50 +3321,55 @@
        "title": "アヴァター・アローン"
       },
       {
-       "encore": false,
-       "no": 14,
+       "title": "[e]dge#9",
+       "song": "[e]dge#9",
        "release": "第9曼荼羅東京公演メモリアル・パッケージカード",
-       "song": "[e]dge#9 / Archetype Engine",
-       "title": "[e]dge#9 / Archetype Engine 2017 東京 ver."
+       "no": 14
+      },
+      {
+       "title": "Archetype Engine 2017 東京 ver.",
+       "song": "Archetype Engine",
+       "release": "Sim City",
+       "no": 15
       },
       {
        "encore": false,
-       "no": 15,
+       "no": 16,
        "release": "ホログラムを登る男",
        "song": "回路OFF回路ON",
        "title": "回路OFF回路ON"
       },
       {
        "encore": false,
-       "no": 16,
-       "release": "第9曼荼羅大阪公演メモリアル・パッケージカード",
+       "no": 17,
+       "release": "KARKADOR",
        "song": "サイボーグ",
        "title": "サイボーグ"
       },
       {
        "encore": false,
-       "no": 17,
+       "no": 18,
        "release": "ホログラムを登る男",
        "song": "ホログラムを登る男",
        "title": "ホログラムを登る男"
       },
       {
        "encore": false,
-       "no": 18,
-       "release": "第9曼荼羅東京公演メモリアル・パッケージカード",
+       "no": 19,
+       "release": "白虎野",
        "song": "白虎野",
        "title": "白虎野 2017"
       },
       {
        "encore": true,
-       "no": 19,
+       "no": 20,
        "release": "ホログラムを登る男",
        "song": "Wi-SiWi",
        "title": "Wi-SiWi"
       },
       {
        "encore": true,
-       "no": 20,
+       "no": 21,
        "release": "ホログラムを登る男",
        "song": "鉄切り歌（鉄山を登る男）",
        "title": "鉄切り歌（鉄山を登る男）"
@@ -3366,148 +3383,153 @@
      "note": "最終日（公式DVD収録セトリ）",
      "setlist": [
       {
-       "encore": false,
-       "no": 1,
+       "title": "[e]dge#9",
+       "song": "[e]dge#9",
        "release": "第9曼荼羅東京公演メモリアル・パッケージカード",
-       "song": "[e]dge#9 / Archetype Engine",
-       "title": "[e]dge#9 / Archetype Engine 2017 東京 ver."
+       "no": 1
+      },
+      {
+       "title": "Archetype Engine 2017 東京 ver.",
+       "song": "Archetype Engine",
+       "release": "Sim City",
+       "no": 2
       },
       {
        "encore": false,
-       "no": 2,
-       "release": "第9曼荼羅大阪公演メモリアル・パッケージカード",
+       "no": 3,
+       "release": "KARKADOR",
        "song": "サイボーグ",
        "title": "サイボーグ"
       },
       {
        "encore": false,
-       "no": 3,
+       "no": 4,
        "release": "Ash Crow",
        "song": "灰よ",
        "title": "灰よ"
       },
       {
        "encore": false,
-       "no": 4,
+       "no": 5,
        "release": "ホログラムを登る男",
        "song": "回路OFF回路ON",
        "title": "回路OFF回路ON"
       },
       {
        "encore": false,
-       "no": 5,
+       "no": 6,
        "release": "白虎野",
        "song": "確率の丘",
        "title": "確率の丘"
       },
       {
        "encore": false,
-       "no": 6,
+       "no": 7,
        "release": "ホログラムを登る男",
        "song": "アヴァター・アローン",
        "title": "アヴァター・アローン"
       },
       {
        "encore": false,
-       "no": 7,
-       "release": "第9曼荼羅東京公演メモリアル・パッケージカード",
+       "no": 8,
+       "release": "点呼する惑星",
        "song": "人体夜行",
        "title": "人体夜行 2017"
       },
       {
        "encore": false,
-       "no": 8,
+       "no": 9,
        "release": "白虎野",
        "song": "生まれなかった都市",
        "title": "生まれなかった都市"
       },
       {
        "encore": false,
-       "no": 9,
-       "release": "第9曼荼羅東京公演メモリアル・パッケージカード",
+       "no": 10,
+       "release": "SIREN",
        "song": "SIAM LIGHTS",
        "title": "Siam Lights 2017"
       },
       {
        "encore": false,
-       "no": 10,
-       "release": "変弦自在",
+       "no": 11,
+       "release": "AURORA",
        "song": "トビラ島（パラネシアン・サークル）",
        "title": "トビラ島（パラネシアン・サークル）"
       },
       {
        "encore": false,
-       "no": 11,
-       "release": "第9曼荼羅東京公演メモリアル・パッケージカード",
+       "no": 12,
+       "release": "白虎野",
        "song": "白虎野",
        "title": "白虎野 2017"
       },
       {
        "encore": false,
-       "no": 12,
+       "no": 13,
        "release": "ホログラムを登る男",
        "song": "Wi-SiWi",
        "title": "Wi-SiWi"
       },
       {
        "encore": false,
-       "no": 13,
+       "no": 14,
        "release": "白虎野",
        "song": "CODE-COSTARICA",
        "title": "CODE-COSTARICA"
       },
       {
        "encore": false,
-       "no": 14,
+       "no": 15,
        "release": "点呼する惑星",
        "song": "聖馬蹄形惑星の大詐欺師",
        "title": "聖馬蹄形惑星の大詐欺師"
       },
       {
        "encore": false,
-       "no": 15,
+       "no": 16,
        "release": "ホログラムを登る男",
        "song": "アディオス",
        "title": "アディオス"
       },
       {
        "encore": false,
-       "no": 16,
+       "no": 17,
        "release": "白虎野",
        "song": "パレード",
        "title": "パレード"
       },
       {
        "encore": false,
-       "no": 17,
+       "no": 18,
        "release": "ホログラムを登る男",
        "song": "ホログラムを登る男",
        "title": "ホログラムを登る男"
       },
       {
        "encore": false,
-       "no": 18,
-       "release": "WORLD CELL 2015 メモリアル・パッケージカード",
+       "no": 19,
+       "release": "AURORA",
        "song": "オーロラ",
        "title": "AURORA3"
       },
       {
        "encore": false,
-       "no": 19,
+       "no": 20,
        "release": "配信「第9曼荼羅」",
        "song": "第9曼荼羅",
        "title": "第9曼荼羅"
       },
       {
        "encore": true,
-       "no": 20,
+       "no": 21,
        "release": "現象の花の秘密",
        "song": "現象の花の秘密",
        "title": "現象の花の秘密"
       },
       {
        "encore": true,
-       "no": 21,
+       "no": 22,
        "release": "ホログラムを登る男",
        "song": "鉄切り歌（鉄山を登る男）",
        "title": "鉄切り歌（鉄山を登る男）"
@@ -3518,10 +3540,6 @@
   }
  ],
  "songs": {
-  "[e]dge#9 / Archetype Engine": {
-   "album": "Sim City",
-   "year": 1995
-  },
   "サイボーグ": {
    "album": "KARKADOR",
    "year": 1985
@@ -3627,8 +3645,8 @@
    "year": 2021
   },
   "BERSERK -Forces-": {
-   "album": "シングル『BERSERK -Forces-』",
-   "year": 1997
+   "album": "救済の技法",
+   "year": 1998
   },
   "BIIIG EYE": {
    "album": "big body",
@@ -3970,10 +3988,6 @@
    "album": "BLUE LIMBO",
    "year": 2003
   },
-  "現象の花の秘密-E": {
-   "album": "現象の花の秘密",
-   "year": 2012
-  },
   "異種を誇る「時」": {
    "album": "ホログラムを登る男",
    "year": 2015
@@ -4037,6 +4051,14 @@
   "高貴な城": {
    "album": "BLUE LIMBO",
    "year": 2003
+  },
+  "[e]dge#9": {
+   "album": "第9曼荼羅東京公演メモリアル・パッケージカード",
+   "year": 2017
+  },
+  "Archetype Engine": {
+   "album": "Sim City",
+   "year": 1995
   }
  }
 }
